@@ -99,6 +99,26 @@ test('only 194C carries an old section number, with its official page', () => {
   assert.match(mapped[0].old_section.url, /^https:\/\/www\.incometax\.gov\.in\//);
 });
 
+test('plain notes keep the exceptions the Act prints', () => {
+  const rules = read('general-rules.json');
+  const says = (text, ...patterns) => patterns.forEach((p) => assert.match(text, p));
+  const rule = (section) => rules.find((r) => r.section === section);
+  says(rule('393(6)').plain_note, /not a company or firm/, /tax-free limit/, /60 or more/, /dividend/i);
+  says(rule('393(8)').plain_note, /not ordinarily resident/);
+  says(rule('397(2)(b)').plain_note, /last month/);
+  assert.match(rule('397(2)(b)').text, /shall not exceed the amount of rent/);
+  says(rule('393(5)').plain_note, /full beneficial interest/);
+  says(rule('393(10)').plain_note, /392\(2\)\(a\)/);
+  says(row('393-1-2-i').plain_note, /land or buildings/);
+  says(row('393-1-6-iii').plain_note, /salary/, /personal/);
+  says(row('393-4-7').plain_note, /time deposits/);
+  says(row('393-4-6').plain_note, /notif/);
+  says(row('393-4-8').plain_note, /report/);
+  for (const n of [2, 3, 4]) says(row(`393-2-${n}`).plain_note, /approved rate/);
+  for (const n of [1, 2, 3, 4, 5]) says(row(`394-1-${n}`).plain_note, /manufactur/, /trading/);
+  for (const n of [7, 8]) says(row(`394-1-${n}`).plain_note, /already deducted/);
+});
+
 test('meta names every source with a hash', () => {
   assert.equal(meta.sources.length, 3);
   for (const s of meta.sources) { assert.match(s.sha256, /^[0-9a-f]{64}$/); assert.match(s.url, /^https:\/\/egazette\.gov\.in\//); }

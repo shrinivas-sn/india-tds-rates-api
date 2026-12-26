@@ -406,7 +406,7 @@ const changes = [
   tcsChange('d', '(d) against Sl. No. 5', '(e) against Sl. No. 7', '5', 'TCS on coal, lignite and iron ore: 2% in place of 1%.', 57),
   tcsChange('e', '(e) against Sl. No. 7', '(f) against Sl. No. 8', '7', 'TCS on foreign remittance for education or medical treatment: 2% in place of 5%. The 20% rate for other purposes is untouched.', 57),
   tcsChange('f', '(f) against Sl. No. 8', '86. In section 395', '8', 'TCS on overseas tour packages: a single 2% in place of the 5% and 20% slabs.', 57),
-  change('fa2026-86', '86', 'Section 395', EFFECTIVE, 'A payee can also apply for a lower or nil deduction certificate to a prescribed authority that checks the application electronically.', fa('86. In section 395', '87. In section 397'), [], 57),
+  change('fa2026-86', '86', 'Section 395', EFFECTIVE, 'A payee can also apply for a lower or nil deduction certificate to a prescribed authority that checks the application electronically, on conditions set by rules.', fa('86. In section 395', '87. In section 397'), [], 57),
   change('fa2026-87', '87', 'Section 397(1)(c)', '2026-10-01', 'Restates who can deduct tax without holding a TAN. From 1 October 2026 it also covers a resident individual or HUF buying property from a non-resident.', fa('87. In section 397', '88. In section 399'), ['393-1-2-i', '393-1-3-i', '393-1-6-ii', '393-1-8-vi', '393-2-17'], 57),
   change('fa2026-88', '88', 'Section 399', EFFECTIVE, 'Corrects a cross-reference to section 427. No rate or limit changes.', fa('88. In section 399', '89. In section 400'), [], 57),
   change('fa2026-89', '89', 'Section 400(2)', EFFECTIVE, 'Board guidelines that clear up difficulties in this Chapter bind both tax officers and the people who deduct or collect.', fa('89. In section 400', '90. In section 402'), [], 57),
@@ -415,16 +415,18 @@ const changes = [
 ];
 
 // ---------- Rules that apply across the tables ----------
-const rule = (section, title, start, end, tables, plain) => ({ section, title, applies_to_sections: tables, plain_note: plain, text: act.between(start, end, act.find(S5)) });
+const rule = (section, title, start, end, tables, plain, rows) => ({ section, title, applies_to_sections: tables, ...(rows ? { applies_to_ids: rows } : {}), plain_note: plain, text: act.between(start, end, act.find(S5)) });
 const generalRules = [
-  rule('393(5)', 'Payees who are never deducted from', S5, '(6) The deduction of tax shall not be made', ['393(1)', '393(3)'], 'Interest, dividend and other income payable to the Government, the RBI, exempt statutory corporations and Schedule VII mutual funds carries no TDS.'),
-  rule('393(6)', 'Declaration for no deduction', '(6) The deduction of tax shall not be made', '(7) The person responsible', ['393(1)', '393(3)'], 'A person whose estimated tax for the year is nil can give the payer a written declaration for the listed payments.'),
-  rule('393(8)', 'Offshore Banking Unit interest', '(8) Irrespective of anything contained in sub-section (6)', '(9) Irrespective', ['393(1)', '393(2)', '393(3)'], 'Interest an Offshore Banking Unit pays a non-resident on post-1 April 2005 money carries no TDS.'),
+  rule('393(5)', 'Payees who are never deducted from', S5, '(6) The deduction of tax shall not be made', ['393(1)', '393(3)'], 'Interest, dividend and other income payable to the Government, the RBI, a Central Act corporation whose income is exempt from tax, or a Schedule VII mutual fund carries no TDS. Dividend is covered only on securities or shares the payee owns or has the full beneficial interest in.'),
+  rule('393(6)', 'Declaration for no deduction', '(6) The deduction of tax shall not be made', '(7) The person responsible', ['393(1)'],
+    'A resident individual, or any other person who is not a company or firm, can give the payer a written declaration that tax on the year\'s estimated income will be nil; no TDS is then made on the payments listed. Dividend is on the list for resident individuals only. The declaration is not allowed when the listed income for the year is above the tax-free limit, except for a resident individual aged 60 or more. It is invalid without a valid PAN (section 397(2)(f)).',
+    ['393-1-1-i', '393-1-2-ii', '393-1-4-i', '393-1-5-i', '393-1-5-ii', '393-1-5-iii', '393-1-7', '393-1-8-i']),
+  rule('393(8)', 'Offshore Banking Unit interest', '(8) Irrespective of anything contained in sub-section (6)', '(9) Irrespective', ['393(1)', '393(2)', '393(3)'], 'Interest an Offshore Banking Unit pays on a deposit or borrowing made on or after 1 April 2005 carries no TDS when the money came from a non-resident or a person not ordinarily resident in India.'),
   rule('393(9)', 'New Pension System Trust', '(9) Irrespective of anything contained', '(10) In a case', ['393(1)', '393(2)', '393(3)'], 'Payments for the New Pension System Trust carry no TDS.'),
   { section: '397(2)(b)', title: 'Payee or buyer gives no PAN', applies_to_sections: ['393(1)', '393(2)', '393(3)', '394(1)'],
-    plain_note: 'Without a valid PAN the rate goes up. TDS: the highest of the row rate, the rates in force, and 20% (5% for rows 8(ii) and 8(v) of section 393(1)). TCS: the higher of twice the row rate and 5%, but never more than 20%. Clauses (c) and (d) spare some non-residents.',
-    text: panStream.between('(b) in case of failure to comply with provisions of clause (a)', '(e) in respect of rent specified') },
-  rule('393(10)', 'Tax borne by the payer', '(10) In a case other than that', '(11) The credit', ['393(1)', '393(2)', '393(3)'], 'If the payer agreed to bear the tax, the income is grossed up first.'),
+    plain_note: 'Without a valid PAN the rate goes up. TDS: the highest of the row rate, the rates in force, and 20% (5% for rows 8(ii) and 8(v) of section 393(1)). TCS: the higher of twice the row rate and 5%, but never more than 20%. The TDS increase does not apply to "a non-resident, not being a company or a foreign company" (the Act\'s words) on interest under section 393(2) rows 2, 3 and 4, or on other payments that meet conditions set by rules. The TCS increase does not apply to a non-resident without a permanent establishment in India. For rent under row 2(i), the tax cannot be more than the last month\'s rent.',
+    text: panStream.between('(b) in case of failure to comply with provisions of clause (a)', '(f) if a person does not furnish') },
+  rule('393(10)', 'Tax borne by the payer', '(10) In a case other than that', '(11) The credit', ['393(1)', '393(2)', '393(3)'], 'If the payer agreed to bear the tax, the income is grossed up first. This does not apply to tax an employer chooses to pay on non-monetary perquisites under section 392(2)(a).'),
   rule('393(11)', 'Suspense account', '(11) The credit of any income', '394. (1) Every person', ['393(1)', '393(2)', '393(3)'], 'Crediting the sum to a suspense account still counts as crediting the payee.'),
 ];
 

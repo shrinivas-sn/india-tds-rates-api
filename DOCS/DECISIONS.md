@@ -15,3 +15,6 @@
 | 26/12/2026 | `limit` above the maximum is a 400, not silently cut | The caller sees why fewer rows come back |
 | 26/12/2026 | Portal look: a rate register. White sheet on pale ledger green, green rules with a double line at the top, Libre Franklin and DM Mono; red only marks a figure that changed | The subject is a statutory table, so the home page is the table itself: one searchable list, each row opens to its conditions and Act text |
 | 26/12/2026 | Guide code samples are run by `test/guides.test.js`, output compared | A guide cannot drift from the API |
+| 26/12/2026 | An unknown parameter name is a 400 (`UNKNOWN_PARAM`), names are case-sensitive | A misspelt filter used to return the whole table, which reads as a filtered answer |
+| 26/12/2026 | The section 393(6) declaration rule is attached only to the eight rows its table lists | It was shown on rows, such as contractor payments, where no declaration is possible |
+| 26/12/2026 | The no-PAN note quotes "a non-resident, not being a company or a foreign company" | The printed wording can be read two ways, so the note does not pick one |

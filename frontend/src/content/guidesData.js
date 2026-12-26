@@ -28,7 +28,7 @@ for (const t of data.thresholds) console.log(t.amount_inr, '-', t.applies_to);`,
       },
       {
         heading: 'Who escapes it',
-        body: 'Two cases are linked to the row under no_deduction_cases: a goods transporter with ten or fewer vehicles who gives a declaration with PAN, and work an individual or HUF gets done for personal purposes. The Finance Act 2026 also added supply of manpower under the client\'s supervision to the meaning of "work".',
+        body: 'Two cases are linked to the row under no_deduction_cases: a goods transporter with ten or fewer vehicles who gives a declaration with PAN (the payer must also report the payment), and work an individual or HUF gets done purely for personal purposes. The Finance Act 2026 also added supply of manpower under the client\'s supervision to the meaning of "work".',
       },
       {
         heading: 'Other old section numbers',
@@ -113,7 +113,7 @@ Overseas tour package: 5% and 20% -> 2%`,
       },
       {
         heading: 'When the buyer gives no PAN',
-        body: 'The rate becomes the higher of twice the row rate and 5%, with a ceiling of 20%. The text of section 397(2)(b) is in meta.general_rules of the same reply.',
+        body: 'The rate becomes the higher of twice the row rate and 5%, with a ceiling of 20%. A non-resident without a permanent establishment in India is spared this increase. The text of section 397(2)(b) is in meta.general_rules of the same reply.',
       },
     ],
     sample: '/v1/tcs',

@@ -170,6 +170,36 @@ test('bad input: 400 for malformed, 404 with valid values for unknown', async ()
   await bad('/nope', 404, 'NOT_FOUND');
 });
 
+test('an unknown or misspelt parameter is a 400 that names the valid ones, on every route', async () => {
+  const valid = {
+    '/v1/tds': ['section', 'payee', 'limit', 'offset'], '/v1/tds/393-1-6-i': [], '/v1/tcs': ['serial'],
+    '/v1/search': ['q', 'limit'], '/v1/changes': ['id'], '/v1/meta': [],
+  };
+  for (const [route, names] of Object.entries(valid)) {
+    for (const query of ['Section=393(2)', 'section[x]=1', 'nope=', '__proto__=1']) {
+      const error = await bad(`${route}?${query}`, 400, 'UNKNOWN_PARAM');
+      assert.deepEqual(error.valid_parameters, names, route);
+    }
+  }
+  assert.match((await bad('/v1/tds?Section=393(2)', 400)).message, /section, payee, limit, offset/);
+  await bad('/v1/search?q=rent&Limit=5', 400, 'UNKNOWN_PARAM');
+});
+
+test('194C as an id points to its new row, as search does', async () => {
+  for (const id of ['194C', '194c', 'Section%20194C']) {
+    const error = await bad(`/v1/tds/${id}`, 404, 'UNKNOWN_ID');
+    assert.deepEqual(error.closest, ['393-1-6-i']);
+    assert.equal(error.see, '/v1/tds/393-1-6-i');
+    assert.doesNotMatch(error.message, /not mapped/);
+  }
+});
+
+test('the declaration rule is attached only to the rows section 393(6) lists', async () => {
+  const has = async (id) => (await ok(`/v1/tds/${id}`)).data.general_rules.some((r) => r.section === '393(6)');
+  for (const id of ['393-1-1-i', '393-1-2-ii', '393-1-4-i', '393-1-5-i', '393-1-5-ii', '393-1-5-iii', '393-1-7', '393-1-8-i']) assert.equal(await has(id), true, id);
+  for (const id of ['393-1-6-i', '393-1-2-i', '393-2-17', '393-3-1']) assert.equal(await has(id), false, id);
+});
+
 test('the 101st request is refused and not cached', async () => {
   const { app } = createApp({ quiet: true });
   const srv = http.createServer(app);

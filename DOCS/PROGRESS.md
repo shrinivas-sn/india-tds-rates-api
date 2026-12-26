@@ -34,3 +34,8 @@ Three records from the running API (port 4102) beside the Gazette text:
 | `/v1/tcs?serial=7` | first printed 5% and 20%; now 2% and 20%; limit 1000000 | Page 418, Sl. 7: "exceeding ten lakh rupees" "(a) 5% for purposes of education or medical treatment; (b) 20% for purposes other than". Finance Act 2026, page 57, section 85(e): "5%" becomes "2%" |
 
 Next: the lead publishes, then runs the pre-publish checks again against the live site.
+
+## 26/12/2026 22:03 IST: review fixes
+Done: the 393(6) and 393(8) notes are corrected, and every other plain note was compared again with the Act text cut from its page; about 45 notes gained a left-out exception or limit. `/v1/tds/194C` points to `393-1-6-i`. Unknown parameter names are a 400 on every `/v1` route. The four new tests failed first. `npm run verify` through the lock: exit 0, 27 + 2 + 1 tests pass, SEO 0 errors, 0 warnings. Real-data gate: PASS, 0 findings.
+Page images opened: 405, 412, 416, 421. The other notes were compared with the extracted text only.
+Next: the lead publishes, then calls `/v1/tds?limit=1` and `/v1/meta` on the live site to confirm the host adds no parameter of its own.

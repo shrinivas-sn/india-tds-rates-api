@@ -5,7 +5,7 @@ const path = require('node:path');
 const express = require('express');
 const cors = require('cors');
 const { rateLimit } = require('express-rate-limit');
-const { ApiError, createService } = require('./service');
+const { ApiError, createService, onlyParams } = require('./service');
 
 const NAME = 'India TDS and TCS Rates API';
 const ENDPOINTS = [
@@ -117,23 +117,27 @@ function createApp(options = {}) {
   v1.use(limiter);
   const cached = (res) => res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=86400');
 
+  const accepts = (...valid) => (req, res, next) => {
+    onlyParams(req.query, valid);
+    next();
+  };
   const list = (fn) => (req, res) => {
     const { rows, meta: extra } = fn(req.query);
     cached(res);
     sendOk(res, rows, { count: rows.length, ...extra });
   };
-  v1.get('/tds', list(service.listTds));
-  v1.get('/tcs', list(service.listTcs));
-  v1.get('/search', list(service.search));
-  v1.get('/changes', list(service.listChanges));
+  v1.get('/tds', accepts('section', 'payee', 'limit', 'offset'), list(service.listTds));
+  v1.get('/tcs', accepts('serial'), list(service.listTcs));
+  v1.get('/search', accepts('q', 'limit'), list(service.search));
+  v1.get('/changes', accepts('id'), list(service.listChanges));
 
-  v1.get('/tds/:id', (req, res) => {
+  v1.get('/tds/:id', accepts(), (req, res) => {
     const row = service.getTds(req.params.id);
     cached(res);
     sendOk(res, row, { count: 1 });
   });
 
-  v1.get('/meta', (req, res) => {
+  v1.get('/meta', accepts(), (req, res) => {
     cached(res);
     sendOk(res, meta, { count: 1 });
   });

@@ -59,6 +59,7 @@ export const API_ENDPOINTS = [
 export const ERROR_CODES = [
   ['400', 'MISSING_PARAM', 'The search route was called without q.'],
   ['400', 'INVALID_PARAM', 'A value is empty, repeated, too long, out of range or badly encoded.'],
+  ['400', 'UNKNOWN_PARAM', 'A parameter name is not one this route takes. Names are case-sensitive; the reply lists the valid ones.'],
   ['404', 'UNKNOWN_SECTION', 'No table for that section. The reply lists the valid ones.'],
   ['404', 'UNKNOWN_PAYEE', 'Payee is not resident, non-resident or any.'],
   ['404', 'UNKNOWN_ID', 'No row with that id. The reply lists the closest ids.'],

@@ -6,17 +6,26 @@
       "393(1)",
       "393(3)"
     ],
-    "plain_note": "Interest, dividend and other income payable to the Government, the RBI, exempt statutory corporations and Schedule VII mutual funds carries no TDS.",
+    "plain_note": "Interest, dividend and other income payable to the Government, the RBI, a Central Act corporation whose income is exempt from tax, or a Schedule VII mutual fund carries no TDS. Dividend is covered only on securities or shares the payee owns or has the full beneficial interest in.",
     "text": "(5) Irrespective of anything contained in this Chapter, the tax shall not be deducted by any person from any amount payable to—\n(a) the Government; or\n(b) the Reserve Bank of India; or\n(c) a corporation established by or under a Central Act which is, under any law in force, exempt from income-tax on its income; or\n(d) a Mutual fund as specified at Schedule VII (Table: Sl. No. 20 or 21), where such amount is payable to it by way of—\n(A) interest; or\n(B) dividend in respect of any securities or shares owned by it or in which it has full beneficial interest; or\n(C) any other income accruing or arising to it."
   },
   {
     "section": "393(6)",
     "title": "Declaration for no deduction",
     "applies_to_sections": [
-      "393(1)",
-      "393(3)"
+      "393(1)"
     ],
-    "plain_note": "A person whose estimated tax for the year is nil can give the payer a written declaration for the listed payments.",
+    "applies_to_ids": [
+      "393-1-1-i",
+      "393-1-2-ii",
+      "393-1-4-i",
+      "393-1-5-i",
+      "393-1-5-ii",
+      "393-1-5-iii",
+      "393-1-7",
+      "393-1-8-i"
+    ],
+    "plain_note": "A resident individual, or any other person who is not a company or firm, can give the payer a written declaration that tax on the year's estimated income will be nil; no TDS is then made on the payments listed. Dividend is on the list for resident individuals only. The declaration is not allowed when the listed income for the year is above the tax-free limit, except for a resident individual aged 60 or more. It is invalid without a valid PAN (section 397(2)(f)).",
     "text": "(6) The deduction of tax shall not be made under provisions referred to in column C of the Table below, in the case of a person as specified in column B, if such person furnishes to the person responsible for paying any income or sum of the nature referred to in such provisions, a written declaration in duplicate in such form and manner as may be prescribed that the tax on such person’s estimated total income of the tax year in which such income or sum is to be included in computing his total income shall be nil. Table DECLARATION FOR NO DEDUCTION AT SOURCE Sl. No. Person Provisions for tax deduction at source 1. An individual being a resident.\n(a) payment of accumulated balance due to an employee referred to in section 392(7);\n(b) insurance Commission referred to in section 393(1) [Table: Sl. No. 1(i)];\n(c) rent referred to in section 393(1) [Table: Sl. No. 2(ii)];\n(d) income in respect of units referred to in section 393(1) [Table: Sl. No. 4(i)];\n(e) interest referred to in section 393(1) [Table: Sl. No. 5(i), (ii) and (iii)];\n(f) payment in respect of life insurance policy referred to in section 393(1) [Table: Sl. No. 8(i)]; (g)dividend referred to in section 393(1) (Table: Sl. No. 7). 2. Any person not being a company or a firm or an individual covered in Sl. No. (1). Sl. No. (1).C(a) to (f). Note.—The provisions of this sub-section shall not apply in case of a person referred to in column B of the Table, other than an individual being a resident who is of the age of sixty years or more at any time during the tax year, if the aggregate of amounts of any income or sum of the nature referred to in provision mentioned in column C of this Table, is credited or paid or likely to be credited or paid during the relevant tax year in which such income or sum is to be included, exceeds the maximum amount not chargeable to tax."
   },
   {
@@ -27,7 +36,7 @@
       "393(2)",
       "393(3)"
     ],
-    "plain_note": "Interest an Offshore Banking Unit pays a non-resident on post-1 April 2005 money carries no TDS.",
+    "plain_note": "Interest an Offshore Banking Unit pays on a deposit or borrowing made on or after 1 April 2005 carries no TDS when the money came from a non-resident or a person not ordinarily resident in India.",
     "text": "(8) Irrespective of anything contained in sub-section (6), the deduction of tax shall not be made from the interest paid by an Offshore Banking Unit on borrowing from or deposit made on or after 1st April, 2005, by a non-resident or a person not ordinarily resident in India."
   },
   {
@@ -50,8 +59,8 @@
       "393(3)",
       "394(1)"
     ],
-    "plain_note": "Without a valid PAN the rate goes up. TDS: the highest of the row rate, the rates in force, and 20% (5% for rows 8(ii) and 8(v) of section 393(1)). TCS: the higher of twice the row rate and 5%, but never more than 20%. Clauses (c) and (d) spare some non-residents.",
-    "text": "(b) in case of failure to comply with provisions of clause (a)—\n(i) tax shall be deducted at the higher of the following rates:—\n(A) at the rate specified in the relevant provision of this Act; or\n(B) at the rate or rates in force; or\n(C) at the rate of 5% where tax is required to be deducted under section 393(1) [Table: Sl. No. 8(ii) or 8(v)]; or 20% in any other case;\n(ii) tax shall be collected at the higher of the following rates, not exceeding 20%—\n(A) at twice the rate specified in the relevant provision of this Act; or\n(B) at the rate of 5%;\n(c) the provisions of clause (b)(i) shall not apply to a non-resident, not being a company or a foreign company, in respect of—\n(i) payment of interest on long-term bonds as specified in section 393(2) (Table: Sl. Nos. 2, 3 and 4); and\n(ii) any other payment subject to such conditions, as may be prescribed;\n(d) the provisions of clause (b)(ii) shall not apply to a non-resident who does not have permanent establishment in India (which includes a fixed place of business through which the business of the enterprise is wholly or partly carried on);"
+    "plain_note": "Without a valid PAN the rate goes up. TDS: the highest of the row rate, the rates in force, and 20% (5% for rows 8(ii) and 8(v) of section 393(1)). TCS: the higher of twice the row rate and 5%, but never more than 20%. The TDS increase does not apply to \"a non-resident, not being a company or a foreign company\" (the Act's words) on interest under section 393(2) rows 2, 3 and 4, or on other payments that meet conditions set by rules. The TCS increase does not apply to a non-resident without a permanent establishment in India. For rent under row 2(i), the tax cannot be more than the last month's rent.",
+    "text": "(b) in case of failure to comply with provisions of clause (a)—\n(i) tax shall be deducted at the higher of the following rates:—\n(A) at the rate specified in the relevant provision of this Act; or\n(B) at the rate or rates in force; or\n(C) at the rate of 5% where tax is required to be deducted under section 393(1) [Table: Sl. No. 8(ii) or 8(v)]; or 20% in any other case;\n(ii) tax shall be collected at the higher of the following rates, not exceeding 20%—\n(A) at twice the rate specified in the relevant provision of this Act; or\n(B) at the rate of 5%;\n(c) the provisions of clause (b)(i) shall not apply to a non-resident, not being a company or a foreign company, in respect of—\n(i) payment of interest on long-term bonds as specified in section 393(2) (Table: Sl. Nos. 2, 3 and 4); and\n(ii) any other payment subject to such conditions, as may be prescribed;\n(d) the provisions of clause (b)(ii) shall not apply to a non-resident who does not have permanent establishment in India (which includes a fixed place of business through which the business of the enterprise is wholly or partly carried on);\n(e) in respect of rent specified in section 393(1) [Table: Sl. No. 2(i)], if the tax is required to be deducted as per clause (b)(i), then such deduction shall not exceed the amount of rent payable for the last month of the tax year or the last month of the tenancy, as the case may be;"
   },
   {
     "section": "393(10)",
@@ -61,7 +70,7 @@
       "393(2)",
       "393(3)"
     ],
-    "plain_note": "If the payer agreed to bear the tax, the income is grossed up first.",
+    "plain_note": "If the payer agreed to bear the tax, the income is grossed up first. This does not apply to tax an employer chooses to pay on non-monetary perquisites under section 392(2)(a).",
     "text": "(10) In a case other than that referred to in section 392(2)(a), where under an agreement or an arrangement, if the tax chargeable on any income of the recipient referred to in this Chapter is to be borne by the payer, then, for the purposes of deduction of tax, the income shall be increased to an amount which after deduction of tax as per provisions of this Chapter becomes equal to the net amount payable under such agreement or arrangement."
   },
   {

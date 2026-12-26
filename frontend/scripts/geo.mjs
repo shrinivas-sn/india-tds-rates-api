@@ -62,7 +62,7 @@ export function buildOpenApiSpec(siteUrl) {
           : {}),
         responses: {
           200: { description: 'Successful JSON envelope `{ success: true, data, meta }`' },
-          400: { description: 'Validation error (`INVALID_PARAM` / `MISSING_PARAM`)' },
+          400: { description: 'Validation error (`INVALID_PARAM` / `MISSING_PARAM` / `UNKNOWN_PARAM`)' },
           404: { description: 'Unknown row, section, payee or serial; the reply names valid or closest values' },
           429: { description: 'Rate limit exceeded (`RATE_LIMITED`)' },
         },

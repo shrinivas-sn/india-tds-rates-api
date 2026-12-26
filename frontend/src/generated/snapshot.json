@@ -97,7 +97,7 @@
        "on": "all payees"
       }
      ],
-     "note": "Ordinary commission and brokerage: 2% once the year's total passes Rs 20,000. Individuals and HUFs deduct only if last year's turnover made them a \"specified person\".",
+     "note": "Ordinary commission and brokerage: 2% once the year's total passes Rs 20,000. Individuals and HUFs deduct only if last year's turnover made them a \"specified person\". BSNL and MTNL call office commission is spared.",
      "text": "Any income by way of commission [not being insurance commission referred to in serial number 1(i)] or brokerage.",
      "ref": "Section 393(1), Sl. No. 1(ii), Gazette page 398",
      "path": "/v1/tds/393-1-1-ii",
@@ -116,7 +116,7 @@
        "on": "all payees"
       }
      ],
-     "note": "This is the tenant's rule: a person who is not a \"specified person\" and pays more than Rs 50,000 rent for a month deducts 2%. Note 1 makes it a single deduction, for the last month of the tax year or of the tenancy.",
+     "note": "This is the tenant's rule: a person who is not a \"specified person\" and pays more than Rs 50,000 rent for a month deducts 2%. Only rent for land or buildings counts here, not machinery or furniture. Note 1 makes it a single deduction, for the last month of the tax year or of the tenancy.",
      "text": "Any income by way of rent.",
      "ref": "Section 393(1), Sl. No. 2(i), Gazette page 398",
      "path": "/v1/tds/393-1-2-i",
@@ -139,7 +139,7 @@
        "on": "use of land, building, furniture or fittings"
       }
      ],
-     "note": "Business rent splits by what is rented: 2% for machinery, plant or equipment and 10% for land, buildings, furniture or fittings. The Rs 50,000 test is per month, not per year.",
+     "note": "Business rent splits by what is rented: 2% for machinery, plant or equipment and 10% for land, buildings, furniture or fittings. The Rs 50,000 test is per month, not per year. Individuals and HUFs deduct only if last year's turnover made them a \"specified person\". Rent a REIT receives on real estate it owns directly is spared.",
      "text": "Any income by way of rent.",
      "ref": "Section 393(1), Sl. No. 2(ii), Gazette page 398",
      "path": "/v1/tds/393-1-2-ii",
@@ -158,7 +158,7 @@
        "on": "the higher of the consideration and the stamp duty value"
       }
      ],
-     "note": "A property buyer deducts 1% when the price or the stamp duty value is Rs 50 lakh or more. The test uses \"equal to or greater than\", so exactly Rs 50 lakh is caught, and shares of joint buyers are added together.",
+     "note": "A property buyer deducts 1% when the price or the stamp duty value is Rs 50 lakh or more. The test uses \"equal to or greater than\", so exactly Rs 50 lakh is caught, and shares of joint buyers are added together. A payer already covered by row 3(iii) is left out.",
      "text": "Any consideration for transfer of any immovable property (other than agricultural land).",
      "ref": "Section 393(1), Sl. No. 3(i), Gazette page 399",
      "path": "/v1/tds/393-1-3-i",
@@ -177,7 +177,7 @@
        "on": "consideration not in kind"
       }
      ],
-     "note": "Money paid to a landowner under a section 67(14) development agreement has 10% deducted from the first rupee. If row 3(i) could also apply, Note 2 says only this row is used.",
+     "note": "Money paid under a section 67(14) development agreement has 10% deducted from the first rupee; the part paid in kind is outside the row. If row 3(i) could also apply, Note 2 says only this row is used.",
      "text": "Any consideration, not being consideration in kind, under the agreement referred to in section 67(14).",
      "ref": "Section 393(1), Sl. No. 3(ii), Gazette page 399",
      "path": "/v1/tds/393-1-3-ii",
@@ -196,7 +196,7 @@
        "on": "all payees"
       }
      ],
-     "note": "When property other than agricultural land is taken over by law, 10% is deducted from the compensation once the year's total passes Rs 5 lakh.",
+     "note": "When property other than agricultural land is taken over by law, 10% is deducted from the compensation once the year's total passes Rs 5 lakh. An award exempt under section 96 of the 2013 land acquisition law is spared.",
      "text": "Any sum, being in the nature of—\n(a) compensation or the enhanced compensation; or\n(b) consideration or the enhanced consideration, on account of compulsory acquisition, under any law for the time being in force, of any immovable property (other than agricultural land).",
      "ref": "Section 393(1), Sl. No. 3(iii), Gazette page 399",
      "path": "/v1/tds/393-1-3-iii",
@@ -234,7 +234,7 @@
        "on": "resident unit holder"
       }
      ],
-     "note": "A business trust deducts 10% on the listed kinds of distributed income, with no minimum amount.",
+     "note": "A business trust deducts 10% on the listed kinds of distributed income, with no minimum amount. Dividend-type income is spared when the project company has not opted for section 200.",
      "text": "Any distributed income referred to in section 223, being of the nature referred to in Schedule V (Table: Sl. Nos. 3 and 4), payable to a unitholder of a Business Trust.",
      "ref": "Section 393(1), Sl. No. 4(ii), Gazette page 400",
      "path": "/v1/tds/393-1-4-ii",
@@ -291,7 +291,7 @@
        "on": "all payees"
       }
      ],
-     "note": "Interest on bonds, debentures and other securities is covered once the year's total passes Rs 10,000. The percentage is not in this table; it comes from the Finance Act of the year.",
+     "note": "Interest on bonds, debentures and other securities is covered once the year's total passes Rs 10,000. The percentage is not in this table; it comes from the Finance Act of the year. Most government securities, and securities held by insurers, are spared: see the linked no-deduction case.",
      "text": "Any income by way of Interest on securities.",
      "ref": "Section 393(1), Sl. No. 5(i), Gazette page 400",
      "path": "/v1/tds/393-1-5-i",
@@ -310,7 +310,7 @@
        "on": "all payees"
       }
      ],
-     "note": "Deposit interest from a bank, co-operative bank or notified post office scheme: deduction starts above Rs 1 lakh a year for a senior citizen and above Rs 50,000 for anyone else.",
+     "note": "Deposit interest from a bank, co-operative bank or notified post office scheme: deduction starts above Rs 1 lakh a year for a senior citizen and above Rs 50,000 for anyone else. Several payees and deposits are spared: see the linked no-deduction case.",
      "text": "Any income by way of interest other than interest on securities.",
      "ref": "Section 393(1), Sl. No. 5(ii), Gazette page 400",
      "path": "/v1/tds/393-1-5-ii",
@@ -329,7 +329,7 @@
        "on": "all payees"
       }
      ],
-     "note": "Interest paid by a business that is not a bank, co-operative bank or post office, for example on a loan or company deposit. The limit is Rs 10,000 a year.",
+     "note": "Interest paid by a business that is not a bank, co-operative bank or post office, for example on a loan or company deposit. The limit is Rs 10,000 a year. An individual or HUF deducts only if last year's turnover made them a \"specified person\". Several kinds of interest are spared: see the linked no-deduction case.",
      "text": "Any income being interest other than interest on securities.",
      "ref": "Section 393(1), Sl. No. 5(iii), Gazette page 401",
      "path": "/v1/tds/393-1-5-iii",
@@ -352,7 +352,7 @@
        "on": "any other contractor"
       }
      ],
-     "note": "Contract work, including supply of labour: 1% when the contractor is an individual or HUF, 2% otherwise. Either limit can trigger it: one bill above Rs 30,000, or bills above Rs 1 lakh in the year.",
+     "note": "Contract work, including supply of labour: 1% when the contractor is an individual or HUF, 2% otherwise. Either limit can trigger it: one bill above Rs 30,000, or bills above Rs 1 lakh in the year. The payer must be a \"designated person\", which includes an individual or HUF only above a turnover test. Small goods transporters and purely personal work are spared, on conditions.",
      "text": "Any sum for carrying out any work (including supply of labour for carrying out any work) in pursuance of a contract between the contractor and a designated person.",
      "ref": "Section 393(1), Sl. No. 6(i), Gazette page 401",
      "path": "/v1/tds/393-1-6-i",
@@ -394,7 +394,7 @@
        "on": "every other sum in this row"
       }
      ],
-     "note": "Professional fees are 10%; purely technical service fees, film royalty and call-centre payees are 2%. The limit is Rs 50,000 except for director fees, which have no limit at all.",
+     "note": "Technical service fees, royalty for films and call-centre payees are 2%; everything else in the row, such as professional fees, director fees and other royalty, is 10%. The limit is Rs 50,000 except for director fees, which have no limit at all. Director pay taxed as salary is outside the row, and so are fees an individual or HUF pays for purely personal purposes.",
      "text": "Any sum by way of—\n(a) fees for professional services; or\n(b) fees for technical services; or\n(c) remuneration or fees or commission by whatever name called, other than those on which tax is deductible under section 392, to a director of a company; or\n(d) royalty; or\n(e) any sum referred to in section 26(2)(h).",
      "ref": "Section 393(1), Sl. No. 6(iii), Gazette page 402",
      "path": "/v1/tds/393-1-6-iii",
@@ -413,7 +413,7 @@
        "on": "all payees"
       }
      ],
-     "note": "A domestic company deducts 10% before paying a dividend. The row has no limit, but a separate no-deduction case spares an individual shareholder paid up to Rs 10,000 in the year by a mode other than cash.",
+     "note": "A domestic company deducts 10% before paying a dividend. The row has no limit, but a separate no-deduction case spares an individual shareholder paid up to Rs 10,000 in the year by a mode other than cash, and also insurers, some business trust holdings and notified persons.",
      "text": "Any dividend (including dividend on preference shares) declared.",
      "ref": "Section 393(1), Sl. No. 7, Gazette page 402",
      "path": "/v1/tds/393-1-7",
@@ -432,7 +432,7 @@
        "on": "the income part of the payout, not the whole sum"
       }
      ],
-     "note": "On a taxable life insurance payout, 2% is worked out on the income inside the payout, not on the full cheque. Payouts exempt under Schedule II are outside the row.",
+     "note": "On a taxable life insurance payout, 2% is worked out on the income inside the payout, not on the full cheque. The limit is Rs 1 lakh. Payouts exempt under Schedule II are outside the row.",
      "text": "Any sum under a life insurance policy, including the sum allocated as bonus on such policy, other than the amount not includible in the total income under Schedule II (Table: Sl. No. 2).",
      "ref": "Section 393(1), Sl. No. 8(i), Gazette page 402",
      "path": "/v1/tds/393-1-8-i",
@@ -451,7 +451,7 @@
        "on": "only the part above Rs 50 lakh"
       }
      ],
-     "note": "A buyer whose turnover passed Rs 10 crore last year deducts 0.1% on goods bought beyond Rs 50 lakh, and only on the excess. It drops away when another TDS or TCS rule covers the same deal.",
+     "note": "A buyer whose turnover passed Rs 10 crore last year deducts 0.1% on goods bought beyond Rs 50 lakh, and only on the excess. It drops away when another TDS or TCS rule covers the same deal. The government can notify buyers who are left out.",
      "text": "Any sum exceeding fifty lakh rupees for purchase of any goods.",
      "ref": "Section 393(1), Sl. No. 8(ii), Gazette page 403",
      "path": "/v1/tds/393-1-8-ii",
@@ -470,7 +470,7 @@
        "on": "total income after deductions and rebate"
       }
      ],
-     "note": "For people aged 75 or more with only pension and same-bank interest, the bank works out the tax on total income and deducts it. The table gives neither a percentage nor a rupee limit.",
+     "note": "For people aged 75 or more with only pension and same-bank interest, who have given the bank a declaration, a bank notified by the government works out the tax on total income and deducts it. The table gives neither a percentage nor a rupee limit.",
      "text": "Total income of a specified senior citizen after giving effect to deduction allowable under Chapter VIII and rebate allowable under section 156.",
      "ref": "Section 393(1), Sl. No. 8(iii), Gazette page 403",
      "path": "/v1/tds/393-1-8-iii",
@@ -489,7 +489,7 @@
        "on": "value, or total value, of the benefit or perquisite"
       }
      ],
-     "note": "Free goods, trips or other perks given to a resident in the course of business: 10% of their value once the year's total passes Rs 20,000. Where the perk is in kind, the giver must see the tax is paid before handing it over.",
+     "note": "Free goods, trips or other perks given to a resident in the course of business: 10% of their value once the year's total passes Rs 20,000. Where the perk is in kind, the giver must see the tax is paid before handing it over. Individuals and HUFs deduct only if last year's turnover made them a \"specified person\".",
      "text": "Any benefit or perquisite, whether convertible into money or not, arising from business or the exercise of a profession of any resident.",
      "ref": "Section 393(1), Sl. No. 8(iv), Gazette page 403",
      "path": "/v1/tds/393-1-8-iv",
@@ -508,7 +508,7 @@
        "on": "gross amount of the sale, services or both"
       }
      ],
-     "note": "A marketplace deducts 0.1% of the gross sale value it helps a resident seller make. There is no limit in this row; small individual or HUF sellers are spared by a separate no-deduction case.",
+     "note": "A marketplace deducts 0.1% of the gross sale value it helps a resident seller make. There is no limit in this row; small individual or HUF sellers are spared by a separate no-deduction case. When the sale is of a virtual digital asset, row 8(vi) applies instead.",
      "text": "Any sum on account of sale of goods or provision of services by an e-commerce participant, facilitated by an e-commerce operator through its digital or electronic facility or platform.",
      "ref": "Section 393(1), Sl. No. 8(v), Gazette page 403",
      "path": "/v1/tds/393-1-8-v",
@@ -552,7 +552,7 @@
        "on": "all payees in this row"
       }
      ],
-     "note": "Fees to a visiting foreign player, performer or sports body have 20% deducted.",
+     "note": "Section 211 income of a non-resident player or performer who is not an Indian citizen, or of a non-resident sports body, has 20% deducted.",
      "text": "Any income referred to in section 211.",
      "ref": "Section 393(2), Sl. No. 1, Gazette page 405",
      "path": "/v1/tds/393-2-1",
@@ -571,7 +571,7 @@
        "on": "loans and bonds dated within the periods in the row"
       }
      ],
-     "note": "A 5% rate for older overseas borrowing in foreign currency. It is closed to loans and bonds dated 1 July 2023 or later.",
+     "note": "A 5% rate for older overseas borrowing in foreign currency. It is closed to loans and bonds dated 1 July 2023 or later. The borrowing needs central government approval, and only interest up to the government-approved rate is covered.",
      "text": "Any income by way of interest payable in respect of moneys borrowed in foreign currency from a source outside India,—\n(a) under a loan agreement or issue of long-term infrastructure bond on or after the 1st July, 2012 but before the 1st July, 2023; or\n(b) by way of issue of any long-term bond on or after the 1st October, 2014 but before the 1st July, 2023, which is approved by the Central Government in this behalf.",
      "ref": "Section 393(2), Sl. No. 2, Gazette page 405",
      "path": "/v1/tds/393-2-2",
@@ -590,7 +590,7 @@
        "on": "bonds issued before 1 July 2023"
       }
      ],
-     "note": "Rupee bonds sold abroad before 1 July 2023 keep a 5% rate on interest.",
+     "note": "Rupee bonds sold abroad before 1 July 2023 keep a 5% rate on interest. Only interest up to the government-approved rate is covered.",
      "text": "Any income by way of interest payable in respect of moneys borrowed from a source outside India by way of issue of rupee denominated bond before the 1st July, 2023.",
      "ref": "Section 393(2), Sl. No. 3, Gazette page 405",
      "path": "/v1/tds/393-2-3",
@@ -613,7 +613,7 @@
        "on": "bonds issued on or after 1 July 2023"
       }
      ],
-     "note": "For bonds listed only on an exchange in an International Financial Services Centre, the issue date decides: 4% for the older window, 9% from 1 July 2023.",
+     "note": "For bonds listed only on an exchange in an International Financial Services Centre, the issue date decides: 4% for the older window, 9% from 1 July 2023. Only interest up to the government-approved rate is covered.",
      "text": "Any income by way of interest payable in respect of moneys borrowed from a source outside India by way of issue of any long-term bond or rupee denominated bond, which is listed only on a recognised stock exchange located in any International Financial Services Centre.",
      "ref": "Section 393(2), Sl. No. 4, Gazette page 406",
      "path": "/v1/tds/393-2-4",
@@ -655,7 +655,7 @@
        "on": "income of the nature in Schedule V, Table Sl. No. 3.B(b)"
       }
      ],
-     "note": "A REIT or InvIT paying a non-resident unit holder uses 5% or 10%, depending on which Schedule V item the income falls in.",
+     "note": "A REIT or InvIT paying a non-resident unit holder uses 5% or 10%, depending on which Schedule V item the income falls in. Dividend-type income is spared when the project company has not opted for section 200.",
      "text": "Any distributed income referred to in section 223, being of the nature referred to in Schedule V (Table: Sl. No. 3).",
      "ref": "Section 393(2), Sl. No. 6, Gazette page 406",
      "path": "/v1/tds/393-2-6",
@@ -693,7 +693,7 @@
        "on": "all payees in this row"
       }
      ],
-     "note": "An investment fund paying a non-resident unit holder deducts on the taxable part at rates in force.",
+     "note": "An investment fund paying a non-resident unit holder deducts on the taxable part at rates in force. Income this Act does not tax is spared.",
      "text": "Any income, other than that proportion of income which is exempt under Schedule V (Table: Sl. No. 2), in respect of units of an investment fund specified in section 224.",
      "ref": "Section 393(2), Sl. No. 8, Gazette page 406",
      "path": "/v1/tds/393-2-8",
@@ -731,7 +731,7 @@
        "on": "unless a lower treaty rate applies under Note 2"
       }
      ],
-     "note": "Mutual fund income of a non-resident: 20%, or the tax treaty rate when it is lower and the payee has given the certificate named in Note 2.",
+     "note": "Mutual fund income of a non-resident: 20%, or the tax treaty rate when it is lower and the payee has given the certificate named in Note 2. Unit Trust of India units held by a non-resident Indian or HUF can be spared, on conditions set by rules.",
      "text": "Any income—\n(a) in respect of units of a Mutual Fund specified under Schedule VII (Table: Sl. No. 20 or 21); or\n(b) in respect of units from the specified company.",
      "ref": "Section 393(2), Sl. No. 10, Gazette page 407",
      "path": "/v1/tds/393-2-10",
@@ -826,7 +826,7 @@
        "on": "unless a lower treaty rate applies under Note 2"
       }
      ],
-     "note": "Securities income of a Foreign Institutional Investor: 20%, or a lower treaty rate with the certificate named in Note 2.",
+     "note": "Securities income of a Foreign Institutional Investor: 20%, or a lower treaty rate with the certificate named in Note 2. Capital gains from selling these securities are spared.",
      "text": "Any income in respect of securities referred to in section 210(1) (Table: Sl. No. 1).",
      "ref": "Section 393(2), Sl. No. 15, Gazette page 407",
      "path": "/v1/tds/393-2-15",
@@ -845,7 +845,7 @@
        "on": "all payees in this row"
       }
      ],
-     "note": "The same kind of securities income, when paid to a Schedule VI specified fund, carries 10%.",
+     "note": "The same kind of securities income, when paid to a Schedule VI specified fund, carries 10%. Income that Schedule VI exempts is spared.",
      "text": "Any income in respect of securities referred to in section 210(1) (Table: Sl. No. 1).",
      "ref": "Section 393(2), Sl. No. 16, Gazette page 407",
      "path": "/v1/tds/393-2-16",
@@ -864,7 +864,7 @@
        "on": "all payees in this row"
       }
      ],
-     "note": "The catch-all row: any other taxable sum paid to a non-resident or foreign company, except salary. No percentage is printed; the Finance Act or a treaty rate applies, and there is no rupee limit in the row.",
+     "note": "The catch-all row: any other taxable sum paid to a non-resident or foreign company, except salary and the interest covered by rows 2 to 5. No percentage is printed; the Finance Act or a treaty rate applies, and there is no rupee limit in the row.",
      "text": "Any interest (not being interest referred to against serial numbers 2, 3, 4 and 5) or any other sum chargeable under the provisions of this Act, not being income chargeable under the head “Salaries”.",
      "ref": "Section 393(2), Sl. No. 17, Gazette page 407",
      "path": "/v1/tds/393-2-17",
@@ -965,7 +965,7 @@
        "on": "all payees"
       }
      ],
-     "note": "Banks and post offices deduct 2% once a customer's cash withdrawals pass Rs 1 crore in the year, or Rs 3 crore for a co-operative society.",
+     "note": "Banks and post offices deduct 2% once a customer's cash withdrawals pass Rs 1 crore in the year, or Rs 3 crore for a co-operative society. Withdrawals by the Government, banks, post offices, business correspondents and white label ATM operators are spared.",
      "text": "Any sum, paid in cash, from one or more accounts maintained by any person (herein referred as recipient).",
      "ref": "Section 393(3), Sl. No. 5, Gazette page 409",
      "path": "/v1/tds/393-3-5",
@@ -1028,7 +1028,7 @@
        "on": "whole receipt"
       }
      ],
-     "note": "The seller collects 2% on liquor for human consumption, up from the 1% first printed in the Act.",
+     "note": "The seller collects 2% on liquor for human consumption, up from the 1% first printed in the Act. A resident buyer can avoid it with a written declaration that the goods are for manufacturing, processing, producing or generating power, not for trading. Public sector companies, governments, clubs and people buying retail for personal use do not count as buyers.",
      "text": "Sale of alcoholic liquor for human consumption.",
      "ref": "Section 394(1), Sl. No. 1, Gazette page 417",
      "path": "/v1/tcs?serial=1",
@@ -1047,7 +1047,7 @@
        "on": "whole receipt"
       }
      ],
-     "note": "Tendu leaves come down to 2% from the 5% first printed in the Act.",
+     "note": "Tendu leaves come down to 2% from the 5% first printed in the Act. A resident buyer can avoid it with a written declaration that the goods are for manufacturing, processing, producing or generating power, not for trading. Public sector companies, governments, clubs and people buying retail for personal use do not count as buyers.",
      "text": "Sale of tendu leaves.",
      "ref": "Section 394(1), Sl. No. 2, Gazette page 417",
      "path": "/v1/tcs?serial=2",
@@ -1066,7 +1066,7 @@
        "on": "whole receipt"
       }
      ],
-     "note": "Timber from any source, and other forest produce taken under a forest lease, carry 2%. The 2026 Finance Act left this row alone.",
+     "note": "Timber from any source, and other forest produce taken under a forest lease, carry 2%. The 2026 Finance Act left this row alone. A resident buyer can avoid it with a written declaration that the goods are for manufacturing, processing, producing or generating power, not for trading. Public sector companies, governments, clubs and people buying retail for personal use do not count as buyers.",
      "text": "Sale of timber whether obtained under a forest lease or otherwise; or any other forest produce (not being timber or tendu leaves) obtained under a forest lease.",
      "ref": "Section 394(1), Sl. No. 3, Gazette page 417",
      "path": "/v1/tcs?serial=3",
@@ -1085,7 +1085,7 @@
        "on": "whole receipt"
       }
      ],
-     "note": "Scrap goes to 2% from the 1% first printed in the Act. Only waste from manufacturing or mechanical working counts as scrap.",
+     "note": "Scrap goes to 2% from the 1% first printed in the Act. Only waste from manufacturing or mechanical working counts as scrap. A resident buyer can avoid it with a written declaration that the goods are for manufacturing, processing, producing or generating power, not for trading. Public sector companies, governments, clubs and people buying retail for personal use do not count as buyers.",
      "text": "Sale of scrap.",
      "ref": "Section 394(1), Sl. No. 4, Gazette page 417",
      "path": "/v1/tcs?serial=4",
@@ -1104,7 +1104,7 @@
        "on": "whole receipt"
       }
      ],
-     "note": "Coal, lignite and iron ore go to 2% from the 1% first printed in the Act.",
+     "note": "Coal, lignite and iron ore go to 2% from the 1% first printed in the Act. A resident buyer can avoid it with a written declaration that the goods are for manufacturing, processing, producing or generating power, not for trading. Public sector companies, governments, clubs and people buying retail for personal use do not count as buyers.",
      "text": "Sale of minerals, being coal or lignite or iron ore.",
      "ref": "Section 394(1), Sl. No. 5, Gazette page 417",
      "path": "/v1/tcs?serial=5",
@@ -1123,7 +1123,7 @@
        "on": "sale consideration"
       }
      ],
-     "note": "A sale above Rs 10 lakh of a motor vehicle, or of other goods the government notifies, carries 1%. The notified list is not in the Act, so it is not in this API.",
+     "note": "A sale above Rs 10 lakh of a motor vehicle, or of other goods the government notifies, carries 1%. The notified list is not in the Act, so it is not in this API. Governments, foreign missions, local authorities and public sector companies that carry passengers do not count as buyers.",
      "text": "Sale consideration exceeding ten lakh rupees in case of—\n(a) motor vehicle; or\n(b) any other goods, as may be notified by the Central Government.",
      "ref": "Section 394(1), Sl. No. 6, Gazette page 417",
      "path": "/v1/tcs?serial=6",
@@ -1146,7 +1146,7 @@
        "on": "any other purpose"
       }
      ],
-     "note": "Money sent abroad beyond Rs 10 lakh: 2% for education or medical treatment (was 5%), 20% for anything else. Money borrowed for education from a section 129(3)(b) financial institution is spared.",
+     "note": "Money sent abroad beyond Rs 10 lakh: 2% for education or medical treatment (was 5%), 20% for anything else. Money borrowed for education from a section 129(3)(b) financial institution is spared. So is money on which the tour seller already collected tax, and any case where the buyer has already deducted TDS. Some remitters are left out: see the buyer definition.",
      "text": "Remittance under the Liberalised Remittance Scheme of an amount or aggregate of the amounts exceeding ten lakh rupees—",
      "ref": "Section 394(1), Sl. No. 7, Gazette page 418",
      "path": "/v1/tcs?serial=7",
@@ -1165,7 +1165,7 @@
        "on": "whole amount, no slab"
       }
      ],
-     "note": "Overseas tour packages now carry one rate, 2%, in place of the 5% and 20% slabs first printed in the Act. There is no Rs 10 lakh cut-off any more.",
+     "note": "Overseas tour packages now carry one rate, 2%, in place of the 5% and 20% slabs first printed in the Act. There is no Rs 10 lakh cut-off any more. Nothing is collected if the buyer has already deducted TDS. Some buyers are left out: see the buyer definition.",
      "text": "Sale of “overseas tour programme package” including expenses for travel or hotel stay or boarding or lodging or any such similar or related expenditure.",
      "ref": "Section 394(1), Sl. No. 8, Gazette page 418",
      "path": "/v1/tcs?serial=8",
@@ -1184,7 +1184,7 @@
        "on": "whole receipt"
       }
      ],
-     "note": "Whoever grants a licence or lease of a parking lot, toll plaza, mine or quarry for business collects 2%. Oil and gas mining is left out.",
+     "note": "Whoever grants a licence or lease of a parking lot, toll plaza, mine or quarry for business collects 2%. Oil and gas mining is left out. A public sector company that takes the lease or licence is left out too.",
      "text": "Use of parking lot or toll plaza or mine or quarry for the purpose of business, excluding mining and quarrying of mineral oil (including petroleum and natural gas).",
      "ref": "Section 394(1), Sl. No. 9, Gazette page 418",
      "path": "/v1/tcs?serial=9",
@@ -1276,7 +1276,7 @@
    "amended_by": "Finance Act, 2026, section 86",
    "amends": "Section 395",
    "effective_from": "2026-04-01",
-   "plain_note": "A payee can also apply for a lower or nil deduction certificate to a prescribed authority that checks the application electronically."
+   "plain_note": "A payee can also apply for a lower or nil deduction certificate to a prescribed authority that checks the application electronically, on conditions set by rules."
   },
   {
    "id": "fa2026-87",

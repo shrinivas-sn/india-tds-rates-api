@@ -25,6 +25,14 @@ class ApiError extends Error {
 
 const badParam = (message) => new ApiError(400, 'INVALID_PARAM', message);
 
+/** A misspelt filter must not return the unfiltered table, so names are checked exactly. */
+function onlyParams(query, valid) {
+  const unknown = Object.keys(query).find((name) => !valid.includes(name));
+  if (unknown === undefined) return;
+  const help = valid.length ? `Valid parameters: ${valid.join(', ')}. Names are case-sensitive.` : 'This route takes no query parameters.';
+  throw new ApiError(400, 'UNKNOWN_PARAM', `Unknown parameter "${unknown.slice(0, MAX_QUERY)}". ${help}`, { valid_parameters: valid });
+}
+
 function scalar(value, name) {
   if (value === undefined) return null;
   if (typeof value !== 'string') throw badParam(`Parameter "${name}" must be given once, as a single value.`);
@@ -74,7 +82,7 @@ function createService(options = {}) {
   const withStatus = (change) => ({ ...change, status: change.effective_from <= today() ? 'in_force' : 'not_yet_in_force' });
   const changesFor = (id) => load('changes').filter((c) => c.affected_ids.includes(id)).map(withStatus);
   const define = (keys = []) => keys.map((key) => ({ term: key, ...load('definitions')[key] }));
-  const rulesFor = (section) => load('general-rules').filter((r) => r.applies_to_sections.includes(section));
+  const rulesFor = (section, id) => load('general-rules').filter((r) => r.applies_to_sections.includes(section) && (!r.applies_to_ids || r.applies_to_ids.includes(id)));
 
   function listTds(query) {
     const section = scalar(query.section, 'section');
@@ -104,6 +112,7 @@ function createService(options = {}) {
     const row = tdsRows().find((r) => r.id === id);
     if (!row) {
       if (/^394-/.test(id)) throw new ApiError(404, 'UNKNOWN_ID', `"${text}" is a TCS row. Use /v1/tcs.`, { see: '/v1/tcs' });
+      if (id === '194c') throw new ApiError(404, 'UNKNOWN_ID', `"${text}" is a section number of the 1961 Act, not a row id. Its row in the 2025 Act is 393-1-6-i: /v1/tds/393-1-6-i`, { closest: ['393-1-6-i'], see: '/v1/tds/393-1-6-i' });
       const closest = tdsRows().map((r) => [distance(id, r.id), r.id]).sort((a, b) => a[0] - b[0]).slice(0, 5).map(([, v]) => v);
       const old = /^19[2-6]/.test(id) ? ' Section numbers of the 1961 Act are not mapped here, except 194C.' : '';
       throw new ApiError(404, 'UNKNOWN_ID', `No TDS row "${text}".${old} Closest ids: ${closest.join(', ')}. Find a row by words with /v1/search?q=`, { closest });
@@ -114,7 +123,7 @@ function createService(options = {}) {
       ...rest,
       no_deduction_cases: noDeductionIds.map((x) => pick(load('no-deduction').find((r) => r.id === x), ['id', 'title', 'plain_note', 'condition'])),
       definitions: define(definitions),
-      general_rules: rulesFor(row.section),
+      general_rules: rulesFor(row.section, id),
       changes: changesFor(id),
     };
   }
@@ -179,4 +188,4 @@ function createService(options = {}) {
   return { meta, listTds, getTds, listTcs, search, listChanges };
 }
 
-module.exports = { ApiError, createService };
+module.exports = { ApiError, createService, onlyParams };
