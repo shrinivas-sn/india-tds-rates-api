@@ -1,0 +1,61 @@
+{
+  "name": "India TDS and TCS Rates API",
+  "attribution": "Income-tax Act, 2025 and Finance Act, 2026, as published in the Gazette of India by the Ministry of Law and Justice (Legislative Department)",
+  "source": "Gazette of India, Extraordinary, Part II, Section 1",
+  "source_url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf",
+  "license": "Act text reproduced with original notes under section 52(1)(q)(ii) of the Copyright Act, 1957. That section is an exception to copyright, not a licence.",
+  "latest_fetched_at": "2026-12-26T15:42:37.073Z",
+  "law_as_of": "2026-04-22",
+  "effective_from": "2026-04-01",
+  "counts": {
+    "tds_rate_rows": 48,
+    "no_deduction_rows": 19,
+    "tcs_rows": 9,
+    "changes": 17
+  },
+  "serials": {
+    "393(1)": 8,
+    "393(2)": 17,
+    "393(3)": 7,
+    "393(4)": 19,
+    "394(1)": 9
+  },
+  "disclaimer": "Not tax advice. Later notifications, circulars or amendments may exist and are not tracked here. Check the current law before you deduct or collect tax.",
+  "not_provided": [
+    "A percentage where the Act says \"rates in force\": read the Finance Act of the tax year, or the tax treaty",
+    "Salary TDS and provident fund withdrawals (section 392)",
+    "Surcharge and cess, and any worked-out tax amount",
+    "Old 1961 Act section numbers, except 194C, the only one found on an official page",
+    "Notifications, circulars and rules, including the list of goods notified for TCS serial 6(b)",
+    "Tax treaty rates"
+  ],
+  "sources": [
+    {
+      "id": "income-tax-act-2025",
+      "file": "income-tax-act-2025_egazette-265620.pdf",
+      "title": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf",
+      "date": "2025-08-21",
+      "sha256": "7acfb16fd7f3db8b4f85fc532b6d6924478ef86fa2e5b7683d282f8825f8017c",
+      "fetched_at": "2026-12-26T15:42:37.073Z"
+    },
+    {
+      "id": "finance-act-2026",
+      "file": "finance-act-2026_egazette-271439.pdf",
+      "title": "Finance Act, 2026 (No. 4 of 2026)",
+      "url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf",
+      "date": "2026-03-30",
+      "sha256": "f01136356e61b2534328153941a68f13afd06fe8587d347757c89101d9cc564f",
+      "fetched_at": "2026-12-26T15:42:37.014Z"
+    },
+    {
+      "id": "finance-act-2026-corrigenda",
+      "file": "finance-act-2026_corrigendum_egazette-271980.pdf",
+      "title": "Corrigenda to the Finance Act, 2026 (pages 72 to 76 only; sections 84 to 90 not touched)",
+      "url": "https://egazette.gov.in/WriteReadData/2026/271980.pdf",
+      "date": "2026-04-22",
+      "sha256": "4f3e827772658dd47b311028068d0d1881f28010dec72e6aee07f847a4e78561",
+      "fetched_at": "2026-12-26T15:42:36.919Z"
+    }
+  ]
+}

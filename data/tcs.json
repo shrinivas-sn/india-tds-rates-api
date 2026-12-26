@@ -1,0 +1,428 @@
+[
+  {
+    "id": "394-1-1",
+    "record_type": "tcs_rate",
+    "section": "394(1)",
+    "serial": "1",
+    "title": "Alcoholic liquor",
+    "plain_note": "The seller collects 2% on liquor for human consumption, up from the 1% first printed in the Act.",
+    "nature": "Sale of alcoholic liquor for human consumption.",
+    "collector": "Seller.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 2,
+        "applies_to": "whole receipt"
+      }
+    ],
+    "rate_text_as_first_enacted": "1%",
+    "rates_as_first_enacted": [
+      {
+        "type": "percent",
+        "percent": 1,
+        "applies_to": "whole receipt"
+      }
+    ],
+    "changed_by": "fa2026-85-a",
+    "thresholds": [],
+    "threshold_rule": "none_printed",
+    "conditions": [
+      {
+        "section": "394(2)",
+        "text": "(2) Irrespective of anything contained in sub-section (1) (Table: Sl. Nos. 1 to 5), the collection of tax shall not to be made in respect of receipts specified in sub-section (1) (Table: Sl. Nos. 1 to 5) in respect of the buyer, who is a resident in India, if he furnishes a written declaration in duplicate in such form and manner, as may be prescribed, to the person responsible for collecting tax, mentioning that such goods are to be utilised—\n(a) for the purposes of manufacturing, processing or producing articles or things or for generating power; and\n(b) not for trading purposes."
+      }
+    ],
+    "definitions": [
+      "seller",
+      "buyer_sl_1_to_5"
+    ],
+    "keywords": "liquor alcohol sale",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 417,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "394-1-2",
+    "record_type": "tcs_rate",
+    "section": "394(1)",
+    "serial": "2",
+    "title": "Tendu leaves",
+    "plain_note": "Tendu leaves come down to 2% from the 5% first printed in the Act.",
+    "nature": "Sale of tendu leaves.",
+    "collector": "Seller.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 2,
+        "applies_to": "whole receipt"
+      }
+    ],
+    "rate_text_as_first_enacted": "5%",
+    "rates_as_first_enacted": [
+      {
+        "type": "percent",
+        "percent": 5,
+        "applies_to": "whole receipt"
+      }
+    ],
+    "changed_by": "fa2026-85-b",
+    "thresholds": [],
+    "threshold_rule": "none_printed",
+    "conditions": [
+      {
+        "section": "394(2)",
+        "text": "(2) Irrespective of anything contained in sub-section (1) (Table: Sl. Nos. 1 to 5), the collection of tax shall not to be made in respect of receipts specified in sub-section (1) (Table: Sl. Nos. 1 to 5) in respect of the buyer, who is a resident in India, if he furnishes a written declaration in duplicate in such form and manner, as may be prescribed, to the person responsible for collecting tax, mentioning that such goods are to be utilised—\n(a) for the purposes of manufacturing, processing or producing articles or things or for generating power; and\n(b) not for trading purposes."
+      }
+    ],
+    "definitions": [
+      "seller",
+      "buyer_sl_1_to_5"
+    ],
+    "keywords": "tendu leaves bidi forest",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 417,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "394-1-3",
+    "record_type": "tcs_rate",
+    "section": "394(1)",
+    "serial": "3",
+    "title": "Timber and other forest produce",
+    "plain_note": "Timber from any source, and other forest produce taken under a forest lease, carry 2%. The 2026 Finance Act left this row alone.",
+    "nature": "Sale of timber whether obtained under a forest lease or otherwise; or any other forest produce (not being timber or tendu leaves) obtained under a forest lease.",
+    "collector": "Seller.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 2,
+        "applies_to": "whole receipt"
+      }
+    ],
+    "rate_text_as_first_enacted": "2%",
+    "rates_as_first_enacted": [
+      {
+        "type": "percent",
+        "percent": 2,
+        "applies_to": "whole receipt"
+      }
+    ],
+    "changed_by": null,
+    "thresholds": [],
+    "threshold_rule": "none_printed",
+    "conditions": [
+      {
+        "section": "394(2)",
+        "text": "(2) Irrespective of anything contained in sub-section (1) (Table: Sl. Nos. 1 to 5), the collection of tax shall not to be made in respect of receipts specified in sub-section (1) (Table: Sl. Nos. 1 to 5) in respect of the buyer, who is a resident in India, if he furnishes a written declaration in duplicate in such form and manner, as may be prescribed, to the person responsible for collecting tax, mentioning that such goods are to be utilised—\n(a) for the purposes of manufacturing, processing or producing articles or things or for generating power; and\n(b) not for trading purposes."
+      }
+    ],
+    "definitions": [
+      "seller",
+      "buyer_sl_1_to_5"
+    ],
+    "keywords": "timber wood forest produce lease",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 417,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "394-1-4",
+    "record_type": "tcs_rate",
+    "section": "394(1)",
+    "serial": "4",
+    "title": "Scrap",
+    "plain_note": "Scrap goes to 2% from the 1% first printed in the Act. Only waste from manufacturing or mechanical working counts as scrap.",
+    "nature": "Sale of scrap.",
+    "collector": "Seller.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 2,
+        "applies_to": "whole receipt"
+      }
+    ],
+    "rate_text_as_first_enacted": "1%",
+    "rates_as_first_enacted": [
+      {
+        "type": "percent",
+        "percent": 1,
+        "applies_to": "whole receipt"
+      }
+    ],
+    "changed_by": "fa2026-85-c",
+    "thresholds": [],
+    "threshold_rule": "none_printed",
+    "conditions": [
+      {
+        "section": "394(2)",
+        "text": "(2) Irrespective of anything contained in sub-section (1) (Table: Sl. Nos. 1 to 5), the collection of tax shall not to be made in respect of receipts specified in sub-section (1) (Table: Sl. Nos. 1 to 5) in respect of the buyer, who is a resident in India, if he furnishes a written declaration in duplicate in such form and manner, as may be prescribed, to the person responsible for collecting tax, mentioning that such goods are to be utilised—\n(a) for the purposes of manufacturing, processing or producing articles or things or for generating power; and\n(b) not for trading purposes."
+      }
+    ],
+    "definitions": [
+      "seller",
+      "scrap",
+      "buyer_sl_1_to_5"
+    ],
+    "keywords": "scrap waste metal manufacture",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 417,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "394-1-5",
+    "record_type": "tcs_rate",
+    "section": "394(1)",
+    "serial": "5",
+    "title": "Coal, lignite and iron ore",
+    "plain_note": "Coal, lignite and iron ore go to 2% from the 1% first printed in the Act.",
+    "nature": "Sale of minerals, being coal or lignite or iron ore.",
+    "collector": "Seller.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 2,
+        "applies_to": "whole receipt"
+      }
+    ],
+    "rate_text_as_first_enacted": "1%",
+    "rates_as_first_enacted": [
+      {
+        "type": "percent",
+        "percent": 1,
+        "applies_to": "whole receipt"
+      }
+    ],
+    "changed_by": "fa2026-85-d",
+    "thresholds": [],
+    "threshold_rule": "none_printed",
+    "conditions": [
+      {
+        "section": "394(2)",
+        "text": "(2) Irrespective of anything contained in sub-section (1) (Table: Sl. Nos. 1 to 5), the collection of tax shall not to be made in respect of receipts specified in sub-section (1) (Table: Sl. Nos. 1 to 5) in respect of the buyer, who is a resident in India, if he furnishes a written declaration in duplicate in such form and manner, as may be prescribed, to the person responsible for collecting tax, mentioning that such goods are to be utilised—\n(a) for the purposes of manufacturing, processing or producing articles or things or for generating power; and\n(b) not for trading purposes."
+      }
+    ],
+    "definitions": [
+      "seller",
+      "buyer_sl_1_to_5"
+    ],
+    "keywords": "coal lignite iron ore mineral",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 417,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "394-1-6",
+    "record_type": "tcs_rate",
+    "section": "394(1)",
+    "serial": "6",
+    "title": "Motor vehicles and notified goods above Rs 10 lakh",
+    "plain_note": "A sale above Rs 10 lakh of a motor vehicle, or of other goods the government notifies, carries 1%. The notified list is not in the Act, so it is not in this API.",
+    "nature": "Sale consideration exceeding ten lakh rupees in case of—\n(a) motor vehicle; or\n(b) any other goods, as may be notified by the Central Government.",
+    "collector": "Seller.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 1,
+        "applies_to": "sale consideration"
+      }
+    ],
+    "rate_text_as_first_enacted": "1%",
+    "rates_as_first_enacted": [
+      {
+        "type": "percent",
+        "percent": 1,
+        "applies_to": "sale consideration"
+      }
+    ],
+    "changed_by": null,
+    "thresholds": [
+      {
+        "amount_inr": 1000000,
+        "applies_to": "sale consideration"
+      }
+    ],
+    "threshold_rule": "exceeds",
+    "conditions": [],
+    "definitions": [
+      "seller",
+      "buyer_sl_6"
+    ],
+    "keywords": "car motor vehicle luxury goods watch notified",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 417,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "394-1-7",
+    "record_type": "tcs_rate",
+    "section": "394(1)",
+    "serial": "7",
+    "title": "Foreign remittance under the LRS",
+    "plain_note": "Money sent abroad beyond Rs 10 lakh: 2% for education or medical treatment (was 5%), 20% for anything else. Money borrowed for education from a section 129(3)(b) financial institution is spared.",
+    "nature": "Remittance under the Liberalised Remittance Scheme of an amount or aggregate of the amounts exceeding ten lakh rupees—",
+    "collector": "Authorised dealer.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 2,
+        "applies_to": "education or medical treatment"
+      },
+      {
+        "type": "percent",
+        "percent": 20,
+        "applies_to": "any other purpose"
+      }
+    ],
+    "rate_text_as_first_enacted": "(a) 5% for purposes of education or medical treatment;\n(b) 20% for purposes other than education or medical treatment.",
+    "rates_as_first_enacted": [
+      {
+        "type": "percent",
+        "percent": 5,
+        "applies_to": "education or medical treatment"
+      },
+      {
+        "type": "percent",
+        "percent": 20,
+        "applies_to": "any other purpose"
+      }
+    ],
+    "changed_by": "fa2026-85-e",
+    "thresholds": [
+      {
+        "amount_inr": 1000000,
+        "applies_to": "total remitted"
+      }
+    ],
+    "threshold_rule": "exceeds",
+    "conditions": [
+      {
+        "section": "394(4)",
+        "text": "(4) The collection of tax shall not be made by the authorised dealer in respect of receipt specified in sub-section (1) (Table: Sl. No. 7),—\n(a) on such amount on which tax has been collected by the seller in respect of receipt referred to in sub-section (1) (Table: Sl. No. 8);\n(b) if the amount being remitted out is a loan obtained from any financial institution as defined in section 129(3)(b), for the purpose of pursuing any education."
+      },
+      {
+        "section": "394(5)",
+        "text": "(5) The collection of tax shall not be made by the authorised dealer or seller, in respect of receipt specified in sub-section (1) (Table: Sl. Nos. 7 and 8), if the buyer is liable to deduct tax at source under any other provisions of this Act and he has deducted such tax."
+      }
+    ],
+    "definitions": [
+      "authorised_dealer",
+      "buyer_sl_7"
+    ],
+    "keywords": "lrs liberalised remittance scheme foreign education medical abroad authorised dealer",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 418,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "394-1-8",
+    "record_type": "tcs_rate",
+    "section": "394(1)",
+    "serial": "8",
+    "title": "Overseas tour package",
+    "plain_note": "Overseas tour packages now carry one rate, 2%, in place of the 5% and 20% slabs first printed in the Act. There is no Rs 10 lakh cut-off any more.",
+    "nature": "Sale of “overseas tour programme package” including expenses for travel or hotel stay or boarding or lodging or any such similar or related expenditure.",
+    "collector": "Seller.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 2,
+        "applies_to": "whole amount, no slab"
+      }
+    ],
+    "rate_text_as_first_enacted": "(a) 5% of amount or aggregate of amounts up to ten lakh rupees;\n(b) 20% of amount or aggregate of amounts exceeding ten lakh rupees.",
+    "rates_as_first_enacted": [
+      {
+        "type": "percent",
+        "percent": 5,
+        "applies_to": "amounts up to Rs 10 lakh"
+      },
+      {
+        "type": "percent",
+        "percent": 20,
+        "applies_to": "amounts above Rs 10 lakh"
+      }
+    ],
+    "changed_by": "fa2026-85-f",
+    "thresholds": [],
+    "threshold_rule": "none_printed",
+    "conditions": [
+      {
+        "section": "394(5)",
+        "text": "(5) The collection of tax shall not be made by the authorised dealer or seller, in respect of receipt specified in sub-section (1) (Table: Sl. Nos. 7 and 8), if the buyer is liable to deduct tax at source under any other provisions of this Act and he has deducted such tax."
+      }
+    ],
+    "definitions": [
+      "seller",
+      "overseas_tour_programme_package",
+      "buyer_sl_8"
+    ],
+    "keywords": "overseas foreign tour package travel holiday",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 418,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "394-1-9",
+    "record_type": "tcs_rate",
+    "section": "394(1)",
+    "serial": "9",
+    "title": "Parking lot, toll plaza, mine or quarry",
+    "plain_note": "Whoever grants a licence or lease of a parking lot, toll plaza, mine or quarry for business collects 2%. Oil and gas mining is left out.",
+    "nature": "Use of parking lot or toll plaza or mine or quarry for the purpose of business, excluding mining and quarrying of mineral oil (including petroleum and natural gas).",
+    "collector": "Licensor or Lessor.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 2,
+        "applies_to": "whole receipt"
+      }
+    ],
+    "rate_text_as_first_enacted": "2%",
+    "rates_as_first_enacted": [
+      {
+        "type": "percent",
+        "percent": 2,
+        "applies_to": "whole receipt"
+      }
+    ],
+    "changed_by": null,
+    "thresholds": [],
+    "threshold_rule": "none_printed",
+    "conditions": [],
+    "definitions": [
+      "licensee_or_lessee",
+      "licensor_or_lessor"
+    ],
+    "keywords": "parking toll plaza mine quarry lease licence",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 418,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  }
+]

@@ -1,0 +1,275 @@
+[
+  {
+    "id": "fa2026-84-a",
+    "amended_by": "Finance Act, 2026, section 84(a)",
+    "amends": "Section 393(1), Table Sl. No. 3, Note 3",
+    "effective_from": "2026-04-01",
+    "plain_note": "Fixes a wrong cross-reference: the Rs 50 lakh test in Note 3 belongs to property purchases, row 3(i), not to compulsory acquisition, row 3(iii).",
+    "text": "(a) in sub-section (1), in the Table, in serial number 3, in Note 3, for the words, figures and brackets “serial number 3(iii)”, the words, figures and brackets “serial number 3(i)” shall be substituted;",
+    "affected_ids": [
+      "393-1-3-i"
+    ],
+    "source": {
+      "document": "Finance Act, 2026 (No. 4 of 2026)",
+      "gazette_page": 56,
+      "url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+    }
+  },
+  {
+    "id": "fa2026-84-b-i",
+    "amended_by": "Finance Act, 2026, section 84(b)(i)",
+    "amends": "Section 393(4), Table Sl. No. 7, clause (a)(i)",
+    "effective_from": "2026-04-01",
+    "plain_note": "Interest paid to a co-operative society that runs a bank is now spared TDS, as interest paid to a banking company already was.",
+    "text": "(i) in clause (a), in sub-clause (i), after the words “banking company”, the words and brackets “or any co-operative society engaged in carrying on the business of banking (including a co-operative land mortgage bank)” shall be inserted;",
+    "affected_ids": [
+      "393-4-7",
+      "393-1-5-ii",
+      "393-1-5-iii"
+    ],
+    "source": {
+      "document": "Finance Act, 2026 (No. 4 of 2026)",
+      "gazette_page": 56,
+      "url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+    }
+  },
+  {
+    "id": "fa2026-84-b-ii",
+    "amended_by": "Finance Act, 2026, section 84(b)(ii)",
+    "amends": "Section 393(4), Table Sl. No. 7, clause (c)(iv)",
+    "effective_from": "2026-04-01",
+    "plain_note": "Interest on Motor Accidents Claims Tribunal compensation paid to an individual is spared TDS at any amount. For others the Rs 50,000 yearly limit stays.",
+    "text": "(ii) in clause (b), in the long line, in sub-clause (c), for item (iv), the following item shall be substituted, namely:—\n“(iv) on the compensation amount awarded by a Motor Accidents Claims Tribunal—\n(A) to an individual; or\n(B) to a person other than an individual, where the aggregate interest on such compensation does not exceed ₹ 50000 during the tax year;”;",
+    "affected_ids": [
+      "393-4-7",
+      "393-1-5-ii",
+      "393-1-5-iii"
+    ],
+    "source": {
+      "document": "Finance Act, 2026 (No. 4 of 2026)",
+      "gazette_page": 56,
+      "url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+    }
+  },
+  {
+    "id": "fa2026-84-c",
+    "amended_by": "Finance Act, 2026, section 84(c)",
+    "amends": "Section 393(6)",
+    "effective_from": "2027-04-01",
+    "plain_note": "From 1 April 2027 an investor may also give the no-deduction declaration electronically, to the depository that holds the listed units or securities.",
+    "text": "(c) sub-section (6) shall be renumbered as sub-section (6)(a) thereof and after sub-section (6)(a) as so renumbered, the following clause shall be inserted with effect from the 1st April, 2027, namely:—\n“(b) The declaration referred in clause (a) may also be furnished electronically to a depository, as defined in section (2)(e) of the Depositories Act, 1996, where—\n(i) the income is from units, interest on securities or dividends, as the case may be, as referred to in section 393(1) [Table: 4(i), 5(i) or 7];\n(ii) such units or securities are held with such depository; and\n(iii) such securities are listed on a recognised stock exchange, in accordance with such procedure and manner, as may be prescribed.”;",
+    "affected_ids": [
+      "393-1-4-i",
+      "393-1-5-i",
+      "393-1-7"
+    ],
+    "source": {
+      "document": "Finance Act, 2026 (No. 4 of 2026)",
+      "gazette_page": 56,
+      "url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+    }
+  },
+  {
+    "id": "fa2026-84-d",
+    "amended_by": "Finance Act, 2026, section 84(d)",
+    "amends": "Section 393(7)",
+    "effective_from": "2026-04-01",
+    "plain_note": "Payers send the no-deduction declarations they receive every quarter instead of every month.",
+    "text": "(d) for sub-section (7), the following sub-section shall be substituted, namely:— “(7) The person responsible for paying any income or sum of the nature referred to in sub-section (6) shall deliver or cause to be delivered, such declaration referred therein, received from the person, as specified in column B of the Table in sub-section (6) or the depository, to the prescribed income-tax authority, on or before the seventh day of the month immediately following the end of each quarter in which declaration is furnished to him as per sub-section (6).”.",
+    "affected_ids": [],
+    "source": {
+      "document": "Finance Act, 2026 (No. 4 of 2026)",
+      "gazette_page": 56,
+      "url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+    }
+  },
+  {
+    "id": "fa2026-85-a",
+    "amended_by": "Finance Act, 2026, section 85(a)",
+    "amends": "Section 394(1), Table Sl. No. 1",
+    "effective_from": "2026-04-01",
+    "plain_note": "TCS on alcoholic liquor: 2% in place of 1%.",
+    "text": "(a) against Sl. No. 1, in column D, for the figure and symbol “1%”, the figure and symbol “2%” shall be substituted;",
+    "affected_ids": [
+      "394-1-1"
+    ],
+    "source": {
+      "document": "Finance Act, 2026 (No. 4 of 2026)",
+      "gazette_page": 56,
+      "url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+    }
+  },
+  {
+    "id": "fa2026-85-b",
+    "amended_by": "Finance Act, 2026, section 85(b)",
+    "amends": "Section 394(1), Table Sl. No. 2",
+    "effective_from": "2026-04-01",
+    "plain_note": "TCS on tendu leaves: 2% in place of 5%.",
+    "text": "(b) against Sl. No. 2, in column D, for the figure and symbol “5%”, the figure and symbol “2%” shall be substituted;",
+    "affected_ids": [
+      "394-1-2"
+    ],
+    "source": {
+      "document": "Finance Act, 2026 (No. 4 of 2026)",
+      "gazette_page": 57,
+      "url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+    }
+  },
+  {
+    "id": "fa2026-85-c",
+    "amended_by": "Finance Act, 2026, section 85(c)",
+    "amends": "Section 394(1), Table Sl. No. 4",
+    "effective_from": "2026-04-01",
+    "plain_note": "TCS on scrap: 2% in place of 1%.",
+    "text": "(c) against Sl. No. 4, in column D, for the figure and symbol “1%”, the figure and symbol “2%” shall be substituted;",
+    "affected_ids": [
+      "394-1-4"
+    ],
+    "source": {
+      "document": "Finance Act, 2026 (No. 4 of 2026)",
+      "gazette_page": 57,
+      "url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+    }
+  },
+  {
+    "id": "fa2026-85-d",
+    "amended_by": "Finance Act, 2026, section 85(d)",
+    "amends": "Section 394(1), Table Sl. No. 5",
+    "effective_from": "2026-04-01",
+    "plain_note": "TCS on coal, lignite and iron ore: 2% in place of 1%.",
+    "text": "(d) against Sl. No. 5, in column D, for the figure and symbol “1%”, the figure and symbol “2%” shall be substituted;",
+    "affected_ids": [
+      "394-1-5"
+    ],
+    "source": {
+      "document": "Finance Act, 2026 (No. 4 of 2026)",
+      "gazette_page": 57,
+      "url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+    }
+  },
+  {
+    "id": "fa2026-85-e",
+    "amended_by": "Finance Act, 2026, section 85(e)",
+    "amends": "Section 394(1), Table Sl. No. 7",
+    "effective_from": "2026-04-01",
+    "plain_note": "TCS on foreign remittance for education or medical treatment: 2% in place of 5%. The 20% rate for other purposes is untouched.",
+    "text": "(e) against Sl. No. 7, in column D, in clause (a), for the figure and symbol “5%”, the figure and symbol “2%” shall be substituted;",
+    "affected_ids": [
+      "394-1-7"
+    ],
+    "source": {
+      "document": "Finance Act, 2026 (No. 4 of 2026)",
+      "gazette_page": 57,
+      "url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+    }
+  },
+  {
+    "id": "fa2026-85-f",
+    "amended_by": "Finance Act, 2026, section 85(f)",
+    "amends": "Section 394(1), Table Sl. No. 8",
+    "effective_from": "2026-04-01",
+    "plain_note": "TCS on overseas tour packages: a single 2% in place of the 5% and 20% slabs.",
+    "text": "(f) against Sl. No. 8, in column D, for clauses (a) and (b), the figure and symbol “2%” shall be substituted.",
+    "affected_ids": [
+      "394-1-8"
+    ],
+    "source": {
+      "document": "Finance Act, 2026 (No. 4 of 2026)",
+      "gazette_page": 57,
+      "url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+    }
+  },
+  {
+    "id": "fa2026-86",
+    "amended_by": "Finance Act, 2026, section 86",
+    "amends": "Section 395",
+    "effective_from": "2026-04-01",
+    "plain_note": "A payee can also apply for a lower or nil deduction certificate to a prescribed authority that checks the application electronically.",
+    "text": "86. In section 395 of the Income-tax Act,—\n(a) in sub-section (1), for clause (c), the following clause shall be substituted, namely:—\n“(c) when a certificate is issued under clause (b) or sub-section (6), as the case may be, the person responsible for paying the income or sum shall deduct the tax at the rate specified in such certificate, or deduct no income-tax, as the case may be, till its validity.”;\n(b) after sub-section (5), the following sub-section shall be inserted, namely:— “(6) The application referred to in sub-section (1)(a) may also be filed before the prescribed income-tax authority, subject to such conditions as may be prescribed, and such authority on electronic verification of the contents of the application, may—\n(a) either issue a certificate for deduction of income-tax at lower rate or no deduction of income-tax; or\n(b) reject such application on account of non-fulfilment of the prescribed conditions or on account of the application being incomplete.”.",
+    "affected_ids": [],
+    "source": {
+      "document": "Finance Act, 2026 (No. 4 of 2026)",
+      "gazette_page": 57,
+      "url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+    }
+  },
+  {
+    "id": "fa2026-87",
+    "amended_by": "Finance Act, 2026, section 87",
+    "amends": "Section 397(1)(c)",
+    "effective_from": "2026-10-01",
+    "plain_note": "Restates who can deduct tax without holding a TAN. From 1 October 2026 it also covers a resident individual or HUF buying property from a non-resident.",
+    "text": "87. In section 397 of the Income-tax Act, in sub-section (1), for clause (c), the following clause shall be substituted with effect from the 1st October, 2026, namely:—\n“(c) the provisions of clause (a) shall not apply to—\n(i) a person in respect of a transaction where he is required to deduct tax under section 393(1) [Table: Sl. No. 2(i), 3(i) or 6(ii)]; or\n(ii) a person referred to in section 393(4) [Table: Sl. No. 12.C(a)] in respect of a transaction where he is required to deduct tax on consideration for transfer of a virtual digital asset under section 393(1) [Table: Sl. No. 8(vi)]; or\n(iii) a resident individual or Hindu undivided family in respect of a transaction where he is required to deduct tax on any consideration for the transfer of any immovable property under section 393(2) [Table: Sl. No. 17]; or\n(iv) a person notified in this regard by the Central Government.”.",
+    "affected_ids": [
+      "393-1-2-i",
+      "393-1-3-i",
+      "393-1-6-ii",
+      "393-1-8-vi",
+      "393-2-17"
+    ],
+    "source": {
+      "document": "Finance Act, 2026 (No. 4 of 2026)",
+      "gazette_page": 57,
+      "url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+    }
+  },
+  {
+    "id": "fa2026-88",
+    "amended_by": "Finance Act, 2026, section 88",
+    "amends": "Section 399",
+    "effective_from": "2026-04-01",
+    "plain_note": "Corrects a cross-reference to section 427. No rate or limit changes.",
+    "text": "88. In section 399 of the Income-tax Act, for the figures “427” at both the places where they occur, the figures, brackets and word “427(1) and (2)” shall be substituted.",
+    "affected_ids": [],
+    "source": {
+      "document": "Finance Act, 2026 (No. 4 of 2026)",
+      "gazette_page": 57,
+      "url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+    }
+  },
+  {
+    "id": "fa2026-89",
+    "amended_by": "Finance Act, 2026, section 89",
+    "amends": "Section 400(2)",
+    "effective_from": "2026-04-01",
+    "plain_note": "Board guidelines that clear up difficulties in this Chapter bind both tax officers and the people who deduct or collect.",
+    "text": "89. In section 400 of the Income-tax Act, for sub-section (2), the following sub-section shall be substituted, namely:— “(2) The Board may, with the previous approval of the Central Government, issue guidelines to remove any difficulty arising in giving effect to the provisions of this Chapter and such guidelines shall be—\n(a) binding on the income-tax authorities and on the person liable to deduct or, as the case may be, collect income-tax; and\n(b) laid before each House of Parliament.”.",
+    "affected_ids": [],
+    "source": {
+      "document": "Finance Act, 2026 (No. 4 of 2026)",
+      "gazette_page": 57,
+      "url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+    }
+  },
+  {
+    "id": "fa2026-90-a",
+    "amended_by": "Finance Act, 2026, section 90(a)",
+    "amends": "Section 402(27)(c)",
+    "effective_from": "2026-04-01",
+    "plain_note": "Ties \"authorised person\" to the foreign exchange law definition. No rate or limit changes.",
+    "text": "(a) in clause (27), in sub-clause (c), for the words “authorised person responsible”, the words, brackets, letter and figures “authorised person, referred in clause (c) of section 2 of the Foreign Exchange Management Act, 1999, responsible” shall be substituted;",
+    "affected_ids": [],
+    "source": {
+      "document": "Finance Act, 2026 (No. 4 of 2026)",
+      "gazette_page": 58,
+      "url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+    }
+  },
+  {
+    "id": "fa2026-90-b",
+    "amended_by": "Finance Act, 2026, section 90(b)",
+    "amends": "Section 402(47)",
+    "effective_from": "2026-04-01",
+    "plain_note": "Supplying manpower to work under the client's supervision counts as \"work\", so it falls in the contractor row.",
+    "text": "(b) in clause (47), after sub-clause (e), the following sub-clause shall be inserted, namely:—\n“(f) supply of manpower to a person to work under his supervision, control or direction.”.",
+    "affected_ids": [
+      "393-1-6-i",
+      "393-1-6-ii"
+    ],
+    "source": {
+      "document": "Finance Act, 2026 (No. 4 of 2026)",
+      "gazette_page": 58,
+      "url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+    }
+  }
+]

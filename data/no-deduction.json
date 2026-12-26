@@ -1,0 +1,368 @@
+[
+  {
+    "id": "393-4-1",
+    "record_type": "no_deduction",
+    "section": "393(4)",
+    "serial": "1",
+    "title": "BSNL and MTNL call office franchisees",
+    "plain_note": "No TDS on commission BSNL or MTNL pays its public call office franchisees.",
+    "provision": "Commission or Brokerage referred to in section 393(1) [Table: Sl. No. 1(ii)].",
+    "condition": "Commission or brokerage payable by Bharat Sanchar Nigam Limited or Mahanagar Telephone Nigam Limited to their public call office franchisees.",
+    "applies_to_ids": [
+      "393-1-1-ii"
+    ],
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 410,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-4-2",
+    "record_type": "no_deduction",
+    "section": "393(4)",
+    "serial": "2",
+    "title": "Rent paid to a REIT",
+    "plain_note": "Rent on real estate a REIT owns directly is paid to it without TDS.",
+    "provision": "Rent referred to in section 393(1) [Table: Sl. No. 2(ii)].",
+    "condition": "Income by way of rent credited or paid to a business trust, being a real estate investment trust, in respect of any real estate asset, referred to in Schedule V (Table: Sl. No. 4), owned directly by such business trust.",
+    "applies_to_ids": [
+      "393-1-2-ii"
+    ],
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 410,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-4-3",
+    "record_type": "no_deduction",
+    "section": "393(4)",
+    "serial": "3",
+    "title": "Land awards exempt under the 2013 land acquisition Act",
+    "plain_note": "No TDS on an award already freed from income-tax by section 96 of the 2013 land acquisition law.",
+    "provision": "Compensation on acquisition of certain immovable property referred to in section 393(1) [Table: Sl. No. 3(iii)].",
+    "condition": "Income by way of any award or agreement which has been exempted from levy of income-tax under section 96 of the Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013 (30 of 2013).",
+    "applies_to_ids": [
+      "393-1-3-iii"
+    ],
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 410,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-4-4",
+    "record_type": "no_deduction",
+    "section": "393(4)",
+    "serial": "4",
+    "title": "Capital gains on mutual fund units",
+    "plain_note": "A resident's gain from redeeming mutual fund units is outside TDS; only income paid on the units is covered.",
+    "provision": "Income in respect of units referred to in section 393(1) [Table: Sl. No. 4(i)].",
+    "condition": "If income is of the nature of capital gain.",
+    "applies_to_ids": [
+      "393-1-4-i"
+    ],
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 411,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-4-5",
+    "record_type": "no_deduction",
+    "section": "393(4)",
+    "serial": "5",
+    "title": "Business trust dividends, resident holder",
+    "plain_note": "Dividend-type income from a REIT or InvIT is spared when the project company has not opted for section 200.",
+    "provision": "Income from units of a business trust referred to in section 393(1) [Table: Sl. No. 4(ii)].",
+    "condition": "Income of the nature referred to in Schedule V [Table: Sl. No. 3. B(b)], if the special purpose vehicle referred to in the said serial number has not exercised the option under section 200.",
+    "applies_to_ids": [
+      "393-1-4-ii"
+    ],
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 411,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-4-6",
+    "record_type": "no_deduction",
+    "section": "393(4)",
+    "serial": "6",
+    "title": "Government securities, insurers and other exempt holders",
+    "plain_note": "Most central and state government securities are spared, with named savings bonds as the exception. Interest paid to LIC, GIC and other insurers is spared too.",
+    "provision": "Interest on securities referred to in section 393(1) [Table: Sl. No. 5(i)].",
+    "condition": "(a) Interest payable on—\n(i) National Development Bonds;\n(ii) such debentures, issued by such institution or authority or any other person as the Central Government may, by notification, specify in this behalf;\n(iii) any security of the Central Government or a State Government, other than—\n(A) 8% Savings (Taxable) Bonds, 2003; or\n(B) 7.75% Savings (Taxable) Bonds, 2018; or\n(C) Floating Rate Savings Bonds, 2020 (Taxable); or\n(D) any other security of the Central Government or State Government as the Central Government may, by notification, specify in this behalf;\n(b) interest payable to—\n(i) the Life Insurance Corporation of India established under the Life Insurance Corporation Act, 1956 (31 of 1956), in respect of any securities owned by it or in which it has full beneficial interest; or\n(ii) the General Insurance Corporation of India or to any of the four companies, formed by virtue of the schemes made under section 16(1) of the General Insurance Business (Nationalisation) Act, 1972 (57 of 1972), in respect of any securities owned by the Corporation or such company or in which the Corporation or such company has full beneficial interest; or\n(iii) any other insurer in respect of any securities owned by it or in which it has full beneficial interest; or\n(iv) a “business trust”, as defined in section 2(21), in respect of any securities, by a special purpose vehicle referred to in Schedule V (Table: Sl. No. 3).",
+    "applies_to_ids": [
+      "393-1-5-i"
+    ],
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 411,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-4-7",
+    "record_type": "no_deduction",
+    "section": "393(4)",
+    "serial": "7",
+    "title": "Interest paid to banks, by co-operatives, on refunds and to partners",
+    "plain_note": "A long list of interest that carries no TDS: paid to banks and insurers, paid by small co-operatives, tax refund interest, accident compensation interest (as changed in 2026) and firm-to-partner interest.",
+    "provision": "Interest other than interest on securities referred to in section 393(1) [Table: Sl. No. 5(ii) and 5(iii)].",
+    "condition": "(a) Interest income credited or paid to—\n(i) any banking company or any co-operative society engaged in carrying on the business of banking (including a co-operative land mortgage bank); or\n(ii) any financial corporation established by or under a Central Act or State Act or Provincial Act; or\n(iii) the Life Insurance Corporation of India established under the Life Insurance Corporation Act, 1956 (31 of 1956); or\n(iv) the Unit Trust of India; or\n(v) any company or co-operative society carrying on the business of insurance; or\n(vi) such other institution, association or body or class of institutions, associations or bodies which the Central Government may, for reasons to be recorded in writing, notified in this behalf before the 1st April, 2020;\n(b) interest income credited or paid—\n(i) by a co-operative society other than a co-operative bank, to a member thereof; or\n(ii) by a co-operative society to any other co-operative society; or\n(iii) in respect of deposits with a primary agricultural credit society or a primary credit society or a co-operative land mortgage bank or a co-operative land development bank; or\n(iv) in respect of deposits (other than time deposits made on or after the 1st July, 1995) with a co-operative society, other than a co-operative society or bank referred to in sub-clause (iii), engaged in the business of banking, except when,—\n(A) where the total sales, gross receipts or turnover of the co-operative society exceed fifty crore rupees during the tax year immediately preceding the tax year in which such interest is credited or paid; and\n(B) the amount or aggregate of amounts of interest credit or paid exceeds the threshold limit mentioned in section 393(1) (Table: Sl. No. 5(ii) D).\n(c) interest income credited or paid—\n(i) by the Central Government under any provision of this Act or the Income-tax Act, 1961 (43 of 1961), or the Estate Duty Act, 1953 (34 of 1953), or the Wealth-tax Act, 1957 (27 of 1957), or the Gift-tax Act, 1958 (18 of 1958), the Companies (Profits) Surtax Act, 1964 (7 of 1964), or the Interest-tax Act, 1974 (45 of 1974);\n(ii) in respect of deposits under any scheme framed by the Central Government and notified by it in this behalf;\n(iii) in respect of deposits (other than time deposits made on or after the 1st July, 1995) with a banking company;\n(iv) on the compensation amount awarded by a Motor Accidents Claims Tribunal—\n(A) to an individual; or\n(B) to a person other than an individual, where the aggregate interest on such compensation does not exceed ₹ 50000 during the tax year;\n(v) or payable by an infrastructure capital company; or infrastructure capital fund; or infrastructure debt fund; or a public sector company; or scheduled bank in relation to a zero coupon bond issued on or after the 1st June, 2005 by such company or fund or public sector company or scheduled bank;\n(vi) as referred to in Schedule V (Table: Sl. No. 3);\n(vii) by a firm to a partner of the firm.",
+    "applies_to_ids": [
+      "393-1-5-ii",
+      "393-1-5-iii"
+    ],
+    "changed_by": [
+      "fa2026-84-b-i",
+      "fa2026-84-b-ii"
+    ],
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 412,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-4-8",
+    "record_type": "no_deduction",
+    "section": "393(4)",
+    "serial": "8",
+    "title": "Small transporters and personal work",
+    "plain_note": "No TDS for a goods transporter with ten or fewer vehicles who gives a declaration with PAN, or for work an individual or HUF gets done for personal purposes.",
+    "provision": "Payments to contractors referred to in section 393(1) [Table: Sl. No. 6(i)].",
+    "condition": "(a) Where—\n(i) any sum credited or paid or likely to be credited or paid during the tax year to the account of a contractor during the course of business of plying, hiring or leasing goods carriages; and\n(ii) that contractor owns ten or less goods carriages at any time during the tax year; and\n(iii) furnishes a declaration to that effect along with his Permanent Account Number to the person paying or crediting the sum; and\n(iv) the person responsible for paying to the contractor furnishes to the prescribed income-tax authority the particulars in such form and within such time as may be prescribed;\n(b) where such sum is credited or paid by individual or Hindu undivided family exclusively for personal purposes of such individual or any member of Hindu undivided family.",
+    "applies_to_ids": [
+      "393-1-6-i"
+    ],
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 413,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-4-9",
+    "record_type": "no_deduction",
+    "section": "393(4)",
+    "serial": "9",
+    "title": "Professional fees for personal purposes",
+    "plain_note": "An individual or HUF paying professional or technical fees for a purely personal purpose does not deduct under row 6(iii).",
+    "provision": "Fees for professional or technical services referred to in section 393(1) [Table: Sl. No. 6(iii)].",
+    "condition": "Where such sum is credited or paid by individual or Hindu undivided family exclusively for personal purposes of such individual or any member of Hindu undivided family.",
+    "applies_to_ids": [
+      "393-1-6-iii"
+    ],
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 413,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-4-10",
+    "record_type": "no_deduction",
+    "section": "393(4)",
+    "serial": "10",
+    "title": "Dividend up to Rs 10,000 to an individual, and insurers",
+    "plain_note": "An individual shareholder paid by a mode other than cash, and up to Rs 10,000 in the year, has no TDS. LIC, GIC and other insurers are spared as well.",
+    "provision": "Dividend referred to in section 393(1) (Table: Sl. No. 7).",
+    "condition": "Dividend income credited or paid to—\n(a) the Life Insurance Corporation of India established under the Life Insurance Corporation Act, 1956 (31 of 1956), in respect of any shares owned by it or in which it has full beneficial interest;\n(b) the General Insurance Corporation of India or to any of the four companies, formed by virtue of the schemes made under section 16(1) of the General Insurance Business (Nationalisation) Act, 1972 (57 of 1972), in respect of any shares owned by the Corporation or such company or in which the Corporation or such company has full beneficial interest;\n(c) any other insurer in respect of any shares owned by it or in which it has full beneficial interest;\n(d) a “business trust”, as defined in section 2(21), by a special purpose vehicle referred to in Schedule V (Note 2);\n(e) any other person as may be notified by the Central Government in this behalf;\n(f) a shareholder, being an individual, if—\n(I) the dividend is paid by the company by any mode other than cash; and\n(II) amount or aggregate of amounts of such dividend distributed or paid or likely to be distributed or paid during the tax year does not exceed ₹10,000.",
+    "applies_to_ids": [
+      "393-1-7"
+    ],
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 413,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-4-11",
+    "record_type": "no_deduction",
+    "section": "393(4)",
+    "serial": "11",
+    "title": "Small sellers on e-commerce platforms",
+    "plain_note": "An individual or HUF seller with platform sales up to Rs 5 lakh in the year is spared after giving PAN or Aadhaar to the platform.",
+    "provision": "Payment by e-commerce operator to e-commerce participant referred to in section 393(1) [Table: Sl. No. 8(v)].",
+    "condition": "Where the amount is credited or paid or likely to be credited or paid during the tax year to the account of an e-commerce participant, which is—\n(a) an individual or a Hindu undivided family; and\n(b) the gross amount of the sales or services or both during the tax year does not exceed ₹ 500000; and\n(c) the e-commerce participant has furnished the Permanent Account Number or Aadhaar number to the e-commerce operator.",
+    "applies_to_ids": [
+      "393-1-8-v"
+    ],
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 414,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-4-12",
+    "record_type": "no_deduction",
+    "section": "393(4)",
+    "serial": "12",
+    "title": "Small crypto and digital asset payments",
+    "plain_note": "No TDS while the year's payments stay within Rs 50,000 for the smaller individual and HUF payers described here, or Rs 10,000 for any other payer.",
+    "provision": "Payment on transfer of virtual digital asset referred to in section 393(1) [Table: Sl. No. 8(vi)].",
+    "condition": "Where value or aggregate value of such consideration during the tax year does not exceed—\n(a) ₹ 50000, when payable by an individual or a Hindu undivided family,—\n(i) whose total sales, gross receipts or turnover from the business carried on by him or profession exercised by him does not exceed one crore rupees in case of business or fifty lakh rupees in case of profession, during the tax year immediately preceding the tax year in which such virtual digital asset is transferred;\n(ii) not having any income under the head “Profits and gains of business or profession”;\n(b) ₹ 10000, when payable by any person other than the person referred to in clause (a).",
+    "applies_to_ids": [
+      "393-1-8-vi"
+    ],
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 414,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-4-13",
+    "record_type": "no_deduction",
+    "section": "393(4)",
+    "serial": "13",
+    "title": "Business trust dividends, non-resident holder",
+    "plain_note": "The non-resident twin of case 5: dividend-type trust income is spared when the project company has not opted for section 200.",
+    "provision": "Income from units of a business trust referred to in section 393(2) (Table: Sl. No. 6).",
+    "condition": "Income of the nature referred to in Schedule V [Table: Sl. No. 3. B(b)], if the special purpose vehicle referred to in the said clause has not exercised the option under section 200.",
+    "applies_to_ids": [
+      "393-2-6"
+    ],
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 415,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-4-14",
+    "record_type": "no_deduction",
+    "section": "393(4)",
+    "serial": "14",
+    "title": "Investment fund income not taxable in India",
+    "plain_note": "Fund income of a non-resident that this Act does not tax at all is paid without TDS.",
+    "provision": "Income in respect of units of investment fund referred to in section 393(2) (Table: Sl. No. 8).",
+    "condition": "Income that is not chargeable to tax under the provisions of this Act.",
+    "applies_to_ids": [
+      "393-2-8"
+    ],
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 415,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-4-15",
+    "record_type": "no_deduction",
+    "section": "393(4)",
+    "serial": "15",
+    "title": "Unit Trust of India units held by NRIs",
+    "plain_note": "UTI unit income of a non-resident Indian or HUF can be paid without TDS, on conditions set by rules.",
+    "provision": "Income in respect of units of non-residents referred to in section 393(2) (Table: Sl. No. 10).",
+    "condition": "Income payable in respect of units of the Unit Trust of India to a non-resident Indian or a non-resident Hindu undivided family, subject to prescribed conditions.",
+    "applies_to_ids": [
+      "393-2-10"
+    ],
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 415,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-4-16",
+    "record_type": "no_deduction",
+    "section": "393(4)",
+    "serial": "16",
+    "title": "Capital gains of Foreign Institutional Investors",
+    "plain_note": "A Foreign Institutional Investor's capital gains on section 210 securities are paid without TDS.",
+    "provision": "Income of Foreign Institutional Investors from securities referred to in section 393(2) (Table: Sl. No. 15).",
+    "condition": "Income, by way of capital gains arising from the transfer of securities referred to in section 210, if payable to a Foreign Institutional Investor.",
+    "applies_to_ids": [
+      "393-2-15"
+    ],
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 415,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-4-17",
+    "record_type": "no_deduction",
+    "section": "393(4)",
+    "serial": "17",
+    "title": "Exempt income of a specified fund",
+    "plain_note": "Specified fund income that Schedule VI exempts is paid without TDS.",
+    "provision": "Income of Specified Fund from securities referred to in section 393(2) (Table: Sl. No. 16).",
+    "condition": "Income is exempt as per Schedule VI (Table: Sl. Nos. 1 to 4).",
+    "applies_to_ids": [
+      "393-2-16"
+    ],
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 415,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-4-18",
+    "record_type": "no_deduction",
+    "section": "393(4)",
+    "serial": "18",
+    "title": "Cash withdrawals by government, banks and ATM operators",
+    "plain_note": "The cash withdrawal rule does not touch the Government, banks, post offices, banking correspondents or white label ATM operators.",
+    "provision": "Payment of certain amounts in cash referred to in section 393(3) (Table: Sl. No. 5).",
+    "condition": "Payment made to—\n(a) the Government;\n(b) any banking company or co-operative society engaged in carrying on the business of banking or a post office;\n(c) any business correspondent of a banking company or co-operative society engaged in carrying on the business of banking, as per the guidelines issued in this regard by the Reserve Bank of India under the Reserve Bank of India Act, 1934 (2 of 1934);\n(d) any white label automated teller machine operator of a banking company or co-operative society engaged in carrying on the business of banking, as per the authorisation issued by the Reserve Bank of India under the Payment and Settlement Systems Act, 2007 (51 of 2007).",
+    "applies_to_ids": [
+      "393-3-5"
+    ],
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 415,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-4-19",
+    "record_type": "no_deduction",
+    "section": "393(4)",
+    "serial": "19",
+    "title": "National Savings Scheme money paid to heirs",
+    "plain_note": "When the depositor has died, heirs receive the savings scheme amount without TDS.",
+    "provision": "Payment in respect of deposits under National Savings Scheme, etc., referred to in section 393(3) (Table: Sl. No. 6).",
+    "condition": "Payment made to heirs of an assessee.",
+    "applies_to_ids": [
+      "393-3-6"
+    ],
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 415,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  }
+]

@@ -1,0 +1,2109 @@
+[
+  {
+    "id": "393-1-1-i",
+    "record_type": "tds_rate",
+    "section": "393(1)",
+    "serial": "1(i)",
+    "group": "Commission or brokerage",
+    "title": "Insurance commission",
+    "plain_note": "Pay an agent for bringing in or renewing insurance business and tax is deducted once the year's total passes Rs 20,000. The table prints no percentage here; it points to the Finance Act of the year.",
+    "nature": "Any income by way of remuneration or reward, whether by way of commission or otherwise, for soliciting or procuring insurance business (including business relating to the continuance, renewal or revival of insurance policies).",
+    "payee": "A resident",
+    "payer": "Any person.",
+    "rates": [
+      {
+        "type": "rates_in_force",
+        "percent": null,
+        "applies_to": "all payees"
+      }
+    ],
+    "rate_text": "Rates in force.",
+    "rate_note": "The Act says \"rates in force\" and prints no percentage here. Section 2(90) sends you to the Finance Act of the tax year (and, for some payments to non-residents, to a tax treaty). This API does not turn that into a number.",
+    "thresholds": [
+      {
+        "amount_inr": 20000,
+        "applies_to": "total in the tax year"
+      }
+    ],
+    "threshold_rule": "exceeds",
+    "threshold_rule_note": "Deduct when the amount, or the total for the tax year, is more than the limit.",
+    "threshold_text": "₹ 20,000.",
+    "tax_base_note": "When the total for the tax year goes past the limit, tax is on the entire amount, not only the excess (section 393(1)(a)), except where the row says otherwise.",
+    "notes": [],
+    "definitions": [],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "insurance agent commission policy renewal",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 398,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-1-1-ii",
+    "record_type": "tds_rate",
+    "section": "393(1)",
+    "serial": "1(ii)",
+    "group": "Commission or brokerage",
+    "title": "Commission or brokerage (not insurance)",
+    "plain_note": "Ordinary commission and brokerage: 2% once the year's total passes Rs 20,000. Individuals and HUFs deduct only if last year's turnover made them a \"specified person\".",
+    "nature": "Any income by way of commission [not being insurance commission referred to in serial number 1(i)] or brokerage.",
+    "payee": "A resident",
+    "payer": "Specified person.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 2,
+        "applies_to": "all payees"
+      }
+    ],
+    "rate_text": "2%",
+    "thresholds": [
+      {
+        "amount_inr": 20000,
+        "applies_to": "total in the tax year"
+      }
+    ],
+    "threshold_rule": "exceeds",
+    "threshold_rule_note": "Deduct when the amount, or the total for the tax year, is more than the limit.",
+    "threshold_text": "₹ 20,000.",
+    "tax_base_note": "When the total for the tax year goes past the limit, tax is on the entire amount, not only the excess (section 393(1)(a)), except where the row says otherwise.",
+    "notes": [],
+    "definitions": [
+      "specified_person"
+    ],
+    "no_deduction_ids": [
+      "393-4-1"
+    ],
+    "old_section": null,
+    "keywords": "broker agent sales commission brokerage",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 398,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-1-2-i",
+    "record_type": "tds_rate",
+    "section": "393(1)",
+    "serial": "2(i)",
+    "group": "Rent",
+    "title": "Rent paid by an individual or HUF outside the turnover test",
+    "plain_note": "This is the tenant's rule: a person who is not a \"specified person\" and pays more than Rs 50,000 rent for a month deducts 2%. Note 1 makes it a single deduction, for the last month of the tax year or of the tenancy.",
+    "nature": "Any income by way of rent.",
+    "payee": "A resident",
+    "payer": "Person other than specified person.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 2,
+        "applies_to": "all payees"
+      }
+    ],
+    "rate_text": "2%",
+    "thresholds": [
+      {
+        "amount_inr": 50000,
+        "applies_to": "for a month or part of a month"
+      }
+    ],
+    "threshold_rule": "exceeds",
+    "threshold_rule_note": "Deduct when the amount, or the total for the tax year, is more than the limit.",
+    "threshold_text": "₹ 50,000 for a month or part of a month.",
+    "tax_base_note": "When the total for the tax year goes past the limit, tax is on the entire amount, not only the excess (section 393(1)(a)), except where the row says otherwise.",
+    "notes": [
+      {
+        "label": "Table 2 Note 1",
+        "text": "Note 1.—In serial number 2(i), the tax shall be deducted on such income at the time of—\n(a) credit of rent to the account of the payee; or\n(b) payment thereof in cash or by way of a cheque or a draft or any other mode, whichever is earlier, for the last month of the tax year or the last month of tenancy."
+      }
+    ],
+    "definitions": [
+      "specified_person",
+      "rent"
+    ],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "house rent tenant landlord building land hra",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 398,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-1-2-ii",
+    "record_type": "tds_rate",
+    "section": "393(1)",
+    "serial": "2(ii)",
+    "group": "Rent",
+    "title": "Rent paid by a business or other specified person",
+    "plain_note": "Business rent splits by what is rented: 2% for machinery, plant or equipment and 10% for land, buildings, furniture or fittings. The Rs 50,000 test is per month, not per year.",
+    "nature": "Any income by way of rent.",
+    "payee": "A resident",
+    "payer": "Specified person.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 2,
+        "applies_to": "use of machinery, plant or equipment"
+      },
+      {
+        "type": "percent",
+        "percent": 10,
+        "applies_to": "use of land, building, furniture or fittings"
+      }
+    ],
+    "rate_text": "(a) 2%, for the use of any machinery or plant or equipment; and\n(b) 10%, for the use of any land, or building (including factory building), or land appurtenant to a building (including factory building), or furniture, or fittings.",
+    "thresholds": [
+      {
+        "amount_inr": 50000,
+        "applies_to": "for a month or part of a month"
+      }
+    ],
+    "threshold_rule": "exceeds",
+    "threshold_rule_note": "Deduct when the amount, or the total for the tax year, is more than the limit.",
+    "threshold_text": "[for (a) and (b)]: ₹ 50,000 for a month or part of a month.",
+    "tax_base_note": "When the total for the tax year goes past the limit, tax is on the entire amount, not only the excess (section 393(1)(a)), except where the row says otherwise.",
+    "notes": [],
+    "definitions": [
+      "specified_person",
+      "rent"
+    ],
+    "no_deduction_ids": [
+      "393-4-2"
+    ],
+    "old_section": null,
+    "keywords": "office rent lease machinery plant equipment furniture building land warehouse",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 398,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-1-3-i",
+    "record_type": "tds_rate",
+    "section": "393(1)",
+    "serial": "3(i)",
+    "group": "Payment on transfer of certain immovable property other than agricultural land",
+    "title": "Buying immovable property (not agricultural land)",
+    "plain_note": "A property buyer deducts 1% when the price or the stamp duty value is Rs 50 lakh or more. The test uses \"equal to or greater than\", so exactly Rs 50 lakh is caught, and shares of joint buyers are added together.",
+    "nature": "Any consideration for transfer of any immovable property (other than agricultural land).",
+    "payee": "A resident",
+    "payer": "Person [other than the person who are required to deduct tax under serial number 3(iii)].",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 1,
+        "applies_to": "the higher of the consideration and the stamp duty value"
+      }
+    ],
+    "rate_text": "1% of—\n(a) consideration for transfer of the immovable property; or\n(b) stamp duty value of such property, whichever is higher.",
+    "thresholds": [
+      {
+        "amount_inr": 5000000,
+        "applies_to": "consideration or stamp duty value, all buyers and sellers together"
+      }
+    ],
+    "threshold_rule": "equal_or_exceeds",
+    "threshold_rule_note": "Deduct when the consideration or the stamp duty value is equal to or more than the limit.",
+    "threshold_text": "Fifty lakh rupees and as per Note 3.",
+    "tax_base_note": "When the total for the tax year goes past the limit, tax is on the entire amount, not only the excess (section 393(1)(a)), except where the row says otherwise.",
+    "notes": [
+      {
+        "label": "Table 3 Note 1",
+        "text": "Note 1.—Consideration for transfer of any immovable property under serial number 3(i) shall be the aggregate of the amounts paid or payable by all the transferees to the transferor or all the transferors for transfer of such immovable property for the purposes of the threshold limit mentioned in column D."
+      },
+      {
+        "label": "Table 3 Note 2",
+        "text": "Note 2.—In case of consideration on which provisions of both serial numbers 3(i) and 3(ii) are applicable, tax shall be deducted under 3(ii) only."
+      },
+      {
+        "label": "Table 3 Note 3",
+        "text": "Note 3.—For the purposes of serial number 3(i), the income-tax shall be deducted where consideration for transfer of any immovable property or the stamp duty value of such property, is equal to or greater than fifty lakh rupees.",
+        "changed_by": "fa2026-84-a"
+      }
+    ],
+    "definitions": [],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "house flat plot property purchase buyer real estate stamp duty",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 399,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-1-3-ii",
+    "record_type": "tds_rate",
+    "section": "393(1)",
+    "serial": "3(ii)",
+    "group": "Payment on transfer of certain immovable property other than agricultural land",
+    "title": "Cash part of a joint development agreement",
+    "plain_note": "Money paid to a landowner under a section 67(14) development agreement has 10% deducted from the first rupee. If row 3(i) could also apply, Note 2 says only this row is used.",
+    "nature": "Any consideration, not being consideration in kind, under the agreement referred to in section 67(14).",
+    "payee": "A resident",
+    "payer": "Any person.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 10,
+        "applies_to": "consideration not in kind"
+      }
+    ],
+    "rate_text": "10%",
+    "thresholds": [],
+    "threshold_rule": "none",
+    "threshold_rule_note": "The table says \"Nil\": no minimum amount in this row.",
+    "threshold_text": "Nil.",
+    "tax_base_note": "When the total for the tax year goes past the limit, tax is on the entire amount, not only the excess (section 393(1)(a)), except where the row says otherwise.",
+    "notes": [
+      {
+        "label": "Table 3 Note 2",
+        "text": "Note 2.—In case of consideration on which provisions of both serial numbers 3(i) and 3(ii) are applicable, tax shall be deducted under 3(ii) only."
+      }
+    ],
+    "definitions": [],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "joint development agreement jda landowner builder property",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 399,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-1-3-iii",
+    "record_type": "tds_rate",
+    "section": "393(1)",
+    "serial": "3(iii)",
+    "group": "Payment on transfer of certain immovable property other than agricultural land",
+    "title": "Compensation for compulsory acquisition of property",
+    "plain_note": "When property other than agricultural land is taken over by law, 10% is deducted from the compensation once the year's total passes Rs 5 lakh.",
+    "nature": "Any sum, being in the nature of—\n(a) compensation or the enhanced compensation; or\n(b) consideration or the enhanced consideration, on account of compulsory acquisition, under any law for the time being in force, of any immovable property (other than agricultural land).",
+    "payee": "A resident",
+    "payer": "Any person.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 10,
+        "applies_to": "all payees"
+      }
+    ],
+    "rate_text": "10%",
+    "thresholds": [
+      {
+        "amount_inr": 500000,
+        "applies_to": "total in the tax year"
+      }
+    ],
+    "threshold_rule": "exceeds",
+    "threshold_rule_note": "Deduct when the amount, or the total for the tax year, is more than the limit.",
+    "threshold_text": "₹ 5,00,000.",
+    "tax_base_note": "When the total for the tax year goes past the limit, tax is on the entire amount, not only the excess (section 393(1)(a)), except where the row says otherwise.",
+    "notes": [],
+    "definitions": [],
+    "no_deduction_ids": [
+      "393-4-3"
+    ],
+    "old_section": null,
+    "keywords": "land acquisition compensation enhanced government property",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 399,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-1-4-i",
+    "record_type": "tds_rate",
+    "section": "393(1)",
+    "serial": "4(i)",
+    "group": "Income from capital market",
+    "title": "Income from mutual fund units",
+    "plain_note": "Income paid out on mutual fund units has 10% deducted once the year's total passes Rs 10,000. Capital gains are outside this row: see the no-deduction case linked to it.",
+    "nature": "Any income in respect of—\n(a) units of a Mutual Fund specified under Schedule VII (Table: Sl. No. 20 or 21); or\n(b) units from the Administrator of the specified undertaking; or\n(c) units from the specified company.",
+    "payee": "A resident",
+    "payer": "Any person.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 10,
+        "applies_to": "all payees"
+      }
+    ],
+    "rate_text": "10%",
+    "thresholds": [
+      {
+        "amount_inr": 10000,
+        "applies_to": "total in the tax year"
+      }
+    ],
+    "threshold_rule": "exceeds",
+    "threshold_rule_note": "Deduct when the amount, or the total for the tax year, is more than the limit.",
+    "threshold_text": "₹ 10,000.",
+    "tax_base_note": "When the total for the tax year goes past the limit, tax is on the entire amount, not only the excess (section 393(1)(a)), except where the row says otherwise.",
+    "notes": [],
+    "definitions": [
+      "specified_company"
+    ],
+    "no_deduction_ids": [
+      "393-4-4"
+    ],
+    "old_section": null,
+    "keywords": "mutual fund units dividend income distribution uti",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 400,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-1-4-ii",
+    "record_type": "tds_rate",
+    "section": "393(1)",
+    "serial": "4(ii)",
+    "group": "Income from capital market",
+    "title": "Income distributed by a business trust (REIT, InvIT)",
+    "plain_note": "A business trust deducts 10% on the listed kinds of distributed income, with no minimum amount.",
+    "nature": "Any distributed income referred to in section 223, being of the nature referred to in Schedule V (Table: Sl. Nos. 3 and 4), payable to a unitholder of a Business Trust.",
+    "payee": "A resident",
+    "payer": "Any Business Trust.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 10,
+        "applies_to": "resident unit holder"
+      }
+    ],
+    "rate_text": "10%",
+    "thresholds": [],
+    "threshold_rule": "none",
+    "threshold_rule_note": "The table says \"Nil\": no minimum amount in this row.",
+    "threshold_text": "Nil.",
+    "tax_base_note": "When the total for the tax year goes past the limit, tax is on the entire amount, not only the excess (section 393(1)(a)), except where the row says otherwise.",
+    "notes": [],
+    "definitions": [],
+    "no_deduction_ids": [
+      "393-4-5"
+    ],
+    "old_section": null,
+    "keywords": "reit invit business trust distribution unit holder",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 400,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-1-4-iii",
+    "record_type": "tds_rate",
+    "section": "393(1)",
+    "serial": "4(iii)",
+    "group": "Income from capital market",
+    "title": "Income from investment fund units",
+    "plain_note": "A section 224 investment fund deducts 10% on the taxable part of what it pays its unit holders. The exempt part is left out before the rate is applied.",
+    "nature": "Any income, other than that proportion of income which is exempt under Schedule V (Table: Sl. No. 2), in respect of units of an investment fund specified in section 224, payable to its unitholder.",
+    "payee": "A resident",
+    "payer": "Any Investment fund specified in section 224.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 10,
+        "applies_to": "resident unit holder"
+      }
+    ],
+    "rate_text": "10%",
+    "thresholds": [],
+    "threshold_rule": "none",
+    "threshold_rule_note": "The table says \"Nil\": no minimum amount in this row.",
+    "threshold_text": "Nil.",
+    "tax_base_note": "When the total for the tax year goes past the limit, tax is on the entire amount, not only the excess (section 393(1)(a)), except where the row says otherwise.",
+    "notes": [],
+    "definitions": [],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "investment fund aif alternative unit holder",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 400,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-1-4-iv",
+    "record_type": "tds_rate",
+    "section": "393(1)",
+    "serial": "4(iv)",
+    "group": "Income from capital market",
+    "title": "Income from a securitisation trust",
+    "plain_note": "A securitisation trust deducts 10% on income paid to a resident investor, with no minimum amount.",
+    "nature": "Any income, in respect of an investment in a securitisation trust specified in section 221 to an investor.",
+    "payee": "A resident",
+    "payer": "Any securitisation trust specified in section 221.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 10,
+        "applies_to": "resident investor"
+      }
+    ],
+    "rate_text": "10%",
+    "thresholds": [],
+    "threshold_rule": "none",
+    "threshold_rule_note": "The table says \"Nil\": no minimum amount in this row.",
+    "threshold_text": "Nil.",
+    "tax_base_note": "When the total for the tax year goes past the limit, tax is on the entire amount, not only the excess (section 393(1)(a)), except where the row says otherwise.",
+    "notes": [],
+    "definitions": [],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "securitisation trust investor pass through",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 400,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-1-5-i",
+    "record_type": "tds_rate",
+    "section": "393(1)",
+    "serial": "5(i)",
+    "group": "Interest income",
+    "title": "Interest on securities",
+    "plain_note": "Interest on bonds, debentures and other securities is covered once the year's total passes Rs 10,000. The percentage is not in this table; it comes from the Finance Act of the year.",
+    "nature": "Any income by way of Interest on securities.",
+    "payee": "A resident",
+    "payer": "Any person.",
+    "rates": [
+      {
+        "type": "rates_in_force",
+        "percent": null,
+        "applies_to": "all payees"
+      }
+    ],
+    "rate_text": "Rates in force.",
+    "rate_note": "The Act says \"rates in force\" and prints no percentage here. Section 2(90) sends you to the Finance Act of the tax year (and, for some payments to non-residents, to a tax treaty). This API does not turn that into a number.",
+    "thresholds": [
+      {
+        "amount_inr": 10000,
+        "applies_to": "total in the tax year"
+      }
+    ],
+    "threshold_rule": "exceeds",
+    "threshold_rule_note": "Deduct when the amount, or the total for the tax year, is more than the limit.",
+    "threshold_text": "₹ 10,000.",
+    "tax_base_note": "When the total for the tax year goes past the limit, tax is on the entire amount, not only the excess (section 393(1)(a)), except where the row says otherwise.",
+    "notes": [],
+    "definitions": [],
+    "no_deduction_ids": [
+      "393-4-6"
+    ],
+    "old_section": null,
+    "keywords": "bond debenture interest securities",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 400,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-1-5-ii",
+    "record_type": "tds_rate",
+    "section": "393(1)",
+    "serial": "5(ii)",
+    "group": "Interest income",
+    "title": "Bank, co-operative bank and post office interest",
+    "plain_note": "Deposit interest from a bank, co-operative bank or notified post office scheme: deduction starts above Rs 1 lakh a year for a senior citizen and above Rs 50,000 for anyone else.",
+    "nature": "Any income by way of interest other than interest on securities.",
+    "payee": "A resident",
+    "payer": "(a) A banking company; or\n(b) a co-operative society carrying on the business of banking; or\n(c) a post office for a deposit made under a scheme notified by the Central Government.",
+    "rates": [
+      {
+        "type": "rates_in_force",
+        "percent": null,
+        "applies_to": "all payees"
+      }
+    ],
+    "rate_text": "Rates in force.",
+    "rate_note": "The Act says \"rates in force\" and prints no percentage here. Section 2(90) sends you to the Finance Act of the tax year (and, for some payments to non-residents, to a tax treaty). This API does not turn that into a number.",
+    "thresholds": [
+      {
+        "amount_inr": 100000,
+        "applies_to": "payee is a senior citizen"
+      },
+      {
+        "amount_inr": 50000,
+        "applies_to": "any other payee"
+      }
+    ],
+    "threshold_rule": "exceeds",
+    "threshold_rule_note": "Deduct when the amount, or the total for the tax year, is more than the limit.",
+    "threshold_text": "(a) ₹ 1,00,000 in the case of a senior citizen;\n(b) ₹ 50,000 in case of person other than senior citizen.",
+    "tax_base_note": "When the total for the tax year goes past the limit, tax is on the entire amount, not only the excess (section 393(1)(a)), except where the row says otherwise.",
+    "notes": [
+      {
+        "label": "Table 5 Note 1",
+        "text": "Note 1.—In serial number 5(ii) and (iii), where the interest income credited or paid is in respect of—\n(a) time deposits with a banking company; or\n(b) time deposits with a co-operative society engaged in carrying on the business of banking; or\n(c) deposits with a public company formed and registered in India with the main object of carrying on business of long-term finance for construction or purchase of houses in India for residential purposes and is eligible for deduction under section 32(e), and the person mentioned in column C has not adopted core banking solutions, the threshold limit in column D shall be computed with reference to the income credited or paid by a branch of such person."
+      },
+      {
+        "label": "Table 5 Note 2",
+        "text": "Note 2.—The person responsible for making the payment referred to in serial number 5(ii) and (iii) of this Table, may at the time of making any deduction, increase or reduce the amount to be deducted for the purpose of adjusting any excess or deficiency arising out of any previous deduction or failure to deduct during the tax year."
+      }
+    ],
+    "definitions": [],
+    "no_deduction_ids": [
+      "393-4-7"
+    ],
+    "old_section": null,
+    "keywords": "fixed deposit fd recurring rd bank interest senior citizen post office",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 400,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-1-5-iii",
+    "record_type": "tds_rate",
+    "section": "393(1)",
+    "serial": "5(iii)",
+    "group": "Interest income",
+    "title": "Interest paid by others (loans, companies)",
+    "plain_note": "Interest paid by a business that is not a bank, co-operative bank or post office, for example on a loan or company deposit. The limit is Rs 10,000 a year.",
+    "nature": "Any income being interest other than interest on securities.",
+    "payee": "A resident",
+    "payer": "Specified person [other than person in Sl. No. 5(ii).C].",
+    "rates": [
+      {
+        "type": "rates_in_force",
+        "percent": null,
+        "applies_to": "all payees"
+      }
+    ],
+    "rate_text": "Rates in force.",
+    "rate_note": "The Act says \"rates in force\" and prints no percentage here. Section 2(90) sends you to the Finance Act of the tax year (and, for some payments to non-residents, to a tax treaty). This API does not turn that into a number.",
+    "thresholds": [
+      {
+        "amount_inr": 10000,
+        "applies_to": "total in the tax year"
+      }
+    ],
+    "threshold_rule": "exceeds",
+    "threshold_rule_note": "Deduct when the amount, or the total for the tax year, is more than the limit.",
+    "threshold_text": "₹10,000.",
+    "tax_base_note": "When the total for the tax year goes past the limit, tax is on the entire amount, not only the excess (section 393(1)(a)), except where the row says otherwise.",
+    "notes": [
+      {
+        "label": "Table 5 Note 1",
+        "text": "Note 1.—In serial number 5(ii) and (iii), where the interest income credited or paid is in respect of—\n(a) time deposits with a banking company; or\n(b) time deposits with a co-operative society engaged in carrying on the business of banking; or\n(c) deposits with a public company formed and registered in India with the main object of carrying on business of long-term finance for construction or purchase of houses in India for residential purposes and is eligible for deduction under section 32(e), and the person mentioned in column C has not adopted core banking solutions, the threshold limit in column D shall be computed with reference to the income credited or paid by a branch of such person."
+      },
+      {
+        "label": "Table 5 Note 2",
+        "text": "Note 2.—The person responsible for making the payment referred to in serial number 5(ii) and (iii) of this Table, may at the time of making any deduction, increase or reduce the amount to be deducted for the purpose of adjusting any excess or deficiency arising out of any previous deduction or failure to deduct during the tax year."
+      }
+    ],
+    "definitions": [
+      "specified_person"
+    ],
+    "no_deduction_ids": [
+      "393-4-7"
+    ],
+    "old_section": null,
+    "keywords": "loan interest unsecured company deposit nbfc",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 401,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-1-6-i",
+    "record_type": "tds_rate",
+    "section": "393(1)",
+    "serial": "6(i)",
+    "group": "Payments to contractors, fees for professional and technical services, etc.",
+    "title": "Payments to contractors",
+    "plain_note": "Contract work, including supply of labour: 1% when the contractor is an individual or HUF, 2% otherwise. Either limit can trigger it: one bill above Rs 30,000, or bills above Rs 1 lakh in the year.",
+    "nature": "Any sum for carrying out any work (including supply of labour for carrying out any work) in pursuance of a contract between the contractor and a designated person.",
+    "payee": "A resident",
+    "payer": "Any designated person.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 1,
+        "applies_to": "contractor is an individual or HUF"
+      },
+      {
+        "type": "percent",
+        "percent": 2,
+        "applies_to": "any other contractor"
+      }
+    ],
+    "rate_text": "(a) 1%, if contractor is individual or Hindu undivided family;\n(b) 2%, if contractor is a person other than the person mentioned in (a).",
+    "thresholds": [
+      {
+        "amount_inr": 30000,
+        "applies_to": "a single sum"
+      },
+      {
+        "amount_inr": 100000,
+        "applies_to": "total of such sums in the tax year"
+      }
+    ],
+    "threshold_rule": "exceeds",
+    "threshold_rule_note": "Deduct when the amount, or the total for the tax year, is more than the limit.",
+    "threshold_text": "[for (a) and (b)]\n(a) ₹ 30000; for any such sum; and\n(b) ₹ 100000 in case of aggregate of such sums.",
+    "tax_base_note": "When the total for the tax year goes past the limit, tax is on the entire amount, not only the excess (section 393(1)(a)), except where the row says otherwise.",
+    "notes": [
+      {
+        "label": "Table 6 Note",
+        "text": "Note.—In serial number 6 (i), if any sum is paid or credited for carrying out any work specified in section 402(47)(e), tax shall be deducted at source—\n(a) on the invoice value excluding the value of material, if such value is specified separately in the invoice; or\n(b) on the whole of the invoice value, if the value of material is not specified separately in the invoice."
+      }
+    ],
+    "definitions": [
+      "designated_person",
+      "work"
+    ],
+    "no_deduction_ids": [
+      "393-4-8"
+    ],
+    "old_section": {
+      "act": "Income-tax Act, 1961",
+      "section": "194C",
+      "stated_by": "Income Tax Department, TDS Compliance FAQ 4",
+      "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/tds-compliance"
+    },
+    "keywords": "contractor subcontractor labour manpower transport catering advertising work contract 194c",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 401,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-1-6-ii",
+    "record_type": "tds_rate",
+    "section": "393(1)",
+    "serial": "6(ii)",
+    "group": "Payments to contractors, fees for professional and technical services, etc.",
+    "title": "Large contract, professional or commission payments by an individual or HUF",
+    "plain_note": "A backstop for individuals and HUFs who are not already covered by rows 1(ii), 6(i) or 6(iii): 2% once such payments pass Rs 50 lakh in the year.",
+    "nature": "Any sum—\n(a) for carrying out any work (including supply of labour for carrying out any work) in pursuance of a contract; or\n(b) by way of fees for professional services; or\n(c) by way of commission [not being insurance commission referred to in serial number 1(i)] or brokerage.",
+    "payee": "A resident",
+    "payer": "Any person, being an individual or Hindu undivided family [other than those required to deduct income-tax as per Sl. No. 6(i) and (iii) or Sl. No. 1(ii)].",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 2,
+        "applies_to": "all payees"
+      }
+    ],
+    "rate_text": "2%",
+    "thresholds": [
+      {
+        "amount_inr": 5000000,
+        "applies_to": "total in the tax year"
+      }
+    ],
+    "threshold_rule": "exceeds",
+    "threshold_rule_note": "Deduct when the amount, or the total for the tax year, is more than the limit.",
+    "threshold_text": "Fifty lakh rupees.",
+    "tax_base_note": "When the total for the tax year goes past the limit, tax is on the entire amount, not only the excess (section 393(1)(a)), except where the row says otherwise.",
+    "notes": [],
+    "definitions": [
+      "work",
+      "professional_services"
+    ],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "individual huf contractor architect wedding house construction professional fees commission personal",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 401,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-1-6-iii",
+    "record_type": "tds_rate",
+    "section": "393(1)",
+    "serial": "6(iii)",
+    "group": "Payments to contractors, fees for professional and technical services, etc.",
+    "title": "Professional and technical fees, royalty, director fees",
+    "plain_note": "Professional fees are 10%; purely technical service fees, film royalty and call-centre payees are 2%. The limit is Rs 50,000 except for director fees, which have no limit at all.",
+    "nature": "Any sum by way of—\n(a) fees for professional services; or\n(b) fees for technical services; or\n(c) remuneration or fees or commission by whatever name called, other than those on which tax is deductible under section 392, to a director of a company; or\n(d) royalty; or\n(e) any sum referred to in section 26(2)(h).",
+    "payee": "A resident",
+    "payer": "Specified person.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 2,
+        "applies_to": "fees for technical services that are not professional services; royalty for sale, distribution or exhibition of films; payee only running a call centre"
+      },
+      {
+        "type": "percent",
+        "percent": 10,
+        "applies_to": "every other sum in this row"
+      }
+    ],
+    "rate_text": "(a) 2% of such sum in case of—\n(i) fees for technical services (not being a professional services); or\n(ii) royalty in the nature of consideration for sale, distribution or exhibition of cinematographic films; or\n(iii) payee, engaged only in the business of operation of call centre;\n(b) 10% of such sum in cases other than (a).",
+    "thresholds": [
+      {
+        "amount_inr": 50000,
+        "applies_to": "clauses (a), (b), (d) and (e): professional fees, technical fees, royalty, section 26(2)(h) sums"
+      },
+      {
+        "amount_inr": 0,
+        "applies_to": "clause (c): director remuneration, fees or commission"
+      }
+    ],
+    "threshold_rule": "exceeds",
+    "threshold_rule_note": "Deduct when the amount, or the total for the tax year, is more than the limit.",
+    "threshold_text": "(i) for (a), (b), (d) and (e) of Col. B: ₹ 50,000.\n(ii) for (c) of Col. B: Nil.",
+    "tax_base_note": "When the total for the tax year goes past the limit, tax is on the entire amount, not only the excess (section 393(1)(a)), except where the row says otherwise.",
+    "notes": [],
+    "definitions": [
+      "specified_person",
+      "professional_services",
+      "fees_for_technical_services",
+      "royalty"
+    ],
+    "no_deduction_ids": [
+      "393-4-9"
+    ],
+    "old_section": null,
+    "keywords": "professional fees consultant freelancer lawyer doctor chartered accountant software technical services royalty director sitting fees call centre",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 402,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-1-7",
+    "record_type": "tds_rate",
+    "section": "393(1)",
+    "serial": "7",
+    "group": "Dividend",
+    "title": "Dividend",
+    "plain_note": "A domestic company deducts 10% before paying a dividend. The row has no limit, but a separate no-deduction case spares an individual shareholder paid up to Rs 10,000 in the year by a mode other than cash.",
+    "nature": "Any dividend (including dividend on preference shares) declared.",
+    "payee": "A resident",
+    "payer": "Any domestic company.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 10,
+        "applies_to": "all payees"
+      }
+    ],
+    "rate_text": "10%",
+    "thresholds": [],
+    "threshold_rule": "none",
+    "threshold_rule_note": "The table says \"Nil\": no minimum amount in this row.",
+    "threshold_text": "Nil.",
+    "tax_base_note": "When the total for the tax year goes past the limit, tax is on the entire amount, not only the excess (section 393(1)(a)), except where the row says otherwise.",
+    "notes": [
+      {
+        "label": "Table 7 Note",
+        "text": "Note.—The tax shall be deducted at source before making any distribution or payment of dividend."
+      }
+    ],
+    "definitions": [],
+    "no_deduction_ids": [
+      "393-4-10"
+    ],
+    "old_section": null,
+    "keywords": "dividend shares shareholder company",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 402,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-1-8-i",
+    "record_type": "tds_rate",
+    "section": "393(1)",
+    "serial": "8(i)",
+    "group": "Other cases",
+    "title": "Life insurance policy payout",
+    "plain_note": "On a taxable life insurance payout, 2% is worked out on the income inside the payout, not on the full cheque. Payouts exempt under Schedule II are outside the row.",
+    "nature": "Any sum under a life insurance policy, including the sum allocated as bonus on such policy, other than the amount not includible in the total income under Schedule II (Table: Sl. No. 2).",
+    "payee": "A resident",
+    "payer": "Any person.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 2,
+        "applies_to": "the income part of the payout, not the whole sum"
+      }
+    ],
+    "rate_text": "2% on income comprised in such sum.",
+    "thresholds": [
+      {
+        "amount_inr": 100000,
+        "applies_to": "total in the tax year"
+      }
+    ],
+    "threshold_rule": "exceeds",
+    "threshold_rule_note": "Deduct when the amount, or the total for the tax year, is more than the limit.",
+    "threshold_text": "₹1,00,000.",
+    "tax_base_note": "When the total for the tax year goes past the limit, tax is on the entire amount, not only the excess (section 393(1)(a)), except where the row says otherwise.",
+    "notes": [],
+    "definitions": [],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "life insurance maturity policy bonus lic",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 402,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-1-8-ii",
+    "record_type": "tds_rate",
+    "section": "393(1)",
+    "serial": "8(ii)",
+    "group": "Other cases",
+    "title": "Purchase of goods above Rs 50 lakh",
+    "plain_note": "A buyer whose turnover passed Rs 10 crore last year deducts 0.1% on goods bought beyond Rs 50 lakh, and only on the excess. It drops away when another TDS or TCS rule covers the same deal.",
+    "nature": "Any sum exceeding fifty lakh rupees for purchase of any goods.",
+    "payee": "A resident",
+    "payer": "Any person, being a buyer.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 0.1,
+        "applies_to": "only the part above Rs 50 lakh"
+      }
+    ],
+    "rate_text": "0.1%",
+    "thresholds": [
+      {
+        "amount_inr": 5000000,
+        "applies_to": "purchases of goods; tax applies only to the excess"
+      }
+    ],
+    "threshold_rule": "excess_only",
+    "threshold_rule_note": "Deduct only on the part above the limit.",
+    "threshold_text": "As per Note 1.",
+    "tax_base_note": "Tax is only on the sum above the limit (Note 1(b)).",
+    "notes": [
+      {
+        "label": "Table 8 Note 1",
+        "text": "Note 1.—(a) The deduction of tax under serial number 8(ii) shall not apply to a transaction on which tax is deductible or collectible under any of the provisions of the Act.\n(b) The tax shall be deducted on the sum exceeding fifty lakh rupees."
+      }
+    ],
+    "definitions": [
+      "buyer_of_goods"
+    ],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "goods purchase buyer seller supplier 0.1",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 403,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-1-8-iii",
+    "record_type": "tds_rate",
+    "section": "393(1)",
+    "serial": "8(iii)",
+    "group": "Other cases",
+    "title": "Bank deduction for a senior citizen aged 75 or more",
+    "plain_note": "For people aged 75 or more with only pension and same-bank interest, the bank works out the tax on total income and deducts it. The table gives neither a percentage nor a rupee limit.",
+    "nature": "Total income of a specified senior citizen after giving effect to deduction allowable under Chapter VIII and rebate allowable under section 156.",
+    "payee": "A resident",
+    "payer": "Specified bank.",
+    "rates": [
+      {
+        "type": "rates_in_force",
+        "percent": null,
+        "applies_to": "total income after deductions and rebate"
+      }
+    ],
+    "rate_text": "Rates in force.",
+    "rate_note": "The Act says \"rates in force\" and prints no percentage here. Section 2(90) sends you to the Finance Act of the tax year (and, for some payments to non-residents, to a tax treaty). This API does not turn that into a number.",
+    "thresholds": [],
+    "threshold_rule": "as_applicable",
+    "threshold_rule_note": "The table says \"As applicable\" and gives no amount.",
+    "threshold_text": "As applicable.",
+    "tax_base_note": "When the total for the tax year goes past the limit, tax is on the entire amount, not only the excess (section 393(1)(a)), except where the row says otherwise.",
+    "notes": [
+      {
+        "label": "Table 8 Note 5",
+        "text": "Note 5.—The provisions of serial number 8(iii) shall take precedence over any other provisions of this Chapter and tax shall be deducted under this provision."
+      }
+    ],
+    "definitions": [
+      "specified_bank",
+      "specified_senior_citizen"
+    ],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "pension senior citizen 75 specified bank",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 403,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-1-8-iv",
+    "record_type": "tds_rate",
+    "section": "393(1)",
+    "serial": "8(iv)",
+    "group": "Other cases",
+    "title": "Business benefit or perquisite",
+    "plain_note": "Free goods, trips or other perks given to a resident in the course of business: 10% of their value once the year's total passes Rs 20,000. Where the perk is in kind, the giver must see the tax is paid before handing it over.",
+    "nature": "Any benefit or perquisite, whether convertible into money or not, arising from business or the exercise of a profession of any resident.",
+    "payee": "A resident",
+    "payer": "Specified person.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 10,
+        "applies_to": "value, or total value, of the benefit or perquisite"
+      }
+    ],
+    "rate_text": "10% of value or aggregate of values of such benefit or perquisite.",
+    "thresholds": [
+      {
+        "amount_inr": 20000,
+        "applies_to": "total value in the tax year"
+      }
+    ],
+    "threshold_rule": "exceeds",
+    "threshold_rule_note": "Deduct when the amount, or the total for the tax year, is more than the limit.",
+    "threshold_text": "₹ 20,000.",
+    "tax_base_note": "When the total for the tax year goes past the limit, tax is on the entire amount, not only the excess (section 393(1)(a)), except where the row says otherwise.",
+    "notes": [
+      {
+        "label": "Table 8 Note 2",
+        "text": "Note 2.—The provisions of serial number 8(iv) shall also apply to any benefit or perquisite, whether in cash or in kind or partly in cash and partly in kind, provided to a resident and before providing such benefit or perquisite, as the case may be, the person responsible for providing such benefit or perquisite shall ensure that tax has been deducted."
+      },
+      {
+        "label": "Table 8 Note 6",
+        "text": "Note 6.—For serial numbers 8(iv) and (vi),—\n(a) where the consideration or, benefit or perquisite provided, as the case may be,—\n(i) is in exchange of another virtual digital asset where there is no part in cash, in respect of serial number 8(iv); or\n(ii) is wholly in kind; or\n(iii) is partly in kind and partly in cash, but such part in cash is not sufficient to meet the liability of deduction of tax in respect of the whole of such payment or benefit or perquisite, the person responsible for paying or providing shall ensure that the tax required to be deducted has been paid, before releasing such consideration or providing such benefit or perquisite, as the case may be;\n(b) “person responsible for providing” means the person providing such benefit or perquisite, or in case of a company, the company itself including the principal officer thereof."
+      }
+    ],
+    "definitions": [
+      "specified_person"
+    ],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "benefit perquisite gift free sample influencer dealer incentive trip in kind",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 403,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-1-8-v",
+    "record_type": "tds_rate",
+    "section": "393(1)",
+    "serial": "8(v)",
+    "group": "Other cases",
+    "title": "E-commerce sales through a platform",
+    "plain_note": "A marketplace deducts 0.1% of the gross sale value it helps a resident seller make. There is no limit in this row; small individual or HUF sellers are spared by a separate no-deduction case.",
+    "nature": "Any sum on account of sale of goods or provision of services by an e-commerce participant, facilitated by an e-commerce operator through its digital or electronic facility or platform.",
+    "payee": "A resident",
+    "payer": "Any e-commerce operator.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 0.1,
+        "applies_to": "gross amount of the sale, services or both"
+      }
+    ],
+    "rate_text": "0.1% of gross amount of such sale or services or both.",
+    "thresholds": [],
+    "threshold_rule": "none",
+    "threshold_rule_note": "The table says \"Nil\": no minimum amount in this row.",
+    "threshold_text": "Nil.",
+    "tax_base_note": "When the total for the tax year goes past the limit, tax is on the entire amount, not only the excess (section 393(1)(a)), except where the row says otherwise.",
+    "notes": [
+      {
+        "label": "Table 8 Note 3",
+        "text": "Note 3.—In respect of serial number 8(v)—\n(a) for deduction of tax, the provisions thereof shall take precedence over any other provisions of this Chapter;\n(b) any payment made by a purchaser of goods or recipient of services directly to an e-commerce participant for the sale of goods or provision of services or both, facilitated by an e-commerce operator, shall be deemed to be the amount credited or paid by the e-commerce operator to the e-commerce participant and this amount shall be included in the gross amount of such sale or services for the purposes of deduction of income-tax under this serial number;\n(c) e-commerce operator shall be deemed to be the person responsible for paying to e-commerce participant;\n(d) irrespective of anything contained in this Chapter, if—\n(i) tax has been deducted on a transaction under this serial number; or\n(ii) a transaction is not liable for tax deduction as provided in section 393(4) (Table: Sl. No. 11), then tax shall not be deducted on such transaction under any other provision of this Chapter;\n(e) clause (d) shall not apply to any amount or aggregate of amounts received or receivable by an e-commerce operator for—\n(i) hosting advertisements; or\n(ii) providing any other services, which are not in connection with the sale or services referred to in this serial number."
+      },
+      {
+        "label": "Table 8 Note 4",
+        "text": "Note 4.—In case of a transaction on which provisions of serial number 8(v) are applicable along with the provisions of serial number 8(vi) for deduction of tax, then irrespective of anything contained in Note 3, tax on such transaction shall be deducted only under the provisions of serial number 8(vi)."
+      }
+    ],
+    "definitions": [
+      "e_commerce_operator",
+      "e_commerce_participant"
+    ],
+    "no_deduction_ids": [
+      "393-4-11"
+    ],
+    "old_section": null,
+    "keywords": "ecommerce marketplace seller platform online sale operator participant",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 403,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-1-8-vi",
+    "record_type": "tds_rate",
+    "section": "393(1)",
+    "serial": "8(vi)",
+    "group": "Other cases",
+    "title": "Transfer of a virtual digital asset (crypto, NFT)",
+    "plain_note": "Whoever pays for a virtual digital asset deducts 1%. The row says no limit, yet a no-deduction case sets yearly limits of Rs 50,000 or Rs 10,000 depending on who pays.",
+    "nature": "Any sum by way of consideration for transfer of a virtual digital asset.",
+    "payee": "A resident",
+    "payer": "Any person.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 1,
+        "applies_to": "all payees"
+      }
+    ],
+    "rate_text": "1%",
+    "thresholds": [],
+    "threshold_rule": "none",
+    "threshold_rule_note": "The table says \"Nil\": no minimum amount in this row.",
+    "threshold_text": "Nil.",
+    "tax_base_note": "When the total for the tax year goes past the limit, tax is on the entire amount, not only the excess (section 393(1)(a)), except where the row says otherwise.",
+    "notes": [
+      {
+        "label": "Table 8 Note 4",
+        "text": "Note 4.—In case of a transaction on which provisions of serial number 8(v) are applicable along with the provisions of serial number 8(vi) for deduction of tax, then irrespective of anything contained in Note 3, tax on such transaction shall be deducted only under the provisions of serial number 8(vi)."
+      },
+      {
+        "label": "Table 8 Note 6",
+        "text": "Note 6.—For serial numbers 8(iv) and (vi),—\n(a) where the consideration or, benefit or perquisite provided, as the case may be,—\n(i) is in exchange of another virtual digital asset where there is no part in cash, in respect of serial number 8(iv); or\n(ii) is wholly in kind; or\n(iii) is partly in kind and partly in cash, but such part in cash is not sufficient to meet the liability of deduction of tax in respect of the whole of such payment or benefit or perquisite, the person responsible for paying or providing shall ensure that the tax required to be deducted has been paid, before releasing such consideration or providing such benefit or perquisite, as the case may be;\n(b) “person responsible for providing” means the person providing such benefit or perquisite, or in case of a company, the company itself including the principal officer thereof."
+      }
+    ],
+    "definitions": [],
+    "no_deduction_ids": [
+      "393-4-12"
+    ],
+    "old_section": null,
+    "keywords": "crypto cryptocurrency bitcoin nft vda virtual digital asset",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 403,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-2-1",
+    "record_type": "tds_rate",
+    "section": "393(2)",
+    "serial": "1",
+    "group": null,
+    "title": "Foreign sportsmen, entertainers and sports bodies",
+    "plain_note": "Fees to a visiting foreign player, performer or sports body have 20% deducted.",
+    "nature": "Any income referred to in section 211.",
+    "payee": "(a) A non-resident sportsman (including an athlete) or an entertainer, who is not a citizen of India; or\n(b) a non-resident sports association or institution.",
+    "payer": "Any person.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 20,
+        "applies_to": "all payees in this row"
+      }
+    ],
+    "rate_text": "20%",
+    "thresholds": [],
+    "threshold_rule": "not_specified",
+    "threshold_rule_note": "This table has no threshold column.",
+    "threshold_text": null,
+    "tax_base_note": "Tax is on the amount of the income or sum (section 393(2)).",
+    "notes": [],
+    "definitions": [],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "sportsman athlete entertainer artist sports association foreign",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 405,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-2-2",
+    "record_type": "tds_rate",
+    "section": "393(2)",
+    "serial": "2",
+    "group": null,
+    "title": "Interest on approved foreign-currency loans and long-term bonds",
+    "plain_note": "A 5% rate for older overseas borrowing in foreign currency. It is closed to loans and bonds dated 1 July 2023 or later.",
+    "nature": "Any income by way of interest payable in respect of moneys borrowed in foreign currency from a source outside India,—\n(a) under a loan agreement or issue of long-term infrastructure bond on or after the 1st July, 2012 but before the 1st July, 2023; or\n(b) by way of issue of any long-term bond on or after the 1st October, 2014 but before the 1st July, 2023, which is approved by the Central Government in this behalf.",
+    "payee": "Any non-resident (not being a company) or a foreign company.",
+    "payer": "Any Indian company or a business trust.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 5,
+        "applies_to": "loans and bonds dated within the periods in the row"
+      }
+    ],
+    "rate_text": "5%",
+    "thresholds": [],
+    "threshold_rule": "not_specified",
+    "threshold_rule_note": "This table has no threshold column.",
+    "threshold_text": null,
+    "tax_base_note": "Tax is on the amount of the income or sum (section 393(2)).",
+    "notes": [
+      {
+        "label": "Table Note 1",
+        "text": "Note 1.—For serial numbers. 2, 3 and 4, the interest payable shall be income to the extent to which such interest does not exceed the amount of interest calculated at the rate approved by the Central Government in this behalf, having regard to the terms of the loan or the bond and its repayment."
+      }
+    ],
+    "definitions": [],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "ecb external commercial borrowing foreign currency loan infrastructure bond interest",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 405,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-2-3",
+    "record_type": "tds_rate",
+    "section": "393(2)",
+    "serial": "3",
+    "group": null,
+    "title": "Interest on rupee bonds issued before 1 July 2023",
+    "plain_note": "Rupee bonds sold abroad before 1 July 2023 keep a 5% rate on interest.",
+    "nature": "Any income by way of interest payable in respect of moneys borrowed from a source outside India by way of issue of rupee denominated bond before the 1st July, 2023.",
+    "payee": "Any non-resident (not being a company) or a foreign company.",
+    "payer": "Any Indian company or a business trust.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 5,
+        "applies_to": "bonds issued before 1 July 2023"
+      }
+    ],
+    "rate_text": "5%",
+    "thresholds": [],
+    "threshold_rule": "not_specified",
+    "threshold_rule_note": "This table has no threshold column.",
+    "threshold_text": null,
+    "tax_base_note": "Tax is on the amount of the income or sum (section 393(2)).",
+    "notes": [
+      {
+        "label": "Table Note 1",
+        "text": "Note 1.—For serial numbers. 2, 3 and 4, the interest payable shall be income to the extent to which such interest does not exceed the amount of interest calculated at the rate approved by the Central Government in this behalf, having regard to the terms of the loan or the bond and its repayment."
+      }
+    ],
+    "definitions": [],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "masala bond rupee denominated bond interest",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 405,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-2-4",
+    "record_type": "tds_rate",
+    "section": "393(2)",
+    "serial": "4",
+    "group": null,
+    "title": "Interest on bonds listed only on an IFSC exchange",
+    "plain_note": "For bonds listed only on an exchange in an International Financial Services Centre, the issue date decides: 4% for the older window, 9% from 1 July 2023.",
+    "nature": "Any income by way of interest payable in respect of moneys borrowed from a source outside India by way of issue of any long-term bond or rupee denominated bond, which is listed only on a recognised stock exchange located in any International Financial Services Centre.",
+    "payee": "Any non-resident (not being a company) or a foreign company.",
+    "payer": "Any Indian company or a business trust.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 4,
+        "applies_to": "bonds issued on or after 1 April 2020 but before 1 July 2023"
+      },
+      {
+        "type": "percent",
+        "percent": 9,
+        "applies_to": "bonds issued on or after 1 July 2023"
+      }
+    ],
+    "rate_text": "(a) 4%, where such bonds are issued on or after the 1st April, 2020 but before the 1st July, 2023; or\n(b) 9%, where such bonds are issued on or after the 1st July, 2023.",
+    "thresholds": [],
+    "threshold_rule": "not_specified",
+    "threshold_rule_note": "This table has no threshold column.",
+    "threshold_text": null,
+    "tax_base_note": "Tax is on the amount of the income or sum (section 393(2)).",
+    "notes": [
+      {
+        "label": "Table Note 1",
+        "text": "Note 1.—For serial numbers. 2, 3 and 4, the interest payable shall be income to the extent to which such interest does not exceed the amount of interest calculated at the rate approved by the Central Government in this behalf, having regard to the terms of the loan or the bond and its repayment."
+      }
+    ],
+    "definitions": [],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "ifsc gift city bond listed interest",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 406,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-2-5",
+    "record_type": "tds_rate",
+    "section": "393(2)",
+    "serial": "5",
+    "group": null,
+    "title": "Interest from an infrastructure debt fund",
+    "plain_note": "Interest an infrastructure debt fund pays to a non-resident or foreign company carries 5%.",
+    "nature": "Any income by way of interest.",
+    "payee": "Any non-resident (not being a company) or a foreign company.",
+    "payer": "Any infrastructure debt fund referred to in Schedule VII (Table: Sl. No. 46).",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 5,
+        "applies_to": "all payees in this row"
+      }
+    ],
+    "rate_text": "5%",
+    "thresholds": [],
+    "threshold_rule": "not_specified",
+    "threshold_rule_note": "This table has no threshold column.",
+    "threshold_text": null,
+    "tax_base_note": "Tax is on the amount of the income or sum (section 393(2)).",
+    "notes": [],
+    "definitions": [],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "infrastructure debt fund idf interest",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 406,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-2-6",
+    "record_type": "tds_rate",
+    "section": "393(2)",
+    "serial": "6",
+    "group": null,
+    "title": "Business trust income: interest and dividend type",
+    "plain_note": "A REIT or InvIT paying a non-resident unit holder uses 5% or 10%, depending on which Schedule V item the income falls in.",
+    "nature": "Any distributed income referred to in section 223, being of the nature referred to in Schedule V (Table: Sl. No. 3).",
+    "payee": "Any unit holder, being a non-resident (not being a company) or a foreign company.",
+    "payer": "Any business trust.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 5,
+        "applies_to": "income of the nature in Schedule V, Table Sl. No. 3.B(a)"
+      },
+      {
+        "type": "percent",
+        "percent": 10,
+        "applies_to": "income of the nature in Schedule V, Table Sl. No. 3.B(b)"
+      }
+    ],
+    "rate_text": "(a) 5%, in case of income of the nature referred to in Schedule V [Table: Sl. No. 3. B(a)]; and\n(b) 10%, in case of income of the nature referred to in Schedule V [Table: Sl. No. 3. B(b)].",
+    "thresholds": [],
+    "threshold_rule": "not_specified",
+    "threshold_rule_note": "This table has no threshold column.",
+    "threshold_text": null,
+    "tax_base_note": "Tax is on the amount of the income or sum (section 393(2)).",
+    "notes": [],
+    "definitions": [],
+    "no_deduction_ids": [
+      "393-4-13"
+    ],
+    "old_section": null,
+    "keywords": "reit invit business trust non-resident unit holder distribution",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 406,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-2-7",
+    "record_type": "tds_rate",
+    "section": "393(2)",
+    "serial": "7",
+    "group": null,
+    "title": "Business trust income: rental type",
+    "plain_note": "The other class of trust distribution, Schedule V serial 4, has no printed percentage; use the Finance Act rate or a treaty rate, whichever applies.",
+    "nature": "Any distributed income referred to in section 223, being of the nature referred to in Schedule V (Table: Sl. No. 4).",
+    "payee": "Any unit holder, being a non-resident (not being a company) or a foreign company.",
+    "payer": "Any business trust.",
+    "rates": [
+      {
+        "type": "rates_in_force",
+        "percent": null,
+        "applies_to": "all payees in this row"
+      }
+    ],
+    "rate_text": "Rates in force.",
+    "rate_note": "The Act says \"rates in force\" and prints no percentage here. Section 2(90) sends you to the Finance Act of the tax year (and, for some payments to non-residents, to a tax treaty). This API does not turn that into a number.",
+    "thresholds": [],
+    "threshold_rule": "not_specified",
+    "threshold_rule_note": "This table has no threshold column.",
+    "threshold_text": null,
+    "tax_base_note": "Tax is on the amount of the income or sum (section 393(2)).",
+    "notes": [],
+    "definitions": [],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "reit rental business trust non-resident distribution",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 406,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-2-8",
+    "record_type": "tds_rate",
+    "section": "393(2)",
+    "serial": "8",
+    "group": null,
+    "title": "Investment fund income of a non-resident",
+    "plain_note": "An investment fund paying a non-resident unit holder deducts on the taxable part at rates in force.",
+    "nature": "Any income, other than that proportion of income which is exempt under Schedule V (Table: Sl. No. 2), in respect of units of an investment fund specified in section 224.",
+    "payee": "Any unit holder, being a non-resident (not being a company) or a foreign company.",
+    "payer": "Any investment fund specified in section 224.",
+    "rates": [
+      {
+        "type": "rates_in_force",
+        "percent": null,
+        "applies_to": "all payees in this row"
+      }
+    ],
+    "rate_text": "Rates in force.",
+    "rate_note": "The Act says \"rates in force\" and prints no percentage here. Section 2(90) sends you to the Finance Act of the tax year (and, for some payments to non-residents, to a tax treaty). This API does not turn that into a number.",
+    "thresholds": [],
+    "threshold_rule": "not_specified",
+    "threshold_rule_note": "This table has no threshold column.",
+    "threshold_text": null,
+    "tax_base_note": "Tax is on the amount of the income or sum (section 393(2)).",
+    "notes": [],
+    "definitions": [],
+    "no_deduction_ids": [
+      "393-4-14"
+    ],
+    "old_section": null,
+    "keywords": "aif investment fund non-resident units",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 406,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-2-9",
+    "record_type": "tds_rate",
+    "section": "393(2)",
+    "serial": "9",
+    "group": null,
+    "title": "Securitisation trust income of a non-resident",
+    "plain_note": "A securitisation trust paying a non-resident investor deducts at rates in force.",
+    "nature": "Any income in respect of an investment in a securitisation trust specified in section 221.",
+    "payee": "Any investor, being a non-resident (not being a company) or a foreign company.",
+    "payer": "Any securitisation trust specified in section 221.",
+    "rates": [
+      {
+        "type": "rates_in_force",
+        "percent": null,
+        "applies_to": "all payees in this row"
+      }
+    ],
+    "rate_text": "Rates in force.",
+    "rate_note": "The Act says \"rates in force\" and prints no percentage here. Section 2(90) sends you to the Finance Act of the tax year (and, for some payments to non-residents, to a tax treaty). This API does not turn that into a number.",
+    "thresholds": [],
+    "threshold_rule": "not_specified",
+    "threshold_rule_note": "This table has no threshold column.",
+    "threshold_text": null,
+    "tax_base_note": "Tax is on the amount of the income or sum (section 393(2)).",
+    "notes": [],
+    "definitions": [],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "securitisation trust investor non-resident",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 407,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-2-10",
+    "record_type": "tds_rate",
+    "section": "393(2)",
+    "serial": "10",
+    "group": null,
+    "title": "Mutual fund income of a non-resident",
+    "plain_note": "Mutual fund income of a non-resident: 20%, or the tax treaty rate when it is lower and the payee has given the certificate named in Note 2.",
+    "nature": "Any income—\n(a) in respect of units of a Mutual Fund specified under Schedule VII (Table: Sl. No. 20 or 21); or\n(b) in respect of units from the specified company.",
+    "payee": "Any non-resident (not being a company) or a foreign company.",
+    "payer": "Any person.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 20,
+        "applies_to": "unless a lower treaty rate applies under Note 2"
+      }
+    ],
+    "rate_text": "As per Note 2.",
+    "thresholds": [],
+    "threshold_rule": "not_specified",
+    "threshold_rule_note": "This table has no threshold column.",
+    "threshold_text": null,
+    "tax_base_note": "Tax is on the amount of the income or sum (section 393(2)).",
+    "notes": [
+      {
+        "label": "Table Note 2",
+        "text": "Note 2.—For serial numbers. 10 and 15, tax shall be deducted at the rate of—\n(a) 20%; or\n(b) where an agreement referred to in section 159(1) or 159(2) applies to the payee and if the payee has furnished a certificate referred to in section 159(8), as the case may be, then, income-tax shall be deducted at the rate or rates of income-tax provided in such agreement for such income, if such rate is lower than 20%."
+      }
+    ],
+    "definitions": [],
+    "no_deduction_ids": [
+      "393-4-15"
+    ],
+    "old_section": null,
+    "keywords": "mutual fund units nri non-resident dividend",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 407,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-2-11",
+    "record_type": "tds_rate",
+    "section": "393(2)",
+    "serial": "11",
+    "group": null,
+    "title": "Offshore fund: income from units",
+    "plain_note": "Income from section 208 units paid to an offshore fund carries 10%.",
+    "nature": "Any income in respect of units referred to in section 208.",
+    "payee": "Any offshore fund.",
+    "payer": "Any person.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 10,
+        "applies_to": "all payees in this row"
+      }
+    ],
+    "rate_text": "10%",
+    "thresholds": [],
+    "threshold_rule": "not_specified",
+    "threshold_rule_note": "This table has no threshold column.",
+    "threshold_text": null,
+    "tax_base_note": "Tax is on the amount of the income or sum (section 393(2)).",
+    "notes": [],
+    "definitions": [],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "offshore fund units section 208",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 407,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-2-12",
+    "record_type": "tds_rate",
+    "section": "393(2)",
+    "serial": "12",
+    "group": null,
+    "title": "Offshore fund: long-term capital gains on units",
+    "plain_note": "Long-term gains of an offshore fund on section 208 units carry 12.5%.",
+    "nature": "Any income by way of long-term capital gains arising from the transfer of units referred to in section 208;",
+    "payee": "Any offshore fund.",
+    "payer": "Any person.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 12.5,
+        "applies_to": "all payees in this row"
+      }
+    ],
+    "rate_text": "12.5%",
+    "thresholds": [],
+    "threshold_rule": "not_specified",
+    "threshold_rule_note": "This table has no threshold column.",
+    "threshold_text": null,
+    "tax_base_note": "Tax is on the amount of the income or sum (section 393(2)).",
+    "notes": [],
+    "definitions": [],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "offshore fund ltcg capital gains units section 208",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 407,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-2-13",
+    "record_type": "tds_rate",
+    "section": "393(2)",
+    "serial": "13",
+    "group": null,
+    "title": "Interest or dividends on bonds and GDRs",
+    "plain_note": "Interest or dividends on the bonds and Global Depository Receipts named in section 209 carry 10%.",
+    "nature": "Any income by way of interest or dividends in respect of bonds or Global Depository Receipts referred to in section 209.",
+    "payee": "Any non-resident.",
+    "payer": "Any person.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 10,
+        "applies_to": "all payees in this row"
+      }
+    ],
+    "rate_text": "10%",
+    "thresholds": [],
+    "threshold_rule": "not_specified",
+    "threshold_rule_note": "This table has no threshold column.",
+    "threshold_text": null,
+    "tax_base_note": "Tax is on the amount of the income or sum (section 393(2)).",
+    "notes": [],
+    "definitions": [],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "gdr global depository receipt bond dividend interest section 209",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 407,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-2-14",
+    "record_type": "tds_rate",
+    "section": "393(2)",
+    "serial": "14",
+    "group": null,
+    "title": "Long-term capital gains on bonds and GDRs",
+    "plain_note": "Long-term gains from selling section 209 bonds or Global Depository Receipts carry 12.5%.",
+    "nature": "Any income by way of long-term capital gains arising from the transfer of bonds or Global Depository Receipts referred to in section 209.",
+    "payee": "Any non-resident.",
+    "payer": "Any person.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 12.5,
+        "applies_to": "all payees in this row"
+      }
+    ],
+    "rate_text": "12.5%",
+    "thresholds": [],
+    "threshold_rule": "not_specified",
+    "threshold_rule_note": "This table has no threshold column.",
+    "threshold_text": null,
+    "tax_base_note": "Tax is on the amount of the income or sum (section 393(2)).",
+    "notes": [],
+    "definitions": [],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "gdr global depository receipt ltcg capital gains section 209",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 407,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-2-15",
+    "record_type": "tds_rate",
+    "section": "393(2)",
+    "serial": "15",
+    "group": null,
+    "title": "Securities income of a Foreign Institutional Investor",
+    "plain_note": "Securities income of a Foreign Institutional Investor: 20%, or a lower treaty rate with the certificate named in Note 2.",
+    "nature": "Any income in respect of securities referred to in section 210(1) (Table: Sl. No. 1).",
+    "payee": "Any Foreign Institutional Investor.",
+    "payer": "Any person.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 20,
+        "applies_to": "unless a lower treaty rate applies under Note 2"
+      }
+    ],
+    "rate_text": "As per Note 2.",
+    "thresholds": [],
+    "threshold_rule": "not_specified",
+    "threshold_rule_note": "This table has no threshold column.",
+    "threshold_text": null,
+    "tax_base_note": "Tax is on the amount of the income or sum (section 393(2)).",
+    "notes": [
+      {
+        "label": "Table Note 2",
+        "text": "Note 2.—For serial numbers. 10 and 15, tax shall be deducted at the rate of—\n(a) 20%; or\n(b) where an agreement referred to in section 159(1) or 159(2) applies to the payee and if the payee has furnished a certificate referred to in section 159(8), as the case may be, then, income-tax shall be deducted at the rate or rates of income-tax provided in such agreement for such income, if such rate is lower than 20%."
+      }
+    ],
+    "definitions": [],
+    "no_deduction_ids": [
+      "393-4-16"
+    ],
+    "old_section": null,
+    "keywords": "fii fpi foreign institutional investor securities",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 407,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-2-16",
+    "record_type": "tds_rate",
+    "section": "393(2)",
+    "serial": "16",
+    "group": null,
+    "title": "Securities income of a specified fund",
+    "plain_note": "The same kind of securities income, when paid to a Schedule VI specified fund, carries 10%.",
+    "nature": "Any income in respect of securities referred to in section 210(1) (Table: Sl. No. 1).",
+    "payee": "A specified fund referred to in Schedule VI [Note 1(g)].",
+    "payer": "Any person.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 10,
+        "applies_to": "all payees in this row"
+      }
+    ],
+    "rate_text": "10%",
+    "thresholds": [],
+    "threshold_rule": "not_specified",
+    "threshold_rule_note": "This table has no threshold column.",
+    "threshold_text": null,
+    "tax_base_note": "Tax is on the amount of the income or sum (section 393(2)).",
+    "notes": [],
+    "definitions": [],
+    "no_deduction_ids": [
+      "393-4-17"
+    ],
+    "old_section": null,
+    "keywords": "specified fund ifsc securities",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 407,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-2-17",
+    "record_type": "tds_rate",
+    "section": "393(2)",
+    "serial": "17",
+    "group": null,
+    "title": "Any other sum paid to a non-resident",
+    "plain_note": "The catch-all row: any other taxable sum paid to a non-resident or foreign company, except salary. No percentage is printed; the Finance Act or a treaty rate applies, and there is no rupee limit in the row.",
+    "nature": "Any interest (not being interest referred to against serial numbers 2, 3, 4 and 5) or any other sum chargeable under the provisions of this Act, not being income chargeable under the head “Salaries”.",
+    "payee": "Any non-resident (not being a company) or a foreign company.",
+    "payer": "Any person.",
+    "rates": [
+      {
+        "type": "rates_in_force",
+        "percent": null,
+        "applies_to": "all payees in this row"
+      }
+    ],
+    "rate_text": "Rates in force.",
+    "rate_note": "The Act says \"rates in force\" and prints no percentage here. Section 2(90) sends you to the Finance Act of the tax year (and, for some payments to non-residents, to a tax treaty). This API does not turn that into a number.",
+    "thresholds": [],
+    "threshold_rule": "not_specified",
+    "threshold_rule_note": "This table has no threshold column.",
+    "threshold_text": null,
+    "tax_base_note": "Tax is on the amount of the income or sum (section 393(2)).",
+    "notes": [
+      {
+        "label": "Table Note 3",
+        "text": "Note 3.—For serial number. 17,—\n(a) if interest is payable by the Government or a public sector bank or a public financial institution within the meaning of Schedule VII (Note 3), deduction of tax shall be made only at the time of payment thereof in cash or by the issue of a cheque or draft or by any other mode;\n(b) the obligation to deduct tax at source and comply with the provisions of this serial number extend to all persons resident or non-resident, whether or not, the non-resident person has—\n(i) a residence or place of business or business connection in India; or\n(ii) any other presence in any manner whatsoever in India."
+      }
+    ],
+    "definitions": [],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "non-resident nri foreign payment remittance royalty technical fees property purchase 195 other sum",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 407,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-3-1",
+    "record_type": "tds_rate",
+    "section": "393(3)",
+    "serial": "1",
+    "group": null,
+    "title": "Winnings from lottery, puzzles, card games and betting",
+    "plain_note": "Lottery, puzzle, card game and betting wins are covered when a single transaction passes Rs 10,000. Small wins are not added up across the year.",
+    "nature": "Any income by way of winnings (other than winnings from online games as referred to in serial number 2) from—\n(a) any lottery; or\n(b) crossword puzzle; or\n(c) card game and other game of any sort; or\n(d) gambling or betting of any form or nature whatsoever.",
+    "payee": "Any person, resident or not",
+    "payer": "Any person.",
+    "rates": [
+      {
+        "type": "rates_in_force",
+        "percent": null,
+        "applies_to": "all payees"
+      }
+    ],
+    "rate_text": "Rates in force.",
+    "rate_note": "The Act says \"rates in force\" and prints no percentage here. Section 2(90) sends you to the Finance Act of the tax year (and, for some payments to non-residents, to a tax treaty). This API does not turn that into a number.",
+    "thresholds": [
+      {
+        "amount_inr": 10000,
+        "applies_to": "a single transaction"
+      }
+    ],
+    "threshold_rule": "exceeds",
+    "threshold_rule_note": "Deduct when the amount, or the total for the tax year, is more than the limit.",
+    "threshold_text": "₹ 10000 in case of a single transaction.",
+    "tax_base_note": "When the amount goes past the limit, tax is on the entire amount, not only the excess (section 393(3)(a)); online games follow Note 1.",
+    "notes": [
+      {
+        "label": "Table Note 2",
+        "text": "Note 2.—For serial numbers 1 and 2, where the winnings or net winnings, as the case may be,—\n(a) is wholly in kind; or\n(b) is partly in kind and partly in cash, but such part in cash is not sufficient to meet the liability of deduction of tax in respect of the whole of such winnings, then, the person responsible for paying shall ensure that the tax required to be deducted has been paid, before releasing the winnings."
+      }
+    ],
+    "definitions": [],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "lottery prize crossword gambling betting winnings",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 408,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-3-2",
+    "record_type": "tds_rate",
+    "section": "393(3)",
+    "serial": "2",
+    "group": null,
+    "title": "Winnings from online games",
+    "plain_note": "Online game wins are taxed on net winnings, at withdrawal and again on what is left at year end. The row gives no rupee limit; it points to Note 1.",
+    "nature": "Any income by way of winnings from online game.",
+    "payee": "Any person, resident or not",
+    "payer": "Any person.",
+    "rates": [
+      {
+        "type": "rates_in_force",
+        "percent": null,
+        "applies_to": "net winnings"
+      }
+    ],
+    "rate_text": "Rates in force.",
+    "rate_note": "The Act says \"rates in force\" and prints no percentage here. Section 2(90) sends you to the Finance Act of the tax year (and, for some payments to non-residents, to a tax treaty). This API does not turn that into a number.",
+    "thresholds": [],
+    "threshold_rule": "see_note",
+    "threshold_rule_note": "The table says \"As per Note 1\" and gives no amount.",
+    "threshold_text": "As per Note 1.",
+    "tax_base_note": "When the amount goes past the limit, tax is on the entire amount, not only the excess (section 393(3)(a)); online games follow Note 1.",
+    "notes": [
+      {
+        "label": "Table Note 1",
+        "text": "Note 1.—For serial number 2, tax shall be deducted—\n(a) on net winnings in the user account of the payee at the end of the tax year;\n(b) where there is any withdrawal from user account during the tax year, the tax shall be deducted at the time of such withdrawal on the net winnings comprised in such withdrawal as well as on the remaining amount of net winnings in user account at the end of the tax year, where the net winnings in each case is computed in the such manner as may be prescribed."
+      },
+      {
+        "label": "Table Note 2",
+        "text": "Note 2.—For serial numbers 1 and 2, where the winnings or net winnings, as the case may be,—\n(a) is wholly in kind; or\n(b) is partly in kind and partly in cash, but such part in cash is not sufficient to meet the liability of deduction of tax in respect of the whole of such winnings, then, the person responsible for paying shall ensure that the tax required to be deducted has been paid, before releasing the winnings."
+      }
+    ],
+    "definitions": [],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "online game gaming fantasy winnings user account",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 409,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-3-3",
+    "record_type": "tds_rate",
+    "section": "393(3)",
+    "serial": "3",
+    "group": null,
+    "title": "Winnings from horse races",
+    "plain_note": "A bookmaker or licensed race course deducts when a single win passes Rs 10,000.",
+    "nature": "Any income by way of winnings from any horse race.",
+    "payee": "Any person, resident or not",
+    "payer": "Any person, being a bookmaker or a person to whom a licence has been granted by the Government under any law for the time being in force for horse racing in any race course or for arranging for wagering or betting in any race course.",
+    "rates": [
+      {
+        "type": "rates_in_force",
+        "percent": null,
+        "applies_to": "all payees"
+      }
+    ],
+    "rate_text": "Rates in force.",
+    "rate_note": "The Act says \"rates in force\" and prints no percentage here. Section 2(90) sends you to the Finance Act of the tax year (and, for some payments to non-residents, to a tax treaty). This API does not turn that into a number.",
+    "thresholds": [
+      {
+        "amount_inr": 10000,
+        "applies_to": "a single transaction"
+      }
+    ],
+    "threshold_rule": "exceeds",
+    "threshold_rule_note": "Deduct when the amount, or the total for the tax year, is more than the limit.",
+    "threshold_text": "₹ 10000 in case of a single transaction.",
+    "tax_base_note": "When the amount goes past the limit, tax is on the entire amount, not only the excess (section 393(3)(a)); online games follow Note 1.",
+    "notes": [],
+    "definitions": [],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "horse race bookmaker winnings betting",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 409,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-3-4",
+    "record_type": "tds_rate",
+    "section": "393(3)",
+    "serial": "4",
+    "group": null,
+    "title": "Commission on lottery tickets",
+    "plain_note": "Commission or prize paid to lottery ticket sellers and stockists: 2% once the year's total passes Rs 20,000.",
+    "nature": "Any income, credited or paid to a person, who is or has been stocking, distributing, purchasing or selling lottery tickets, by way of commission, remuneration or prize (by whatever name called) on such tickets.",
+    "payee": "Any person, resident or not",
+    "payer": "Any person.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 2,
+        "applies_to": "all payees"
+      }
+    ],
+    "rate_text": "2%",
+    "thresholds": [
+      {
+        "amount_inr": 20000,
+        "applies_to": "total in the tax year"
+      }
+    ],
+    "threshold_rule": "exceeds",
+    "threshold_rule_note": "Deduct when the amount, or the total for the tax year, is more than the limit.",
+    "threshold_text": "₹ 20000.",
+    "tax_base_note": "When the amount goes past the limit, tax is on the entire amount, not only the excess (section 393(3)(a)); online games follow Note 1.",
+    "notes": [
+      {
+        "label": "Table Note 3",
+        "text": "Note 3.—For serial number 4, the person responsible for making the payment shall deduct tax at the time of credit of such sum or at the time of payment of such sum in cash or by issue of a cheque or a draft or by any other mode, whichever is earlier."
+      }
+    ],
+    "definitions": [],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "lottery ticket seller commission stockist",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 409,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-3-5",
+    "record_type": "tds_rate",
+    "section": "393(3)",
+    "serial": "5",
+    "group": null,
+    "title": "Large cash withdrawals",
+    "plain_note": "Banks and post offices deduct 2% once a customer's cash withdrawals pass Rs 1 crore in the year, or Rs 3 crore for a co-operative society.",
+    "nature": "Any sum, paid in cash, from one or more accounts maintained by any person (herein referred as recipient).",
+    "payee": "Any person, resident or not",
+    "payer": "Any person, being,—\n(a) a banking company;\n(b) a co-operative society engaged in carrying on the business of banking; or\n(c) a post office.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 2,
+        "applies_to": "all payees"
+      }
+    ],
+    "rate_text": "2%",
+    "thresholds": [
+      {
+        "amount_inr": 30000000,
+        "applies_to": "recipient is a co-operative society"
+      },
+      {
+        "amount_inr": 10000000,
+        "applies_to": "any other recipient"
+      }
+    ],
+    "threshold_rule": "exceeds",
+    "threshold_rule_note": "Deduct when the amount, or the total for the tax year, is more than the limit.",
+    "threshold_text": "three crore rupees in case of recipient being, a co-operative society; or\n(b) one crore rupees in case of recipient being person other than a co-operative society.",
+    "tax_base_note": "When the amount goes past the limit, tax is on the entire amount, not only the excess (section 393(3)(a)); online games follow Note 1.",
+    "notes": [],
+    "definitions": [],
+    "no_deduction_ids": [
+      "393-4-18"
+    ],
+    "old_section": null,
+    "keywords": "cash withdrawal bank post office crore",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 409,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-3-6",
+    "record_type": "tds_rate",
+    "section": "393(3)",
+    "serial": "6",
+    "group": null,
+    "title": "National Savings Scheme withdrawals",
+    "plain_note": "Old National Savings Scheme amounts under section 80CCA of the 1961 Act: 10% once the amount passes Rs 2,500. Payments to heirs are spared.",
+    "nature": "Any amount referred to in section 80CCA(2)(a) of the Income-tax Act, 1961 (43 of 1961).",
+    "payee": "Any person, resident or not",
+    "payer": "Any person.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 10,
+        "applies_to": "all payees"
+      }
+    ],
+    "rate_text": "10%",
+    "thresholds": [
+      {
+        "amount_inr": 2500,
+        "applies_to": "total in the tax year"
+      }
+    ],
+    "threshold_rule": "exceeds",
+    "threshold_rule_note": "Deduct when the amount, or the total for the tax year, is more than the limit.",
+    "threshold_text": "₹ 2500.",
+    "tax_base_note": "When the amount goes past the limit, tax is on the entire amount, not only the excess (section 393(3)(a)); online games follow Note 1.",
+    "notes": [],
+    "definitions": [],
+    "no_deduction_ids": [
+      "393-4-19"
+    ],
+    "old_section": null,
+    "keywords": "nss national savings scheme 80cca withdrawal deposit",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 409,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  },
+  {
+    "id": "393-3-7",
+    "record_type": "tds_rate",
+    "section": "393(3)",
+    "serial": "7",
+    "group": null,
+    "title": "Firm's payments to its partners",
+    "plain_note": "Salary, bonus, commission or interest a firm pays or credits to a partner: 10% once the year's total passes Rs 20,000.",
+    "nature": "Any sum in the nature of salary, remuneration, commission, bonus or interest paid to a partner of the firm or credited to his account (including capital account).",
+    "payee": "Any person, resident or not",
+    "payer": "Any person, being a firm.",
+    "rates": [
+      {
+        "type": "percent",
+        "percent": 10,
+        "applies_to": "all payees"
+      }
+    ],
+    "rate_text": "10%",
+    "thresholds": [
+      {
+        "amount_inr": 20000,
+        "applies_to": "total in the tax year"
+      }
+    ],
+    "threshold_rule": "exceeds",
+    "threshold_rule_note": "Deduct when the amount, or the total for the tax year, is more than the limit.",
+    "threshold_text": "₹ 20000.",
+    "tax_base_note": "When the amount goes past the limit, tax is on the entire amount, not only the excess (section 393(3)(a)); online games follow Note 1.",
+    "notes": [],
+    "definitions": [],
+    "no_deduction_ids": [],
+    "old_section": null,
+    "keywords": "partner salary remuneration interest capital partnership firm llp",
+    "effective_from": "2026-04-01",
+    "source": {
+      "document": "Income-tax Act, 2025 (No. 30 of 2025)",
+      "gazette_page": 409,
+      "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+    }
+  }
+]

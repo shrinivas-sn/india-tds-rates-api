@@ -1,3 +1,5 @@
+> Update 26/12/2026: the Gazette PDFs of both Acts are now the source (`egazette.gov.in`, HTTP 206 by script), so the ingestion blocker below is resolved. Only TDS and TCS are built; slabs and the full crosswalk are not.
+
 # Candidate: India Income-tax Act 2025 Crosswalk & Tax/TDS Reference API
 
 Date: 2026-11-28
