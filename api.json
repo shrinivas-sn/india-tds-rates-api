@@ -1,0 +1,14 @@
+{
+  "manifest_version": 1,
+  "slug": "",
+  "name": "",
+  "one_liner": "",
+  "category": null,
+  "repo": null,
+  "source": { "name": null, "url": null, "license": null },
+  "not_provided": [],
+  "stack": null,
+  "deploy": { "portal_url": null, "api_base_url": null, "health_path": null, "warmup_path": null },
+  "routes": [],
+  "submission": { "terms": [], "targets": [] }
+}
