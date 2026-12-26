@@ -5,18 +5,16 @@ const path = require('node:path');
 const express = require('express');
 const cors = require('cors');
 const { rateLimit } = require('express-rate-limit');
-const { ApiError, SOURCE_NAME, createPortsService } = require('./ports-service');
+const { ApiError, createService } = require('./service');
 
 const NAME = 'India TDS and TCS Rates API';
 const ENDPOINTS = [
   'GET /health',
-  'GET /v1/ports[?coast=east|west]',
-  'GET /v1/traffic[?port=&from=&to=]',
-  'GET /v1/traffic/latest',
-  'GET /v1/ranking[?year=2024-25]',
-  'GET /v1/turnaround[?port=&from=&to=]',
-  'GET /v1/pre-berthing[?port=&from=&to=]',
-  'GET /v1/employment[?port=&year=]',
+  'GET /v1/tds[?section=393(1)|393(2)|393(3)|393(4)&payee=resident|non-resident|any&limit=&offset=]',
+  'GET /v1/tds/{id}',
+  'GET /v1/tcs[?serial=1..9]',
+  'GET /v1/search?q=[&limit=]',
+  'GET /v1/changes[?id=]',
   'GET /v1/meta',
 ];
 
@@ -25,7 +23,7 @@ const PAGES = ['/', '/docs', '/playground', '/guides', '/status', '/about'];
 
 function createApp(options = {}) {
   const app = express();
-  const service = options.service ?? createPortsService(options);
+  const service = options.service ?? createService(options);
   const { meta } = service;
 
   app.set('trust proxy', options.trustProxy ?? 1);
@@ -53,7 +51,7 @@ function createApp(options = {}) {
           standardHeaders: false,
           legacyHeaders: false,
           handler: (req, res) =>
-            res.status(429).json({
+            res.status(429).set('Cache-Control', 'no-store').json({
               success: false,
               error: {
                 code: 'RATE_LIMITED',
@@ -70,10 +68,12 @@ function createApp(options = {}) {
       meta: {
         ...extraMeta,
         attribution: meta.attribution,
-        source: SOURCE_NAME,
+        source: meta.source,
         source_url: meta.source_url,
         license: meta.license,
         latest_fetched_at: meta.latest_fetched_at,
+        law_as_of: meta.law_as_of,
+        disclaimer: meta.disclaimer,
       },
     });
   };
@@ -84,9 +84,10 @@ function createApp(options = {}) {
     }
     sendOk(res, {
       name: NAME,
-      description: "Free, keyless REST API for annual cargo traffic, vessel turnaround time, pre-berthing detention, and workforce across India's 12 major ports from official MoPSW tables.",
+      description: 'Free, keyless REST API for TDS and TCS rates and thresholds under the Income-tax Act 2025, as amended by the Finance Act 2026.',
       counts: meta.counts,
-      coverage: meta.availability,
+      effective_from: meta.effective_from,
+      not_provided: meta.not_provided,
       endpoints: ENDPOINTS,
       rate_limit: '100 requests per 15 minutes per IP address on each server instance',
       status: 'operational',
@@ -114,25 +115,23 @@ function createApp(options = {}) {
 
   const v1 = express.Router();
   v1.use(limiter);
-  const cached = (res) => res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=3600');
+  const cached = (res) => res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=86400');
 
-  const routeMap = [
-    ['/ports', (q) => service.listPorts(q)],
-    ['/traffic/latest', () => service.getLatestTraffic()],
-    ['/traffic', (q) => service.getTraffic(q)],
-    ['/ranking', (q) => service.getRanking(q)],
-    ['/turnaround', (q) => service.getTurnaround(q)],
-    ['/pre-berthing', (q) => service.getPreBerthing(q)],
-    ['/employment', (q) => service.getEmployment(q)],
-  ];
+  const list = (fn) => (req, res) => {
+    const { rows, meta: extra } = fn(req.query);
+    cached(res);
+    sendOk(res, rows, { count: rows.length, ...extra });
+  };
+  v1.get('/tds', list(service.listTds));
+  v1.get('/tcs', list(service.listTcs));
+  v1.get('/search', list(service.search));
+  v1.get('/changes', list(service.listChanges));
 
-  for (const [route, fn] of routeMap) {
-    v1.get(route, (req, res) => {
-      const { rows, meta: filters } = fn(req.query);
-      cached(res);
-      sendOk(res, rows, { count: rows.length, ...filters });
-    });
-  }
+  v1.get('/tds/:id', (req, res) => {
+    const row = service.getTds(req.params.id);
+    cached(res);
+    sendOk(res, row, { count: 1 });
+  });
 
   v1.get('/meta', (req, res) => {
     cached(res);
@@ -140,7 +139,7 @@ function createApp(options = {}) {
   });
 
   v1.use((req, res) => {
-    res.status(404).json({
+    res.status(404).set('Cache-Control', 'no-store').json({
       success: false,
       error: { code: 'NOT_FOUND', message: `Endpoint not found: ${req.method} /v1${req.path}` },
     });
@@ -150,15 +149,16 @@ function createApp(options = {}) {
 
   app.use((req, res) => {
     if (req.accepts(['json', 'html']) === 'html' && !req.path.startsWith('/v1/') && fs.existsSync(path.join(distDir, '404.html'))) {
-      return res.status(404).sendFile(path.join(distDir, '404.html'));
+      return res.status(404).set('Cache-Control', 'no-store').sendFile(path.join(distDir, '404.html'));
     }
-    return res.status(404).json({
+    return res.status(404).set('Cache-Control', 'no-store').json({
       success: false,
       error: { code: 'NOT_FOUND', message: `Route not found: ${req.method} ${req.path}` },
     });
   });
 
   app.use((err, req, res, next) => { // eslint-disable-line no-unused-vars
+    res.setHeader('Cache-Control', 'no-store');
     if (err instanceof ApiError) {
       return res.status(err.status).json({
         success: false,

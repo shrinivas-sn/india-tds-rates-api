@@ -9,3 +9,6 @@
 | 26/12/2026 | "Rates in force" returns `percent: null` with a note | The Act prints no number there |
 | 26/12/2026 | Only 194C is mapped to its new row | It is the only pair found on an official page (Income Tax Department TDS Compliance FAQ 4) |
 | 26/12/2026 | Basis for publishing Act text is section 52(1)(q)(ii) of the Copyright Act, with our own note on every row | Stated as an exception, not as a licence |
+| 26/12/2026 | `/v1` caching header is set by the API only; the `/v1` rule was removed from `vercel.json` | A `vercel.json` header applies to every status, so it could make errors cacheable |
+| 26/12/2026 | A search with no match returns 200 with an empty list and a note that this does not mean no tax is due | An empty answer must not read as "tax free" |
+| 26/12/2026 | `limit` above the maximum is a 400, not silently cut | The caller sees why fewer rows come back |
