@@ -18,8 +18,10 @@ function limitLabel(row) {
   if (row.threshold_rule === 'none_printed') return 'No limit printed';
   if (row.threshold_rule === 'as_applicable') return 'As applicable';
   if (row.threshold_rule === 'see_note') return 'See Note 1';
-  const amounts = list(row.thresholds.map((t) => (t.amount_inr ? inr(t.amount_inr) : 'none')));
-  return `${row.threshold_rule === 'equal_or_exceeds' ? 'From' : 'Above'} ${amounts}`;
+  const amounts = list(row.thresholds.filter((t) => t.amount_inr).map((t) => inr(t.amount_inr)));
+  const monthly = row.thresholds.every((t) => t.applies_to.includes('month')) ? ' a month' : '';
+  const exception = row.thresholds.some((t) => t.amount_inr === 0) ? ', with an exception' : '';
+  return `${row.threshold_rule === 'equal_or_exceeds' ? 'From' : 'Above'} ${amounts}${monthly}${exception}`;
 }
 
 const entry = (row, path, words) => ({

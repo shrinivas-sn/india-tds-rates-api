@@ -15,8 +15,8 @@ export default function StatusPage() {
     <div className="wrap section">
       <h1>Status and coverage</h1>
       <p className="measure">
-        The rows apply from {day(meta.effective_from)}. The law was read up to {day(meta.law_as_of)}; anything notified
-        after that is not here. For a live check, call <code>/health</code>.
+        The rows apply from {day(meta.effective_from)}. They come from the source files listed below; no later
+        Gazette issue was checked. For a live check, call <code>/health</code>.
       </p>
 
       <h2>Tables covered</h2>

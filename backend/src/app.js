@@ -72,7 +72,7 @@ function createApp(options = {}) {
         source_url: meta.source_url,
         license: meta.license,
         latest_fetched_at: meta.latest_fetched_at,
-        law_as_of: meta.law_as_of,
+        law_basis: meta.law_basis,
         disclaimer: meta.disclaimer,
       },
     });

@@ -5,7 +5,7 @@ Free, keyless REST API for TDS and TCS rates and thresholds under the Income-tax
 - Portal and API: https://india-tds-rates-api.vercel.app
 - Source: Gazette of India, [Income-tax Act, 2025](https://egazette.gov.in/WriteReadData/2025/265620.pdf) and [Finance Act, 2026](https://egazette.gov.in/WriteReadData/2026/271439.pdf)
 
-This is not tax advice. The law was read up to 22 April 2026; later notifications may exist.
+This is not tax advice. No Gazette issue after the Finance Act 2026 and its corrigenda of 22 April 2026 was checked, so later changes may exist.
 
 ## Routes
 

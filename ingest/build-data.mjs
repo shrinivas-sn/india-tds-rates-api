@@ -440,7 +440,7 @@ const meta = {
   source_url: SOURCES[0].url,
   license: 'Act text reproduced with original notes under section 52(1)(q)(ii) of the Copyright Act, 1957. That section is an exception to copyright, not a licence.',
   latest_fetched_at: sources.map((s) => s.fetched_at).sort().at(-1),
-  law_as_of: '2026-04-22',
+  law_basis: 'Income-tax Act, 2025 as amended by the Finance Act, 2026 (Gazette, 30 March 2026) and its corrigenda of 22 April 2026. No later Gazette issue was checked.',
   effective_from: EFFECTIVE,
   counts: { tds_rate_rows: tds.length, no_deduction_rows: noDeduction.length, tcs_rows: tcs.length, changes: changes.length },
   serials: { '393(1)': 8, '393(2)': nonResident.length, '393(3)': anyPerson.length, '393(4)': noDeduction.length, '394(1)': tcs.length },

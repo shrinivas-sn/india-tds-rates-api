@@ -14,3 +14,23 @@ Next: portal files, `api.json`, README.
 ## 26/12/2026 21:47 IST: portal, guides and manifest
 Done: pages, three guides, `about.json`, identity sync, `api.json` (`manifest.js validate` printed `valid: api.json`), README, icon and preview image. `npm test` printed 23 pass.
 Next: the checks table in `swarm/BUILDER.md` step 4, then step 5.
+
+## 26/12/2026 21:53 IST: checks and proof
+| Check | Result |
+|---|---|
+| Real data gate | exit 0, 0 findings |
+| `npm run verify` | exit 0; 23 + 2 + 1 tests pass; SEO 0 errors, 0 warnings |
+| UI audit, desktop and phone | exit 0, PASS |
+| Pre-publish checks | exit 3. Five offline checks pass; `row-urls-live`, `live-fields` and `routes-live` fail because the site is not deployed yet |
+| Leftover text | 3 lines, all in the generated `identity.json`: the link to the owner's ports API in "more APIs" |
+| Secrets | none |
+
+Three records from the running API (port 4102) beside the Gazette text:
+
+| Request | API | Gazette of India, 21/08/2025 |
+|---|---|---|
+| `/v1/tds/393-2-4` | 4% and 9%, payer "Any Indian company or a business trust." | Page 406, Sl. 4: "(a) 4%, where such bonds are issued on or after the 1st April, 2020 but before the 1st July, 2023; or (b) 9%, where such bonds are issued on or after the 1st July, 2023." |
+| `/v1/tds/393-1-3-iii` | 10%, limit 500000, payer "Any person." | Page 399, Sl. 3(iii): "Any person. Rate: 10% Threshold limit: ₹ 5,00,000." |
+| `/v1/tcs?serial=7` | first printed 5% and 20%; now 2% and 20%; limit 1000000 | Page 418, Sl. 7: "exceeding ten lakh rupees" "(a) 5% for purposes of education or medical treatment; (b) 20% for purposes other than". Finance Act 2026, page 57, section 85(e): "5%" becomes "2%" |
+
+Next: the lead publishes, then runs the pre-publish checks again against the live site.

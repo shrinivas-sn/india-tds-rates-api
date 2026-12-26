@@ -6,6 +6,7 @@
 | 26/12/2026 | Consolidated text applies sections 84 to 90 of the Finance Act 2026; the first printed TCS rates stay visible as `rates_as_first_enacted` | Both Acts start on 1 April 2026, so the first printed rates never applied |
 | 26/12/2026 | Section 393(4) rows are served by `/v1/tds?section=393(4)` and linked from each rate row | Needed to answer "is there an exception", without a sixth route |
 | 26/12/2026 | Definitions (section 402) and the no-PAN rule (section 397(2)(b)) are included as text | "Specified person" means nothing to a reader without its definition |
+| 26/12/2026 | `meta.law_basis` names the Acts read and says no later Gazette issue was checked | A bare "as of" date would claim more than was checked |
 | 26/12/2026 | "Rates in force" returns `percent: null` with a note | The Act prints no number there |
 | 26/12/2026 | Only 194C is mapped to its new row | It is the only pair found on an official page (Income Tax Department TDS Compliance FAQ 4) |
 | 26/12/2026 | Basis for publishing Act text is section 52(1)(q)(ii) of the Copyright Act, with our own note on every row | Stated as an exception, not as a licence |
