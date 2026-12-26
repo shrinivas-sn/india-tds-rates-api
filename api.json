@@ -1,14 +1,61 @@
 {
   "manifest_version": 1,
-  "slug": "",
-  "name": "",
-  "one_liner": "",
-  "category": null,
-  "repo": null,
-  "source": { "name": null, "url": null, "license": null },
-  "not_provided": [],
-  "stack": null,
-  "deploy": { "portal_url": null, "api_base_url": null, "health_path": null, "warmup_path": null },
-  "routes": [],
-  "submission": { "terms": [], "targets": [] }
+  "slug": "india-tds-rates",
+  "name": "India TDS and TCS Rates API",
+  "one_liner": "Free, keyless REST API for TDS and TCS rates and thresholds under the Income-tax Act 2025, as amended by the Finance Act 2026",
+  "category": "Finance",
+  "repo": "https://github.com/shrinivas-sn/india-tds-rates-api",
+  "source": {
+    "name": "Income-tax Act, 2025 and Finance Act, 2026, Gazette of India, Ministry of Law and Justice (Legislative Department)",
+    "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf",
+    "license": "Act text reproduced with original notes under section 52(1)(q)(ii) of the Copyright Act, 1957 (an exception to copyright, not a licence)"
+  },
+  "not_provided": [
+    "A percentage where the Act says \"rates in force\": read the Finance Act of the tax year, or the tax treaty",
+    "Salary TDS and provident fund withdrawals (section 392)",
+    "Surcharge and cess, and any worked-out tax amount",
+    "Old 1961 Act section numbers, except 194C, the only one found on an official page",
+    "Notifications, circulars and rules, including the list of goods notified for TCS serial 6(b)",
+    "Tax treaty rates"
+  ],
+  "stack": { "runtime": "node22", "backend": "express5", "frontend": "react18-vite5", "storage": "committed-json" },
+  "deploy": {
+    "portal_url": "https://india-tds-rates-api.vercel.app",
+    "api_base_url": "https://india-tds-rates-api.vercel.app",
+    "health_path": "/health",
+    "warmup_path": "/v1/meta"
+  },
+  "routes": [
+    { "path": "/", "base": "portal", "kind": "page" },
+    { "path": "/docs", "base": "portal", "kind": "page" },
+    { "path": "/playground", "base": "portal", "kind": "page" },
+    { "path": "/guides", "base": "portal", "kind": "page" },
+    { "path": "/status", "base": "portal", "kind": "page" },
+    { "path": "/about", "base": "portal", "kind": "page" },
+    { "path": "/v1/tds?payee=non-resident&limit=5", "base": "api", "kind": "api" },
+    { "path": "/v1/tds/393-1-6-i", "base": "api", "kind": "api" },
+    { "path": "/v1/tcs?serial=8", "base": "api", "kind": "api" },
+    { "path": "/v1/search?q=contractor", "base": "api", "kind": "api" },
+    { "path": "/v1/changes?id=394-1-8", "base": "api", "kind": "api" },
+    { "path": "/v1/meta", "base": "api", "kind": "api" },
+    { "path": "/health", "base": "api", "kind": "api" }
+  ],
+  "submission": {
+    "terms": ["india tds rates", "tcs rates api", "section 393", "income-tax act 2025"],
+    "targets": [
+      {
+        "repo": "public-apis/public-apis",
+        "pr": null,
+        "row": {
+          "title": "India TDS and TCS Rates",
+          "url": "https://india-tds-rates-api.vercel.app/docs",
+          "description": "TDS and TCS rates and thresholds under India's Income-tax Act 2025",
+          "category": "Finance",
+          "auth": "No",
+          "https": "Yes",
+          "cors": "Yes"
+        }
+      }
+    ]
+  }
 }

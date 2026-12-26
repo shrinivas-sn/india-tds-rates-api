@@ -1,79 +1,58 @@
-import StatusBadge from '../components/StatusBadge';
 import snapshot from '../generated/snapshot.json';
 
-function fmt(n) {
-  return Number(n).toLocaleString('en-IN');
-}
+const day = (iso) => new Date(`${iso.slice(0, 10)}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const TABLES = [
+  ['393(1)', 'TDS on payments to residents'],
+  ['393(2)', 'TDS on payments to non-residents'],
+  ['393(3)', 'TDS on payments to any person'],
+  ['393(4)', 'Cases where no tax is deducted'],
+  ['394(1)', 'TCS'],
+];
 
 export default function StatusPage() {
-  const { meta, ports } = snapshot;
+  const { meta, changes } = snapshot;
   return (
     <div className="wrap section">
-      <div className="measure">
-        <h1>Status &amp; coverage</h1>
-        <p>
-          Snapshot fetched on <strong>{meta.latest_fetched_at.slice(0, 10)}</strong> from MoPSW resources on
-          data.gov.in. Traffic spans <code>{meta.availability.traffic_first_year}</code> to{' '}
-          <code>{meta.availability.traffic_last_year}</code> across {meta.counts.ports} major ports.
-        </p>
-      </div>
+      <h1>Status and coverage</h1>
+      <p className="measure">
+        The rows apply from {day(meta.effective_from)}. The law was read up to {day(meta.law_as_of)}; anything notified
+        after that is not here. For a live check, call <code>/health</code>.
+      </p>
 
-      <div className="table-scroll" role="region" aria-label="Per-port dataset coverage" tabIndex={0}>
-        <table className="data-table">
-          <thead>
-            <tr>
-              <th scope="col">Port</th>
-              <th scope="col">Status</th>
-              <th scope="col">Range</th>
-              <th scope="col" className="num">Rows</th>
-              <th scope="col" className="num">Latest (&apos;000 MT)</th>
-              <th scope="col">OGD Updated</th>
-            </tr>
-          </thead>
-          <tbody>
-            {ports.map((p) => {
-              const current = p.last_year === '2024-25';
-              return (
-                <tr key={p.slug}>
-                  <td>
-                    <strong>{p.short_name}</strong>
-                    <div className="muted" style={{ fontSize: '0.8rem' }}><code>{p.slug}</code></div>
-                  </td>
-                  <td>
-                    <StatusBadge tone={current ? 'ok' : 'warn'}>{current ? '2024-25' : `stops ${p.last_year}`}</StatusBadge>
-                  </td>
-                  <td>{p.first_year} &ndash; {p.last_year}</td>
-                  <td className="num">{p.years_count}</td>
-                  <td className="num">{fmt(p.latest_total_traffic)}</td>
-                  <td>{p.updated_date ? p.updated_date.slice(0, 10) : '—'}</td>
-                </tr>
-              );
-            })}
-          </tbody>
-        </table>
-      </div>
+      <h2>Tables covered</h2>
+      <dl className="facts measure">
+        {TABLES.map(([section, about]) => (
+          <div key={section}><dt>{`Section ${section}`}</dt><dd>{`${about}: ${meta.serials[section]} serial numbers`}</dd></div>
+        ))}
+      </dl>
 
-      <section className="measure" style={{ marginTop: '1.5rem' }}>
-        <h2>Additional tables</h2>
-        <ul className="plain">
-          <li>Turnaround time (days): <code>{meta.availability.turnaround}</code> ({meta.counts.turnaround_rows} rows)</li>
-          <li>Pre-berthing detention (hours): <code>{meta.availability.pre_berthing}</code> ({meta.counts.pre_berthing_rows} rows)</li>
-          <li>Port workforce: <code>{meta.availability.employment}</code> ({meta.counts.employment_rows} rows)</li>
-        </ul>
+      <h2>Changes made by the Finance Act 2026</h2>
+      <ol className="changes">
+        {changes.map((c) => (
+          <li key={c.id}>
+            <p className="changes__date">{day(c.effective_from)}</p>
+            <div>
+              <h3>{c.amends}</h3>
+              <p>{c.plain_note}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
 
-        <h2>Known caveats</h2>
-        <ul className="plain">
-          {meta.caveats.map((c) => (
-            <li key={c}>{c}</li>
-          ))}
-        </ul>
-
-        {meta.reconciliation_warnings?.length > 0 && (
-          <div className="notice">
-            <strong>Official table rounding notes:</strong> {meta.reconciliation_warnings.join('; ')}.
+      <h2>Source files</h2>
+      <dl className="facts">
+        {meta.sources.map((s) => (
+          <div key={s.id}>
+            <dt><a href={s.url} target="_blank" rel="noopener noreferrer">{s.title}</a></dt>
+            <dd>{`Published ${day(s.date)}, fetched ${day(s.fetched_at)}. SHA-256 `}<code>{s.sha256}</code></dd>
           </div>
-        )}
-      </section>
+        ))}
+      </dl>
+
+      <h2>Not provided</h2>
+      <ul className="plain measure">
+        {meta.not_provided.map((item) => <li key={item}>{item}</li>)}
+      </ul>
     </div>
   );
 }

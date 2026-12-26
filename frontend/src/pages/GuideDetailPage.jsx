@@ -9,23 +9,29 @@ export default function GuideDetailPage({ origin }) {
   if (!guide) return <NotFoundPage />;
 
   return (
-    <article className="wrap section measure">
-      <p style={{ fontSize: '0.9rem' }}>
-        <Link to="/guides">&larr; All guides</Link>
-      </p>
-      <h1>{guide.title}</h1>
-      <p className="muted" style={{ fontSize: '0.9rem' }}>Last updated: {guide.modified}</p>
-      <p className="lede">{guide.summary}</p>
-      {guide.sections.map((s) => (
-        <section key={s.heading} style={{ marginTop: '1.35rem' }}>
-          <h2>{s.heading}</h2>
-          <p>{s.body}</p>
+    <article className="wrap section">
+      <div className="measure">
+        <p><Link to="/guides">All guides</Link></p>
+        <h1>{guide.title}</h1>
+        <p className="lede">{guide.summary}</p>
+        {guide.sections.map((s) => (
+          <section key={s.heading} className="guide-section">
+            <h2>{s.heading}</h2>
+            <p>{s.body}</p>
+            {s.code && (
+              <>
+                <CodeSnippet label="JavaScript" text={s.code.text.replaceAll('{origin}', origin)} />
+                <CodeSnippet label="Output" text={s.code.output} />
+              </>
+            )}
+          </section>
+        ))}
+        <section className="guide-section">
+          <h2>Try it</h2>
+          <CodeSnippet label="curl" text={`curl "${origin}${guide.sample}"`} />
+          <p className="muted">{`Updated ${guide.modified}. Not tax advice; check for later notifications.`}</p>
         </section>
-      ))}
-      <section style={{ marginTop: '1.35rem' }}>
-        <h2>Try this query</h2>
-        <CodeSnippet label="curl" text={`curl "${origin}${guide.sample}"`} />
-      </section>
+      </div>
     </article>
   );
 }

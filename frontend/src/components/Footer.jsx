@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import identity from '../content/identity.json';
-import { LICENSE_URL } from '../content/site';
+import { ACT_URL, FINANCE_ACT_URL } from '../content/site';
 
 export default function Footer() {
   const { person, project } = identity;
@@ -12,7 +12,11 @@ export default function Footer() {
             Built by <a href={person.url} rel="noopener noreferrer">{person.name}</a>
           </p>
           <p>
-            Data: MoPSW via data.gov.in (<a href={LICENSE_URL} target="_blank" rel="noopener noreferrer">GODL</a>).
+            {'Source: Gazette of India, '}
+            <a href={ACT_URL} target="_blank" rel="noopener noreferrer">Income-tax Act 2025</a>
+            {' and '}
+            <a href={FINANCE_ACT_URL} target="_blank" rel="noopener noreferrer">Finance Act 2026</a>
+            . Not tax advice.
           </p>
         </div>
         <nav className="footer-links" aria-label="Footer">

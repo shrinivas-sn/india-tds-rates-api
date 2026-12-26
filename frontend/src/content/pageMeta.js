@@ -3,52 +3,37 @@ import { SITE_NAME } from './site.js';
 
 const PAGES = {
   '/': {
-    title: `${SITE_NAME} — Keyless Indian Port Data`,
-    description: "Free, keyless REST API for cargo traffic, turnaround time, pre-berthing detention, and workforce across India's 12 major ports.",
+    title: 'TDS and TCS Rates API | Income-tax Act 2025',
+    description: 'Free, keyless JSON API for TDS and TCS rates, limits and payers under the Income-tax Act 2025, with the Finance Act 2026 changes applied.',
   },
   '/docs': {
     title: `API Docs | ${SITE_NAME}`,
-    description: 'Endpoint reference, query parameters, error codes, response envelope, and live curl examples for India TDS and TCS Rates API.',
+    description: 'Routes, parameters, error codes and curl examples for looking up section 393 TDS rows and section 394 TCS rows as JSON.',
   },
   '/playground': {
     title: `API Playground | ${SITE_NAME}`,
-    description: 'Try live GET requests against India TDS and TCS Rates API for traffic, rankings, turnaround time, and employment.',
+    description: 'Send live requests for TDS and TCS rates in your browser and read the JSON reply. No key or signup is needed.',
   },
   '/guides': {
     title: `Guides | ${SITE_NAME}`,
-    description: 'Practical guides for ranking India major ports, querying legacy aliases, and interpreting turnaround and detention metrics.',
+    description: 'Answers on what replaced section 194C, the TDS rate on rent, and the TCS rates from 1 April 2026, with code you can run.',
   },
   '/status': {
-    title: `Status & Coverage | ${SITE_NAME}`,
-    description: 'Per-port dataset coverage, data.gov.in resource UUIDs, update dates, and reconciliation caveats for all 12 major ports.',
+    title: `Status and Coverage | ${SITE_NAME}`,
+    description: 'Which tables of sections 393 and 394 are covered, the Gazette files behind them with SHA-256, and each 2026 change with its start date.',
   },
   '/about': {
-    title: `About & Contact | ${SITE_NAME}`,
-    description: 'Why India TDS and TCS Rates API exists, its official MoPSW source licence, maintainer details, and contact options.',
+    title: `About and Contact | ${SITE_NAME}`,
+    description: 'Why this TDS and TCS rates API exists, how the Gazette tables become JSON, what it leaves out, and how to report a wrong value.',
   },
   '/404': {
     title: `Page Not Found | ${SITE_NAME}`,
-    description: 'The requested page does not exist on India TDS and TCS Rates API.',
+    description: `The requested page does not exist on ${SITE_NAME}.`,
   },
 };
 
 export function metaForPath(route) {
   if (PAGES[route]) return PAGES[route];
-  if (route.startsWith('/guides/')) {
-    const id = route.slice('/guides/'.length);
-    const guide = GUIDES.find((g) => g.id === id);
-    if (guide) {
-      const shortTitles = {
-        'india-major-ports-rankings-2024-25': 'Rank India Major Ports (FY 2024-25) | Major Ports API',
-        'compare-overseas-coastal-cargo': 'Overseas vs Coastal Cargo (1950-2025) | Major Ports API',
-        'turnaround-and-pre-berthing-metrics': 'Port Turnaround & Detention Metrics | Major Ports API',
-      };
-      return {
-        title: shortTitles[id] || `${guide.title.slice(0, 42)} | Major Ports API`,
-        description: guide.summary,
-        guide,
-      };
-    }
-  }
-  return PAGES['/404'];
+  const guide = GUIDES.find((g) => `/guides/${g.id}` === route);
+  return guide ? { title: `${guide.shortTitle} | TDS Rates API`, description: guide.summary, guide } : PAGES['/404'];
 }

@@ -1,0 +1,8 @@
+{
+  "summary": "Why the India TDS and TCS Rates API exists: Income-tax Act 2025 rates and limits as JSON, who built it, and how to report issues.",
+  "problem": "The Income-tax Act 2025 puts TDS and TCS into the tables of sections 393 and 394, printed in a Gazette PDF. The Finance Act 2026, a separate PDF, changes several of those rows. Software that needs a rate has to read both by hand, and older data still uses the 1961 section numbers.",
+  "whyBuilt": "I built this API so a rate, its limit and who must deduct can be read with one keyless request, with the 2026 changes already applied and the Gazette page named. It is not tax advice.",
+  "audiences": ["Developers of accounting, payroll and invoicing software", "Accountants who script their own checks", "Students of Indian tax law"],
+  "howMade": "The tables are cut from the Gazette of India PDFs of both Acts by a script that stops if a stored percentage or rupee limit differs from the printed cell. Each row was also compared with its page image, and carries a plain-language note written for this project.",
+  "updated": "2026-12-26"
+}

@@ -12,3 +12,5 @@
 | 26/12/2026 | `/v1` caching header is set by the API only; the `/v1` rule was removed from `vercel.json` | A `vercel.json` header applies to every status, so it could make errors cacheable |
 | 26/12/2026 | A search with no match returns 200 with an empty list and a note that this does not mean no tax is due | An empty answer must not read as "tax free" |
 | 26/12/2026 | `limit` above the maximum is a 400, not silently cut | The caller sees why fewer rows come back |
+| 26/12/2026 | Portal look: a rate register. White sheet on pale ledger green, green rules with a double line at the top, Libre Franklin and DM Mono; red only marks a figure that changed | The subject is a statutory table, so the home page is the table itself: one searchable list, each row opens to its conditions and Act text |
+| 26/12/2026 | Guide code samples are run by `test/guides.test.js`, output compared | A guide cannot drift from the API |

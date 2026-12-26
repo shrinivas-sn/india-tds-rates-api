@@ -13,7 +13,7 @@ export function buildLlmsTxt(siteUrl) {
   const lines = [
     `# ${SITE_NAME}`,
     '',
-    `> Free, keyless JSON REST API for annual cargo traffic, turnaround time, pre-berthing detention, and workforce across India's 12 major ports from official MoPSW tables.`,
+    '> Free, keyless JSON REST API for TDS and TCS rates, limits and payers under India\'s Income-tax Act 2025, with the Finance Act 2026 changes applied. Not tax advice; later notifications may exist.',
     '',
     `Base URL: ${siteUrl}`,
     `Attribution: ${ATTRIBUTION}`,
@@ -23,6 +23,9 @@ export function buildLlmsTxt(siteUrl) {
     '',
     '## Example requests',
     ...MANIFEST.routes.filter((r) => r.kind === 'api').map((r) => `- ${siteUrl}${r.path}`),
+    '',
+    '## Not provided',
+    ...MANIFEST.not_provided.map((item) => `- ${item}`),
     '',
     '## Machine-Readable Specs',
     `- OpenAPI 3.1: ${siteUrl}/openapi.json`,
@@ -41,7 +44,7 @@ export function buildLlmsTxt(siteUrl) {
 export function buildLlmsFullTxt(siteUrl) {
   const sections = API_ENDPOINTS.map(
     (ep) =>
-      `### ${ep.method} ${ep.path}\n${ep.summary}\nParameters: ${ep.query}\n\n\`\`\`bash\ncurl -s "${siteUrl}${ep.example}"\n\`\`\``,
+      `### ${ep.method} ${ep.path}\n${ep.summary}\nParameters: ${ep.params.map((p) => `${p.name}${p.required ? ' (required)' : ''}: ${p.about}`).join('; ') || 'none'}\n\n\`\`\`bash\ncurl -s "${siteUrl}${ep.example}"\n\`\`\``,
   );
   return [buildLlmsTxt(siteUrl), '## Detailed Reference', ...sections, ''].join('\n\n');
 }
@@ -54,13 +57,13 @@ export function buildOpenApiSpec(siteUrl) {
         summary: ep.summary,
         ...(ep.params?.length
           ? {
-              parameters: ep.params.map((name) => ({ name, in: 'query', required: false, schema: { type: 'string' } })),
+              parameters: ep.params.map((p) => ({ name: p.name, in: p.in, required: p.required, description: p.about, schema: { type: 'string' }, ...(p.sample ? { example: p.sample } : {}) })),
             }
           : {}),
         responses: {
           200: { description: 'Successful JSON envelope `{ success: true, data, meta }`' },
-          400: { description: 'Validation error (`INVALID_PARAM` / `INVALID_RANGE`)' },
-          404: { description: 'Resource or enum value not found' },
+          400: { description: 'Validation error (`INVALID_PARAM` / `MISSING_PARAM`)' },
+          404: { description: 'Unknown row, section, payee or serial; the reply names valid or closest values' },
           429: { description: 'Rate limit exceeded (`RATE_LIMITED`)' },
         },
       },
@@ -71,7 +74,7 @@ export function buildOpenApiSpec(siteUrl) {
     info: {
       title: SITE_NAME,
       version: '1.0.0',
-      description: "Keyless REST API over official Ministry of Ports, Shipping and Waterways (MoPSW) major port tables.",
+      description: 'TDS and TCS rates and thresholds from sections 393 and 394 of the Income-tax Act 2025, as amended by the Finance Act 2026. Not tax advice.',
       contact: {
         name: IDENTITY.person.name,
         url: `${siteUrl}/about#contact`,
