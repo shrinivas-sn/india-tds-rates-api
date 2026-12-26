@@ -5,7 +5,7 @@
     "section": "394(1)",
     "serial": "1",
     "title": "Alcoholic liquor",
-    "plain_note": "The seller collects 2% on liquor for human consumption, up from the 1% first printed in the Act. A resident buyer can avoid it with a written declaration that the goods are for manufacturing, processing, producing or generating power, not for trading. Public sector companies, governments, clubs and people buying retail for personal use do not count as buyers.",
+    "plain_note": "The seller collects 2% on liquor for human consumption, up from the 1% first printed in the Act. A resident buyer can avoid it with a written declaration that the goods are for manufacturing, processing, producing or generating power, not for trading. Public sector companies, governments, embassies and other foreign missions, clubs and people buying retail for personal use do not count as buyers.",
     "nature": "Sale of alcoholic liquor for human consumption.",
     "collector": "Seller.",
     "rates": [
@@ -50,7 +50,7 @@
     "section": "394(1)",
     "serial": "2",
     "title": "Tendu leaves",
-    "plain_note": "Tendu leaves come down to 2% from the 5% first printed in the Act. A resident buyer can avoid it with a written declaration that the goods are for manufacturing, processing, producing or generating power, not for trading. Public sector companies, governments, clubs and people buying retail for personal use do not count as buyers.",
+    "plain_note": "Tendu leaves come down to 2% from the 5% first printed in the Act. A resident buyer can avoid it with a written declaration that the goods are for manufacturing, processing, producing or generating power, not for trading. Public sector companies, governments, embassies and other foreign missions, clubs and people buying retail for personal use do not count as buyers.",
     "nature": "Sale of tendu leaves.",
     "collector": "Seller.",
     "rates": [
@@ -95,7 +95,7 @@
     "section": "394(1)",
     "serial": "3",
     "title": "Timber and other forest produce",
-    "plain_note": "Timber from any source, and other forest produce taken under a forest lease, carry 2%. The 2026 Finance Act left this row alone. A resident buyer can avoid it with a written declaration that the goods are for manufacturing, processing, producing or generating power, not for trading. Public sector companies, governments, clubs and people buying retail for personal use do not count as buyers.",
+    "plain_note": "Timber from any source, and other forest produce taken under a forest lease, carry 2%. The 2026 Finance Act left this row alone. A resident buyer can avoid it with a written declaration that the goods are for manufacturing, processing, producing or generating power, not for trading. Public sector companies, governments, embassies and other foreign missions, clubs and people buying retail for personal use do not count as buyers.",
     "nature": "Sale of timber whether obtained under a forest lease or otherwise; or any other forest produce (not being timber or tendu leaves) obtained under a forest lease.",
     "collector": "Seller.",
     "rates": [
@@ -140,7 +140,7 @@
     "section": "394(1)",
     "serial": "4",
     "title": "Scrap",
-    "plain_note": "Scrap goes to 2% from the 1% first printed in the Act. Only waste from manufacturing or mechanical working counts as scrap. A resident buyer can avoid it with a written declaration that the goods are for manufacturing, processing, producing or generating power, not for trading. Public sector companies, governments, clubs and people buying retail for personal use do not count as buyers.",
+    "plain_note": "Scrap goes to 2% from the 1% first printed in the Act. Only waste from manufacturing or mechanical working counts as scrap. A resident buyer can avoid it with a written declaration that the goods are for manufacturing, processing, producing or generating power, not for trading. Public sector companies, governments, embassies and other foreign missions, clubs and people buying retail for personal use do not count as buyers.",
     "nature": "Sale of scrap.",
     "collector": "Seller.",
     "rates": [
@@ -186,7 +186,7 @@
     "section": "394(1)",
     "serial": "5",
     "title": "Coal, lignite and iron ore",
-    "plain_note": "Coal, lignite and iron ore go to 2% from the 1% first printed in the Act. A resident buyer can avoid it with a written declaration that the goods are for manufacturing, processing, producing or generating power, not for trading. Public sector companies, governments, clubs and people buying retail for personal use do not count as buyers.",
+    "plain_note": "Coal, lignite and iron ore go to 2% from the 1% first printed in the Act. A resident buyer can avoid it with a written declaration that the goods are for manufacturing, processing, producing or generating power, not for trading. Public sector companies, governments, embassies and other foreign missions, clubs and people buying retail for personal use do not count as buyers.",
     "nature": "Sale of minerals, being coal or lignite or iron ore.",
     "collector": "Seller.",
     "rates": [
