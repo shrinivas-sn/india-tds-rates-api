@@ -154,11 +154,6 @@
       "oneLiner": "Free, keyless REST API for annual cargo traffic, vessel turnaround time, pre-berthing detention, and workforce across India's 12 major ports from official…"
     },
     {
-      "name": "India Medicine Schedules API",
-      "portal": "https://india-medicine-schedules-api.vercel.app",
-      "oneLiner": "Free, keyless REST API for India's Schedule H, H1 and X medicines: which schedule a drug is in, the selling rule, and the Gazette changes."
-    },
-    {
       "name": "India National Qualifications Register (NSQF) API",
       "portal": "https://india-nsqf-api.vercel.app",
       "oneLiner": "Free, keyless REST API over about 2,800 NCVET National Skills Qualifications Framework (NSQF) qualifications from nqr.gov.in."
