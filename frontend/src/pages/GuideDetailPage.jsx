@@ -10,12 +10,12 @@ export default function GuideDetailPage({ origin }) {
 
   return (
     <article className="wrap section">
-      <div className="measure">
-        <p><Link to="/guides">All guides</Link></p>
+      <div>
+        <p className="small"><Link to="/guides">All guides</Link></p>
         <h1>{guide.title}</h1>
-        <p className="lede">{guide.summary}</p>
+        <p>{guide.summary}</p>
         {guide.sections.map((s) => (
-          <section key={s.heading} className="guide-section">
+          <section key={s.heading} className="block">
             <h2>{s.heading}</h2>
             <p>{s.body}</p>
             {s.code && (
@@ -26,10 +26,10 @@ export default function GuideDetailPage({ origin }) {
             )}
           </section>
         ))}
-        <section className="guide-section">
+        <section className="block">
           <h2>Try it</h2>
           <CodeSnippet label="curl" text={`curl "${origin}${guide.sample}"`} />
-          <p className="muted">{`Updated ${guide.modified}. Not tax advice; check for later notifications.`}</p>
+          <p className="muted small">{`Updated ${guide.modified}. Not tax advice; check for later notifications.`}</p>
         </section>
       </div>
     </article>

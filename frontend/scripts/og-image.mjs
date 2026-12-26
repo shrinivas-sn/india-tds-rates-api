@@ -15,27 +15,27 @@ const BROWSER_CANDIDATES = [
   '/usr/bin/chromium',
 ].filter(Boolean);
 
-const rows = [['1% / 2%', 'Contractors', '393(1) Sl. 6(i)'], ['10%', 'Business perquisites', '393(1) Sl. 8(iv)'], ['2%', 'Overseas tour packages', '394(1) Sl. 8']];
 const html = `<!doctype html>
 <html>
   <head>
     <meta charset="utf-8" />
     <style>
-      body { margin: 0; width: 1200px; height: 630px; box-sizing: border-box; padding: 60px 70px; background: #f4f8f3; color: #17211b; font-family: 'Franklin Gothic Medium', Arial, sans-serif; border-left: 26px solid #14563a; }
-      h1 { margin: 0 0 14px; font-size: 64px; line-height: 1.05; }
-      p { margin: 0 0 34px; font-size: 28px; color: #43524a; }
-      table { width: 100%; border-collapse: collapse; background: #fff; border-top: 5px double #14563a; }
-      td { padding: 19px 20px; border-bottom: 2px solid #c6d4c9; font-size: 31px; }
-      td:first-child { width: 210px; font-weight: 700; color: #14563a; }
-      td:last-child { text-align: right; color: #43524a; font-size: 25px; }
-      footer { margin-top: 30px; font: 24px Consolas, monospace; color: #14563a; }
+      body { margin: 0; width: 1200px; height: 630px; box-sizing: border-box; padding: 64px; background: #0b6b4b; color: #fff; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; display: flex; flex-direction: column; justify-content: space-between; }
+      h1 { margin: 0 0 24px; font-size: 64px; font-weight: 600; line-height: 1.1; }
+      p { margin: 0 0 16px; max-width: 980px; font-size: 32px; line-height: 1.4; }
+      .footer { display: flex; justify-content: space-between; font-size: 24px; }
     </style>
   </head>
   <body>
-    <h1>India TDS and TCS Rates API</h1>
-    <p>Income-tax Act 2025, with the Finance Act 2026 applied. Free JSON, no key.</p>
-    <table>${rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join('')}</tr>`).join('')}</table>
-    <footer>GET /v1/search?q=contractor</footer>
+    <div>
+      <h1>India TDS and TCS Rates API</h1>
+      <p>Income-tax Act 2025, with the Finance Act 2026 applied.</p>
+      <p>Free JSON, no key.</p>
+    </div>
+    <div class="footer">
+      <span>GET /v1/search?q=contractor</span>
+      <span>india-tds-rates-api.vercel.app</span>
+    </div>
   </body>
 </html>`;
 

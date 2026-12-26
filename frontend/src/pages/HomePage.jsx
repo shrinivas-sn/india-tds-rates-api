@@ -40,29 +40,29 @@ export default function HomePage({ origin }) {
 
   return (
     <>
-      <section className="wrap intro">
+      <section className="wrap section">
         <h1>TDS and TCS rates from the Income-tax Act 2025, as JSON</h1>
-        <p className="lede">
+        <p>
           Rate, limit and payer for each payment type in sections 393 and 394, with the Finance Act 2026 changes
           applied. No key, no signup.
         </p>
-        <p className="intro__links">
+        <p className="action-row">
           <Link to="/playground" className="button">Try a request</Link>
           <Link to="/docs">Read the docs</Link>
         </p>
       </section>
 
-      <section className="wrap register" aria-labelledby="register-title">
-        <div className="register__head">
-          <h2 id="register-title">Rate register</h2>
-          <label className="field register__search" htmlFor="register-search">
+      <section className="wrap section" aria-labelledby="register-title">
+        <h2 id="register-title">Rate register</h2>
+        <div className="form-row">
+          <label className="field field--search" htmlFor="register-search">
             <span>Search all rows</span>
             <input id="register-search" type="search" value={text} onChange={(e) => setText(e.target.value)} placeholder="rent, contractor, crypto" />
           </label>
         </div>
         <div className="tabs" role="group" aria-label="Choose a table">
           {snapshot.register.map((t) => (
-            <button key={t.key} type="button" aria-pressed={!words.length && tab === t.key} onClick={() => { setTab(t.key); setText(''); }}>
+            <button key={t.key} type="button" className="tab" aria-pressed={!words.length && tab === t.key} onClick={() => { setTab(t.key); setText(''); }}>
               {t.label}
             </button>
           ))}
@@ -73,7 +73,7 @@ export default function HomePage({ origin }) {
         <div className="entries">
           {rows.map((row) => <Entry key={row.id} row={row} origin={origin} />)}
         </div>
-        <p className="register__count" role="status">
+        <p className="muted small count" role="status">
           {rows.length
             ? `${rows.length} ${rows.length === 1 ? 'row' : 'rows'}. Open one for conditions and the Act text.`
             : 'No row matches these words. That does not mean no tax is due; try other words.'}
@@ -85,7 +85,7 @@ export default function HomePage({ origin }) {
         </p>
       </section>
 
-      <section className="wrap section measure">
+      <section className="wrap section">
         <h2>One request</h2>
         <p>Search in plain words, then open a row by its id for the notes, definitions and exceptions.</p>
         <CodeSnippet label="Search" text={`curl "${origin}/v1/search?q=contractor"`} />

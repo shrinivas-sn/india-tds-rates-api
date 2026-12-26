@@ -14,13 +14,13 @@ export default function StatusPage() {
   return (
     <div className="wrap section">
       <h1>Status and coverage</h1>
-      <p className="measure">
+      <p>
         The rows apply from {day(meta.effective_from)}. They come from the source files listed below; no later
         Gazette issue was checked. For a live check, call <code>/health</code>.
       </p>
 
       <h2>Tables covered</h2>
-      <dl className="facts measure">
+      <dl className="facts">
         {TABLES.map(([section, about]) => (
           <div key={section}><dt>{`Section ${section}`}</dt><dd>{`${about}: ${meta.serials[section]} serial numbers`}</dd></div>
         ))}
@@ -50,7 +50,7 @@ export default function StatusPage() {
       </dl>
 
       <h2>Not provided</h2>
-      <ul className="plain measure">
+      <ul className="plain">
         {meta.not_provided.map((item) => <li key={item}>{item}</li>)}
       </ul>
     </div>

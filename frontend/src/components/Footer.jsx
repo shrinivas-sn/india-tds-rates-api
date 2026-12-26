@@ -8,7 +8,7 @@ export default function Footer() {
     <footer className="site-footer">
       <div className="wrap footer-grid">
         <div className="footer-meta">
-          <p className="footer-byline">
+          <p>
             Built by <a href={person.url} rel="noopener noreferrer">{person.name}</a>
           </p>
           <p>

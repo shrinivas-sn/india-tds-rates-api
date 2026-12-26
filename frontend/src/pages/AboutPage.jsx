@@ -13,10 +13,10 @@ export default function AboutPage() {
 
   return (
     <div className="wrap section">
-      <article className="about-article measure">
+      <article className="about-article">
         <header>
           <h1>{`About ${project.name}`}</h1>
-          <p className="lede">{about.summary}</p>
+          <p>{about.summary}</p>
         </header>
 
         <section className="section">
@@ -84,7 +84,7 @@ export default function AboutPage() {
                   role="tab"
                   aria-selected={active}
                   onClick={() => setSelectedId(cat.id)}
-                  className={active ? 'button' : 'button button--secondary'}
+                  className="tab"
                 >
                   {cat.label}
                 </button>
@@ -97,13 +97,13 @@ export default function AboutPage() {
             <ul className="plain">
               {selected.fields.map((f) => <li key={f}>{f}</li>)}
             </ul>
-            <div className="about-actions">
+            <div className="action-row">
               <a href={mailHref} className="button">{`Compose email — ${contact.primaryEmail}`}</a>
-              <a href={`${project.repo}/issues/new`} target="_blank" rel="noopener noreferrer" className="button button--secondary">
+              <a href={`${project.repo}/issues/new`} target="_blank" rel="noopener noreferrer">
                 Open GitHub issue
               </a>
             </div>
-            <p className="muted" style={{ marginTop: '0.75rem', marginBottom: 0, fontSize: '0.875rem' }}>
+            <p className="muted small">
               {'Backup email: '}
               <a href={`mailto:${contact.secondaryEmail}`}>{contact.secondaryEmail}</a>
             </p>
@@ -123,7 +123,7 @@ export default function AboutPage() {
           </section>
         )}
 
-        <p className="about-updated muted">{`Last updated: ${about.updated}`}</p>
+        <p className="about-updated muted small">{`Last updated: ${about.updated}`}</p>
       </article>
     </div>
   );

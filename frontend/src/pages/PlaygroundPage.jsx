@@ -55,15 +55,15 @@ export default function PlaygroundPage({ origin }) {
   return (
     <div className="wrap section">
       <h1>API playground</h1>
-      <p className="measure">Send a real request to this site and read the reply. Pick a ready one, or build your own.</p>
+      <p>Send a real request to this site and read the reply. Pick a ready one, or build your own.</p>
 
-      <div className="tabs tabs--wrap" role="group" aria-label="Ready requests">
+      <div className="action-row" role="group" aria-label="Ready requests">
         {PRESETS.map(([label, path]) => (
-          <button key={path} type="button" onClick={() => run(path)} disabled={loading}>{label}</button>
+          <button key={path} type="button" className="text-button" onClick={() => run(path)} disabled={loading}>{label}</button>
         ))}
       </div>
 
-      <form className="form-grid" onSubmit={(e) => { e.preventDefault(); run(buildPath()); }}>
+      <form className="form-row" onSubmit={(e) => { e.preventDefault(); run(buildPath()); }}>
         <CustomSelect
           id="pg-endpoint"
           label="Route"

@@ -12,15 +12,8 @@ const FIELDS = [
 
 export default function DocsPage({ origin }) {
   return (
-    <div className="wrap section docs">
-      <nav className="docs__nav" aria-label="Routes">
-        <ul>
-          {API_ENDPOINTS.map((ep) => <li key={ep.id}><a href={`#${ep.id}`}>{ep.path}</a></li>)}
-          <li><a href="#fields">Fields</a></li>
-          <li><a href="#errors">Errors</a></li>
-        </ul>
-      </nav>
-      <div className="docs__main">
+    <div className="wrap section">
+      <div>
         <h1>API documentation</h1>
         <p>
           Base URL: <code>{origin}</code>. Every route answers <code>GET</code> with no key and allows any origin. The
@@ -30,9 +23,16 @@ export default function DocsPage({ origin }) {
           A good reply is <code>{'{ "success": true, "data": ..., "meta": { ... } }'}</code>. An error is{' '}
           <code>{'{ "success": false, "error": { "code", "message" } }'}</code>.
         </p>
+        <nav aria-label="Routes">
+          <ul className="page-nav">
+            {API_ENDPOINTS.map((ep) => <li key={ep.id}><a href={`#${ep.id}`}>{ep.path}</a></li>)}
+            <li><a href="#fields">Fields</a></li>
+            <li><a href="#errors">Errors</a></li>
+          </ul>
+        </nav>
 
         {API_ENDPOINTS.map((ep) => (
-          <section key={ep.id} id={ep.id} className="endpoint">
+          <section key={ep.id} id={ep.id} className="block">
             <h2><code>{`${ep.method} ${ep.path}`}</code></h2>
             <p>{ep.summary}</p>
             {ep.params.length > 0 && (
@@ -46,14 +46,14 @@ export default function DocsPage({ origin }) {
           </section>
         ))}
 
-        <section id="fields" className="endpoint">
+        <section id="fields" className="block">
           <h2>Fields to know</h2>
           <dl className="facts">
             {FIELDS.map(([name, about]) => <div key={name}><dt><code>{name}</code></dt><dd>{about}</dd></div>)}
           </dl>
         </section>
 
-        <section id="errors" className="endpoint">
+        <section id="errors" className="block">
           <h2>Errors</h2>
           <dl className="facts">
             {ERROR_CODES.map(([status, code, about]) => <div key={code}><dt>{status} <code>{code}</code></dt><dd>{about}</dd></div>)}
