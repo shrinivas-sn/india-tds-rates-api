@@ -79,7 +79,7 @@ export default function HomePage({ origin }) {
             : 'No row matches these words. That does not mean no tax is due; try other words.'}
         </p>
         <p className="notice">
-          &ldquo;In force&rdquo; means the Act prints no percentage in that row and points to the Finance Act of the year.
+          &ldquo;See Finance Act&rdquo; means the Act prints no percentage in that row and points to the Finance Act of the year.
           No Gazette issue after the Finance Act 2026 and its corrigenda was checked, so later changes may exist. This
           is not tax advice.
         </p>

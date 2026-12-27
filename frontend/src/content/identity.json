@@ -214,6 +214,11 @@
       "oneLiner": "Free, keyless REST API for Indian Supreme Court judgment metadata (1950–2025+) with links to official judgment PDFs."
     },
     {
+      "name": "India Traffic Penalties API",
+      "portal": "https://india-traffic-penalties-api.vercel.app",
+      "oneLiner": "Free, keyless REST API for traffic offence penalties under the Motor Vehicles Act, before and after August 2026."
+    },
+    {
       "name": "Indian Address Parser API",
       "portal": "https://indian-address-parser-api.vercel.app",
       "oneLiner": "Free, keyless REST API for parsing free-text Indian postal addresses and validating PIN codes, districts, states, and delivery status."

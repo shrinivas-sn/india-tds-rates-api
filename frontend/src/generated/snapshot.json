@@ -69,7 +69,7 @@
      "id": "393-1-1-i",
      "title": "Insurance commission",
      "who": "Any person.",
-     "rate": "In force",
+     "rate": "See Finance Act",
      "before": null,
      "limit": "Above Rs 20,000",
      "rates": [
@@ -282,7 +282,7 @@
      "id": "393-1-5-i",
      "title": "Interest on securities",
      "who": "Any person.",
-     "rate": "In force",
+     "rate": "See Finance Act",
      "before": null,
      "limit": "Above Rs 10,000",
      "rates": [
@@ -301,7 +301,7 @@
      "id": "393-1-5-ii",
      "title": "Bank, co-operative bank and post office interest",
      "who": "(a) A banking company; or\n(b) a co-operative society carrying on the business of banking; or\n(c) a post office for a deposit made under a scheme notified by the Central Government.",
-     "rate": "In force",
+     "rate": "See Finance Act",
      "before": null,
      "limit": "Above Rs 1,00,000 / Rs 50,000",
      "rates": [
@@ -320,7 +320,7 @@
      "id": "393-1-5-iii",
      "title": "Interest paid by others (loans, companies)",
      "who": "Specified person [other than person in Sl. No. 5(ii).C].",
-     "rate": "In force",
+     "rate": "See Finance Act",
      "before": null,
      "limit": "Above Rs 10,000",
      "rates": [
@@ -461,7 +461,7 @@
      "id": "393-1-8-iii",
      "title": "Bank deduction for a senior citizen aged 75 or more",
      "who": "Specified bank.",
-     "rate": "In force",
+     "rate": "See Finance Act",
      "before": null,
      "limit": "As applicable",
      "rates": [
@@ -665,7 +665,7 @@
      "id": "393-2-7",
      "title": "Business trust income: rental type",
      "who": "Any business trust.",
-     "rate": "In force",
+     "rate": "See Finance Act",
      "before": null,
      "limit": "No limit in this table",
      "rates": [
@@ -684,7 +684,7 @@
      "id": "393-2-8",
      "title": "Investment fund income of a non-resident",
      "who": "Any investment fund specified in section 224.",
-     "rate": "In force",
+     "rate": "See Finance Act",
      "before": null,
      "limit": "No limit in this table",
      "rates": [
@@ -703,7 +703,7 @@
      "id": "393-2-9",
      "title": "Securitisation trust income of a non-resident",
      "who": "Any securitisation trust specified in section 221.",
-     "rate": "In force",
+     "rate": "See Finance Act",
      "before": null,
      "limit": "No limit in this table",
      "rates": [
@@ -855,7 +855,7 @@
      "id": "393-2-17",
      "title": "Any other sum paid to a non-resident",
      "who": "Any person.",
-     "rate": "In force",
+     "rate": "See Finance Act",
      "before": null,
      "limit": "No limit in this table",
      "rates": [
@@ -880,7 +880,7 @@
      "id": "393-3-1",
      "title": "Winnings from lottery, puzzles, card games and betting",
      "who": "Any person.",
-     "rate": "In force",
+     "rate": "See Finance Act",
      "before": null,
      "limit": "Above Rs 10,000",
      "rates": [
@@ -899,7 +899,7 @@
      "id": "393-3-2",
      "title": "Winnings from online games",
      "who": "Any person.",
-     "rate": "In force",
+     "rate": "See Finance Act",
      "before": null,
      "limit": "See Note 1",
      "rates": [
@@ -918,7 +918,7 @@
      "id": "393-3-3",
      "title": "Winnings from horse races",
      "who": "Any person, being a bookmaker or a person to whom a licence has been granted by the Government under any law for the time being in force for horse racing in any race course or for arranging for wagering or betting in any race course.",
-     "rate": "In force",
+     "rate": "See Finance Act",
      "before": null,
      "limit": "Above Rs 10,000",
      "rates": [

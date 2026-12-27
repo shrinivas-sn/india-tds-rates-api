@@ -10,7 +10,7 @@ const inr = (n) => `Rs ${n.toLocaleString('en-IN')}`;
 const list = (values) => [...new Set(values)].join(' / ');
 
 function rateLabel(rates) {
-  return list(rates.map((r) => (r.type === 'rates_in_force' ? 'In force' : `${r.percent}%`)));
+  return list(rates.map((r) => (r.type === 'rates_in_force' ? 'See Finance Act' : `${r.percent}%`)));
 }
 function limitLabel(row) {
   if (row.threshold_rule === 'not_specified') return 'No limit in this table';
